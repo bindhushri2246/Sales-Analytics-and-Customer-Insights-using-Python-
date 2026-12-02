@@ -1,0 +1,1501 @@
+order_id,order_date,customer_id,age,gender,city,category,product,quantity,unit_price,discount,payment_method,sales
+O00001,2025-02-02,C0230,26.0,Male,Mangaluru,Clothing,Jacket,3,2124.29,0.05,Net Banking,6054.23
+O00002,2025-10-10,C0186,18.0,Male,Hubballi,Clothing,Jacket,1,1607.01,0.0,Cash,1607.01
+O00003,2025-08-27,C0036,38.0,Female,Mysuru,Clothing,Dress,4,838.68,0.0,UPI,3354.72
+O00004,2025-06-10,C0313,31.0,Female,Bengaluru,Groceries,Snacks,3,609.26,0.15,UPI,1553.61
+O00005,2025-06-08,C0132,19.0,Male,Mysuru,Groceries,Rice,4,113.36,0.1,Card,408.1
+O00006,2025-11-10,C0097,55.0,Male,Mandya,Clothing,Jeans,4,2003.72,0.15,UPI,6812.65
+O00007,2025-02-01,C0313,46.0,Male,Mandya,Clothing,Jeans,4,1597.97,0.1,Cash,5752.69
+O00008,2025-09-12,C0080,61.0,Male,Mysuru,Beauty,Moisturizer,3,221.83,0.05,Card,632.22
+O00009,2025-03-15,C0274,41.0,Male,Mangaluru,Electronics,Mouse,1,857.78,0.05,UPI,814.89
+O00010,2025-02-04,C0190,39.0,Male,Mysuru,Groceries,Snacks,1,613.13,0.0,UPI,613.13
+O00011,2025-07-12,C0320,58.0,Male,Mangaluru,Home & Kitchen,Cookware,3,984.87,0.1,Cash,2659.15
+O00012,2025-12-23,C0021,21.0,Male,Mangaluru,Electronics,Keyboard,2,4501.86,0.1,UPI,8103.35
+O00013,2025-09-26,C0310,35.0,Female,Hubballi,Electronics,Headphones,4,3929.33,0.0,Cash,15717.32
+O00014,2025-10-05,C0092,56.0,Male,Mysuru,Electronics,Speaker,3,3641.86,0.15,UPI,9286.74
+O00015,2025-09-19,C0349,32.0,Male,Hubballi,Beauty,Sunscreen,5,406.47,0.05,Card,1930.73
+O00016,2025-10-14,C0142,60.0,Male,Mandya,Electronics,Speaker,1,3690.25,0.0,Card,3690.25
+O00017,2025-07-07,C0003,31.0,Male,Hubballi,Electronics,Mouse,2,4766.66,0.0,UPI,9533.32
+O00018,2025-02-16,C0196,37.0,Male,Mangaluru,Electronics,Headphones,4,912.02,0.15,Card,3100.87
+O00019,2025-11-03,C0022,61.0,Female,Mangaluru,Electronics,Keyboard,1,1967.73,0.15,Card,1672.57
+O00020,2025-06-14,C0108,29.0,Female,Mysuru,Groceries,Coffee,2,226.0,0.05,UPI,429.4
+O00021,2025-07-02,C0287,64.0,Female,Mangaluru,Clothing,Dress,4,1165.15,0.2,UPI,3728.48
+O00022,2025-05-16,C0225,20.0,Female,Mandya,Groceries,Cooking Oil,3,606.75,0.15,Cash,1547.21
+O00023,2025-03-08,C0284,30.0,Female,Hubballi,Groceries,Cooking Oil,4,405.68,0.15,Card,1379.31
+O00024,2025-12-05,C0352,46.0,Female,Mangaluru,Home & Kitchen,Storage Box,3,1776.58,0.15,Card,4530.28
+O00025,2025-10-13,C0188,46.0,Female,Mysuru,Electronics,Speaker,5,1913.7,0.05,Cash,9090.07
+O00026,2025-08-24,C0218,61.0,Female,Hubballi,Home & Kitchen,Cookware,5,552.67,0.1,UPI,2487.02
+O00027,2025-05-27,C0024,64.0,Male,Mysuru,Groceries,Rice,5,250.2,0.1,UPI,1125.9
+O00028,2025-10-28,C0115,50.0,Male,Bengaluru,Electronics,Headphones,1,4368.56,0.1,Card,3931.7
+O00029,2025-07-19,C0290,49.0,Female,Bengaluru,Home & Kitchen,Cookware,3,1866.89,0.0,Card,5600.67
+O00030,2025-06-11,C0025,33.0,Female,Hubballi,Home & Kitchen,Bedsheet,1,1227.27,0.1,Cash,1104.54
+O00031,2025-06-14,C0144,56.0,Female,Mysuru,Clothing,T-Shirt,2,2037.79,0.2,UPI,3260.46
+O00032,2025-03-24,C0055,48.0,Female,Hubballi,Beauty,Face Wash,2,170.9,0.0,,341.8
+O00033,2025-02-03,C0343,19.0,Female,Bengaluru,Clothing,Jacket,4,858.56,0.2,Card,2747.39
+O00034,2025-07-22,C0225,57.0,Female,Mangaluru,Groceries,Snacks,3,222.58,0.05,UPI,634.35
+O00035,2025-11-21,C0258,35.0,Female,Mysuru,Beauty,Face Wash,5,1183.9,0.0,Card,5919.5
+O00036,2025-01-24,C0274,40.0,Male,Bengaluru,Clothing,Jacket,2,1853.42,0.0,Card,3706.84
+O00037,2025-11-10,C0090,41.0,Male,Mangaluru,Home & Kitchen,Bottle,4,1910.69,0.1,UPI,6878.48
+O00038,2025-10-30,C0020,57.0,Male,Mangaluru,Clothing,Jacket,4,310.97,0.1,UPI,1119.49
+O00039,2025-04-12,C0160,30.0,Female,Hubballi,Home & Kitchen,Storage Box,5,675.28,0.0,UPI,3376.4
+O00040,2025-08-19,C0075,36.0,Female,Hubballi,Groceries,Snacks,2,526.66,0.1,Cash,947.99
+O00041,2025-03-02,C0129,19.0,Male,Mandya,Electronics,Keyboard,4,2208.74,0.0,UPI,8834.96
+O00042,2025-10-04,C0128,34.0,Female,Bengaluru,Clothing,Jacket,1,2333.42,0.05,UPI,2216.75
+O00043,2025-09-13,C0313,22.0,Male,Bengaluru,Clothing,Dress,3,1982.39,0.15,UPI,5055.09
+O00044,2025-05-10,C0128,45.0,Other,Hubballi,Electronics,Keyboard,3,2513.23,0.1,UPI,6785.72
+O00045,2025-01-25,C0061,60.0,Male,Mangaluru,Electronics,Mouse,5,3872.82,0.1,UPI,17427.69
+O00046,2025-12-21,C0384,40.0,Female,Hubballi,Clothing,Dress,4,2445.89,0.1,Card,8805.2
+O00047,2025-06-12,C0020,61.0,Male,Mandya,Electronics,Keyboard,5,2574.41,0.2,UPI,10297.64
+O00048,2025-11-22,C0082,64.0,Female,Mandya,Electronics,Speaker,5,3391.37,0.0,UPI,16956.85
+O00049,2025-09-05,C0139,20.0,Female,Hubballi,Home & Kitchen,Bedsheet,3,2768.19,0.0,UPI,8304.57
+O00050,2025-10-12,C0026,42.0,Female,Mangaluru,Groceries,Snacks,4,236.51,0.0,UPI,946.04
+O00051,2025-10-05,C0360,43.0,Male,Bengaluru,Home & Kitchen,Bottle,1,2676.69,0.1,UPI,2409.02
+O00052,2025-03-13,C0142,36.0,Male,Mandya,Clothing,T-Shirt,3,514.6,0.1,Card,1389.42
+O00053,2025-05-13,C0313,57.0,Female,Bengaluru,Beauty,Face Wash,1,813.29,0.1,Card,731.96
+O00054,2025-06-20,C0054,36.0,Female,Mangaluru,Groceries,Cooking Oil,4,637.13,0.0,Cash,2548.52
+O00055,2025-07-01,C0209,20.0,Male,Mysuru,Electronics,Keyboard,5,3265.73,0.0,UPI,16328.65
+O00056,2025-01-16,C0051,44.0,Male,Hubballi,Electronics,Headphones,4,2729.91,0.1,Cash,9827.68
+O00057,2025-07-19,C0093,27.0,Female,Hubballi,Groceries,Rice,5,513.01,0.2,Card,2052.04
+O00058,2025-02-26,C0163,35.0,Female,Mysuru,Electronics,Speaker,2,1182.49,0.0,UPI,2364.98
+O00059,2025-09-29,C0346,42.0,Male,Mangaluru,Groceries,Snacks,5,211.68,0.0,UPI,1058.4
+O00060,2025-09-07,C0123,52.0,Male,Mysuru,Beauty,Moisturizer,3,396.89,0.0,Cash,1190.67
+O00061,2025-12-03,C0302,31.0,Male,Bengaluru,Electronics,Mouse,4,3190.01,0.05,UPI,12122.04
+O00062,2025-09-29,C0037,36.0,Female,Bengaluru,Electronics,Mouse,4,2488.55,0.0,UPI,9954.2
+O00063,2025-05-14,C0101,21.0,Female,Mandya,Beauty,Face Wash,4,368.92,0.0,Card,1475.68
+O00064,2025-12-20,C0242,36.0,Female,Hubballi,Groceries,Rice,2,712.11,0.1,UPI,1281.8
+O00065,2025-05-30,C0188,45.0,Female,Mandya,Electronics,Speaker,4,2182.65,0.0,Net Banking,8730.6
+O00066,2025-04-29,C0201,47.0,Male,Bengaluru,Beauty,Shampoo,4,590.63,0.05,UPI,2244.39
+O00067,2025-11-27,C0272,32.0,Female,Mysuru,Beauty,Moisturizer,5,550.67,0.0,UPI,2753.35
+O00068,2025-05-16,C0031,20.0,Male,Hubballi,Groceries,Cooking Oil,3,186.46,0.15,UPI,475.47
+O00069,2025-01-28,C0279,45.0,Male,,Groceries,Coffee,3,598.72,0.05,UPI,1706.35
+O00070,2025-06-21,C0346,49.0,Other,Mandya,Clothing,T-Shirt,3,1286.61,0.0,Cash,3859.83
+O00071,2025-10-18,C0307,22.0,Male,Mysuru,Electronics,Keyboard,1,573.16,0.0,Cash,573.16
+O00072,2025-03-11,C0114,42.0,Male,Bengaluru,Groceries,Rice,1,773.01,0.1,Net Banking,695.71
+O00073,2025-06-18,C0141,22.0,Female,Mandya,Clothing,Jeans,1,2094.68,0.15,Card,1780.48
+O00074,2025-02-17,C0385,39.0,Female,Hubballi,Groceries,Snacks,4,592.67,0.0,UPI,2370.68
+O00075,2025-09-08,C0316,48.0,Female,Bengaluru,Home & Kitchen,Bedsheet,3,2626.91,0.0,UPI,7880.73
+O00076,2025-06-23,C0373,52.0,Other,Mandya,Electronics,Speaker,5,4580.63,0.0,UPI,22903.15
+O00077,2025-05-01,C0366,52.0,Male,Hubballi,Groceries,Rice,4,303.12,0.1,Cash,1091.23
+O00078,2025-03-24,C0174,54.0,Female,Bengaluru,Clothing,T-Shirt,1,1644.11,0.15,Card,1397.49
+O00079,2025-07-26,C0052,29.0,Female,,Beauty,Shampoo,1,769.69,0.05,Card,731.21
+O00080,2025-09-02,C0092,58.0,Female,Mysuru,Clothing,Jeans,2,888.06,0.0,Card,1776.12
+O00081,2025-12-10,C0118,34.0,Female,,Groceries,Rice,5,216.46,0.1,Cash,974.07
+O00082,2025-06-09,C0334,35.0,Male,Mysuru,Groceries,Snacks,1,135.43,0.1,UPI,121.89
+O00083,2025-02-28,C0111,55.0,Female,Bengaluru,Clothing,T-Shirt,1,1750.49,0.0,Card,1750.49
+O00084,2025-10-31,C0145,33.0,Male,Mysuru,Groceries,Cooking Oil,1,635.69,0.0,Card,635.69
+O00085,2025-08-18,C0341,21.0,Male,Mangaluru,Home & Kitchen,Bedsheet,3,2318.72,0.05,Cash,6608.35
+O00086,2025-09-13,C0066,52.0,Female,Bengaluru,Groceries,Cooking Oil,5,287.21,0.1,UPI,1292.44
+O00087,2025-02-05,C0266,49.0,Female,Mangaluru,Home & Kitchen,Bottle,4,734.99,0.1,UPI,2645.96
+O00088,2025-04-25,C0221,45.0,Other,Mangaluru,Beauty,Shampoo,3,598.98,0.1,Card,1617.25
+O00089,2025-10-08,C0394,24.0,Male,Mysuru,Clothing,Jacket,1,1502.99,0.15,Cash,1277.54
+O00090,2025-10-31,C0196,48.0,Female,Bengaluru,Groceries,Coffee,2,739.32,0.0,Net Banking,1478.64
+O00091,2025-06-08,C0209,27.0,Female,,Electronics,Keyboard,3,4436.7,0.0,Card,13310.1
+O00092,2025-10-21,C0341,44.0,Male,Mysuru,Home & Kitchen,Bottle,2,2760.77,0.0,UPI,5521.54
+O00093,2025-11-04,C0397,42.0,Male,Mandya,Groceries,Rice,4,687.7,0.15,UPI,2338.18
+O00094,2025-05-22,C0292,55.0,Male,Bengaluru,Clothing,Jacket,5,2422.08,0.1,Card,10899.36
+O00095,2025-11-24,C0280,64.0,Male,Mysuru,Electronics,Keyboard,2,2594.75,0.0,UPI,5189.5
+O00096,2025-04-16,C0351,27.0,Male,Mandya,Beauty,Face Wash,2,152.22,0.0,Card,304.44
+O00097,2025-03-29,C0392,23.0,Female,Mandya,Clothing,Dress,1,483.84,0.1,Cash,435.46
+O00098,2025-09-07,C0294,44.0,Male,Hubballi,Groceries,Rice,4,342.71,0.1,UPI,1233.76
+O00099,2025-08-21,C0117,63.0,Female,Mangaluru,Electronics,Speaker,3,1659.59,0.1,UPI,4480.89
+O00100,2025-02-21,C0257,25.0,Male,Bengaluru,Beauty,Moisturizer,2,286.93,0.0,UPI,573.86
+O00101,2025-10-31,C0095,41.0,Other,Mandya,Electronics,Speaker,2,4789.42,0.15,UPI,8142.01
+O00102,2025-03-14,C0201,37.0,Other,Mysuru,Electronics,Speaker,1,1379.39,0.1,Card,1241.45
+O00103,2025-10-21,C0178,33.0,Male,Bengaluru,Home & Kitchen,Cookware,3,2884.23,0.1,UPI,7787.42
+O00104,2025-01-03,C0396,49.0,Male,Mandya,Beauty,Sunscreen,4,936.92,0.1,UPI,3372.91
+O00105,2025-10-18,C0222,32.0,Male,Mysuru,Electronics,Headphones,2,3384.26,0.15,UPI,5753.24
+O00106,2025-10-15,C0384,41.0,Other,Hubballi,Groceries,Coffee,1,557.01,0.15,UPI,473.46
+O00107,2025-10-12,C0324,58.0,Male,Mandya,Home & Kitchen,Bottle,3,1094.7,0.1,Card,2955.69
+O00108,2025-08-31,C0340,36.0,Female,Mangaluru,Beauty,Shampoo,4,811.07,0.05,Card,3082.07
+O00109,2025-06-22,C0068,19.0,Female,Bengaluru,Clothing,Dress,2,710.72,0.05,Card,1350.37
+O00110,2025-09-15,C0311,60.0,Male,Hubballi,Groceries,Coffee,2,753.28,0.15,Card,1280.58
+O00111,2025-04-12,C0101,31.0,Male,Bengaluru,Home & Kitchen,Bottle,1,1010.11,0.1,UPI,909.1
+O00112,2025-10-12,C0232,55.0,Male,Hubballi,Home & Kitchen,Cookware,4,877.28,0.0,Card,3509.12
+O00113,2025-07-22,C0195,,Male,Mandya,Home & Kitchen,Storage Box,5,2176.81,0.0,UPI,10884.05
+O00114,2025-06-17,C0104,43.0,Female,Mangaluru,Groceries,Cooking Oil,4,542.34,0.15,Net Banking,1843.96
+O00115,2025-07-04,C0394,22.0,Female,Bengaluru,Electronics,Keyboard,3,2530.85,0.15,UPI,6453.67
+O00116,2025-07-27,C0351,63.0,Male,Hubballi,Beauty,Shampoo,4,795.69,0.2,UPI,2546.21
+O00117,2025-01-14,C0230,50.0,Female,Mysuru,Home & Kitchen,Cookware,2,604.56,0.05,UPI,1148.66
+O00118,2025-02-21,C0005,38.0,Male,Mysuru,Home & Kitchen,Bedsheet,1,2068.99,0.1,Cash,1862.09
+O00119,2025-03-31,C0074,58.0,Male,Mandya,Electronics,Keyboard,2,1717.75,0.15,UPI,2920.18
+O00120,2025-02-11,C0091,55.0,Male,Hubballi,Electronics,Speaker,4,1727.76,0.0,Net Banking,6911.04
+O00121,2025-06-10,C0389,54.0,Female,Hubballi,Home & Kitchen,Bedsheet,4,612.21,0.0,UPI,2448.84
+O00122,2025-09-01,C0162,26.0,Male,Hubballi,Electronics,Speaker,5,1995.7,0.2,Cash,7982.8
+O00123,2025-08-27,C0019,48.0,Female,Mandya,Beauty,Sunscreen,5,464.38,0.0,Card,2321.9
+O00124,2025-06-21,C0235,31.0,Female,Hubballi,Clothing,T-Shirt,2,1299.19,0.1,UPI,2338.54
+O00125,2025-11-09,C0381,21.0,Female,Mandya,Home & Kitchen,Cookware,1,692.7,0.1,UPI,623.43
+O00126,2025-07-26,C0225,34.0,Female,Mandya,Beauty,Shampoo,2,312.31,0.1,UPI,562.16
+O00127,2025-01-29,C0178,22.0,Male,Mysuru,Clothing,T-Shirt,5,1491.82,0.0,Cash,7459.1
+O00128,2025-10-07,C0071,23.0,Male,Mangaluru,Clothing,T-Shirt,5,583.53,0.1,Cash,2625.88
+O00129,2025-07-29,C0352,52.0,Female,Bengaluru,Groceries,Snacks,1,566.67,0.0,UPI,566.67
+O00130,2025-08-20,C0042,42.0,Male,Mysuru,Groceries,Coffee,1,757.96,0.15,UPI,644.27
+O00131,2025-07-26,C0374,37.0,Male,Bengaluru,Clothing,T-Shirt,3,1238.95,0.0,UPI,3716.85
+O00132,2025-07-22,C0089,27.0,Male,Mangaluru,Groceries,Coffee,4,725.83,0.1,UPI,2612.99
+O00133,2025-02-03,C0056,55.0,Male,Bengaluru,Beauty,Shampoo,5,208.15,0.1,Card,936.68
+O00134,2025-07-24,C0140,48.0,Male,Bengaluru,Groceries,Rice,4,82.22,0.0,UPI,328.88
+O00135,2025-10-18,C0002,46.0,Female,Bengaluru,Electronics,Headphones,2,3746.16,0.0,UPI,7492.32
+O00136,2025-04-21,C0006,27.0,Female,Mandya,Clothing,Dress,1,1974.25,0.1,Cash,1776.82
+O00137,2025-08-09,C0075,23.0,Male,Mangaluru,Clothing,Dress,4,2154.73,0.0,Cash,8618.92
+O00138,2025-01-12,C0277,23.0,Male,Mangaluru,Electronics,Mouse,3,755.68,0.0,Cash,2267.04
+O00139,2025-05-07,C0326,19.0,Male,Mysuru,Electronics,Keyboard,5,3996.08,0.05,UPI,18981.38
+O00140,2025-06-09,C0100,64.0,Female,Bengaluru,Groceries,Snacks,3,332.4,0.15,Net Banking,847.62
+O00141,2025-12-25,C0258,35.0,Female,Mangaluru,Clothing,Dress,3,967.34,0.1,Card,2611.82
+O00142,2025-03-20,C0141,49.0,Male,Bengaluru,Beauty,Face Wash,2,290.33,0.05,Card,551.63
+O00143,2025-04-11,C0174,65.0,Female,Mysuru,Clothing,Dress,1,2491.23,0.2,UPI,1992.98
+O00144,2025-05-30,C0134,62.0,Male,Bengaluru,Electronics,Headphones,5,786.49,0.05,Cash,3735.83
+O00145,2025-12-29,C0357,33.0,Male,Mangaluru,Home & Kitchen,Bottle,5,2506.97,0.05,Card,11908.11
+O00146,2025-11-08,C0205,41.0,Female,Mangaluru,Beauty,Shampoo,1,803.44,0.05,Cash,763.27
+O00147,2025-01-13,C0203,40.0,Female,Mysuru,Clothing,Jacket,4,1917.18,0.0,Card,7668.72
+O00148,2025-03-27,C0344,19.0,Female,Mangaluru,Electronics,Headphones,2,3702.73,0.0,Cash,7405.46
+O00149,2025-10-27,C0263,54.0,Female,Mysuru,Electronics,Mouse,3,4362.96,0.1,Card,11779.99
+O00150,2025-01-22,C0060,45.0,Male,Mangaluru,Groceries,Coffee,5,187.84,0.0,Net Banking,939.2
+O00151,2025-11-09,C0076,35.0,Male,Mandya,Groceries,Coffee,5,50.62,0.1,UPI,227.79
+O00152,2025-04-13,C0137,44.0,Female,Mysuru,Clothing,Dress,1,1616.76,0.0,UPI,1616.76
+O00153,2025-12-01,C0040,53.0,Male,Bengaluru,Electronics,Mouse,2,2092.36,0.05,Card,3975.48
+O00154,2025-04-18,C0277,18.0,Female,Hubballi,Groceries,Rice,5,142.84,0.0,Card,714.2
+O00155,2025-06-08,C0199,49.0,Female,Mandya,Beauty,Face Wash,5,304.75,0.1,Card,1371.38
+O00156,2025-08-30,C0018,59.0,Male,Mangaluru,Groceries,Rice,1,298.81,0.1,Card,268.93
+O00157,2025-02-16,C0161,52.0,Male,Mangaluru,Groceries,Rice,5,102.68,0.05,Card,487.73
+O00158,2025-07-23,C0332,47.0,Male,Mysuru,Electronics,Keyboard,3,756.11,0.0,Cash,2268.33
+O00159,2025-07-04,C0363,22.0,Female,Hubballi,Clothing,Jeans,3,2315.26,0.0,UPI,6945.78
+O00160,2025-10-14,C0385,53.0,Male,Bengaluru,Clothing,Jeans,1,986.63,0.15,Cash,838.64
+O00161,2025-12-30,C0370,54.0,Female,Mangaluru,Home & Kitchen,Storage Box,4,2949.36,0.0,UPI,11797.44
+O00162,2025-08-31,C0244,41.0,Other,Mandya,Beauty,Moisturizer,4,1160.8,0.1,Card,4178.88
+O00163,2025-05-30,C0371,45.0,Male,Mandya,Beauty,Face Wash,4,256.83,0.0,Cash,1027.32
+O00164,2025-05-29,C0383,47.0,Male,Bengaluru,Beauty,Shampoo,4,886.42,0.0,UPI,3545.68
+O00165,2025-06-02,C0255,23.0,Female,Hubballi,Beauty,Shampoo,5,760.89,0.1,UPI,3424.0
+O00166,2025-10-25,C0166,30.0,Female,Mysuru,Beauty,Sunscreen,5,859.71,0.05,UPI,4083.62
+O00167,2025-04-28,C0387,56.0,Male,Hubballi,Electronics,Mouse,4,932.86,0.0,Card,3731.44
+O00168,2025-03-02,C0167,64.0,Female,Bengaluru,Electronics,Headphones,5,1348.52,0.2,UPI,5394.08
+O00169,2025-05-03,C0067,30.0,Male,Hubballi,Clothing,Jacket,4,468.61,0.0,UPI,1874.44
+O00170,2025-01-09,C0043,37.0,Male,Mysuru,Groceries,Coffee,4,503.1,0.05,Cash,1911.78
+O00171,2025-02-08,C0227,61.0,Other,Mysuru,Electronics,Headphones,3,4939.66,0.05,UPI,14078.03
+O00172,2025-02-02,C0015,25.0,Female,Mysuru,Home & Kitchen,Bedsheet,4,2065.16,0.05,Card,7847.61
+O00173,2025-10-09,C0048,30.0,Male,Mandya,Groceries,Rice,1,583.07,0.1,Card,524.76
+O00174,2025-09-21,C0098,20.0,Female,Bengaluru,Groceries,Snacks,3,788.44,0.0,UPI,2365.32
+O00175,2025-09-12,C0212,29.0,Female,Mandya,Electronics,Speaker,3,3551.05,0.15,UPI,9055.18
+O00176,2025-06-18,C0192,48.0,Male,Hubballi,Clothing,Jeans,5,388.4,0.1,Net Banking,1747.8
+O00177,2025-09-19,C0205,34.0,Female,Mysuru,Electronics,Keyboard,1,4401.53,0.2,Card,3521.22
+O00178,2025-02-28,C0204,65.0,Male,Mandya,Home & Kitchen,Bedsheet,4,1189.33,0.15,UPI,4043.72
+O00179,2025-11-25,C0398,60.0,Male,Mangaluru,Groceries,Cooking Oil,1,53.27,0.15,Cash,45.28
+O00180,2025-07-02,C0088,60.0,Other,Mandya,Home & Kitchen,Bottle,5,1595.62,0.1,Card,7180.29
+O00181,2025-12-09,C0190,52.0,Other,Hubballi,Clothing,Jeans,5,2361.43,0.05,UPI,11216.79
+O00182,2025-02-25,C0246,51.0,Male,Mangaluru,Clothing,T-Shirt,2,866.13,0.05,Card,1645.65
+O00183,2025-07-01,C0110,42.0,Female,Mysuru,Clothing,Jacket,5,1381.33,0.1,Card,6215.98
+O00184,2025-09-12,C0073,65.0,Male,Mandya,Home & Kitchen,Bottle,3,645.26,0.05,UPI,1838.99
+O00185,2025-06-30,C0019,22.0,Female,Bengaluru,Home & Kitchen,Bedsheet,5,314.42,0.1,Cash,1414.89
+O00186,2025-06-12,C0131,52.0,Male,Mysuru,Electronics,Keyboard,4,862.45,0.0,UPI,3449.8
+O00187,2025-03-02,C0102,24.0,Male,Hubballi,Beauty,Sunscreen,1,899.71,0.15,UPI,764.75
+O00188,2025-05-20,C0079,34.0,Male,Bengaluru,Electronics,Mouse,2,4388.34,0.0,UPI,8776.68
+O00189,2025-03-29,C0109,30.0,Female,Mysuru,Beauty,Face Wash,3,257.63,0.15,Cash,656.96
+O00190,2025-04-21,C0279,46.0,Female,Bengaluru,Electronics,Keyboard,2,1797.43,0.0,Card,3594.86
+O00191,2025-09-07,C0332,55.0,Female,Hubballi,Clothing,T-Shirt,1,729.06,0.0,Cash,729.06
+O00192,2025-08-19,C0207,21.0,Female,Mandya,Home & Kitchen,Bottle,5,226.54,0.15,UPI,962.8
+O00193,2025-08-10,C0027,46.0,Female,Hubballi,Electronics,Speaker,5,2990.44,0.15,Cash,12709.37
+O00194,2025-05-13,C0295,28.0,Female,Mandya,Clothing,Dress,3,1839.83,0.1,Card,4967.54
+O00195,2025-12-17,C0061,21.0,Female,Mysuru,Clothing,Jacket,2,1725.33,0.2,UPI,2760.53
+O00196,2025-02-01,C0023,38.0,Male,Bengaluru,Clothing,Dress,1,1153.72,0.0,UPI,1153.72
+O00197,2025-05-06,C0228,45.0,Female,Mysuru,Home & Kitchen,Bottle,5,1731.78,0.15,Cash,7360.06
+O00198,2025-02-13,C0171,27.0,Male,Mandya,Home & Kitchen,Bottle,2,418.18,0.05,UPI,794.54
+O00199,2025-05-04,C0125,36.0,Female,Bengaluru,Beauty,Shampoo,1,269.73,0.05,Card,256.24
+O00200,2025-12-18,C0387,63.0,Male,Hubballi,Clothing,T-Shirt,2,2349.95,0.05,Card,4464.9
+O00201,2025-05-14,C0037,34.0,Female,Bengaluru,Groceries,Snacks,3,621.13,0.0,UPI,1863.39
+O00202,2025-11-28,C0022,65.0,Male,Bengaluru,Clothing,T-Shirt,4,2330.03,0.1,Net Banking,8388.11
+O00203,2025-06-30,C0235,58.0,Male,Hubballi,Clothing,Jacket,2,2316.7,0.1,Cash,4170.06
+O00204,2025-09-13,C0168,35.0,Male,Mandya,Electronics,Speaker,5,3422.27,0.0,Card,17111.35
+O00205,2025-06-16,C0321,45.0,Female,Mysuru,Beauty,Moisturizer,4,1121.06,0.15,Card,3811.6
+O00206,2025-04-08,C0017,52.0,Male,Mandya,Beauty,Face Wash,5,558.37,0.05,Card,2652.26
+O00207,2025-10-06,C0168,40.0,Female,Bengaluru,Home & Kitchen,Cookware,2,160.31,0.0,Cash,320.62
+O00208,2025-12-20,C0059,37.0,Female,Mangaluru,Groceries,Cooking Oil,4,96.93,0.1,UPI,348.95
+O00209,2025-04-07,C0017,33.0,Female,Mandya,Groceries,Snacks,2,132.12,0.0,UPI,264.24
+O00210,2025-10-12,C0186,24.0,Male,Mangaluru,Groceries,Coffee,4,121.52,0.0,UPI,486.08
+O00211,2025-04-06,C0294,19.0,Female,Hubballi,Groceries,Coffee,4,313.78,0.1,Card,1129.61
+O00212,2025-09-19,C0064,34.0,Male,Mangaluru,Clothing,Dress,2,1842.8,0.0,Card,3685.6
+O00213,2025-10-15,C0337,56.0,Female,Bengaluru,Electronics,Speaker,5,4057.92,0.0,UPI,20289.6
+O00214,2025-06-14,C0208,29.0,Female,Bengaluru,Electronics,Mouse,5,3155.96,0.1,Net Banking,14201.82
+O00215,2025-09-26,C0193,26.0,Female,Mandya,Beauty,Face Wash,5,261.08,0.0,UPI,1305.4
+O00216,2025-04-10,C0370,33.0,Female,Mandya,Groceries,Cooking Oil,2,610.93,0.15,UPI,1038.58
+O00217,2025-01-29,C0132,46.0,Male,Bengaluru,Beauty,Sunscreen,4,490.28,0.1,UPI,1765.01
+O00218,2025-02-05,C0081,28.0,Male,Hubballi,Electronics,Speaker,1,558.47,0.0,Card,558.47
+O00219,2025-06-13,C0315,28.0,Male,Hubballi,Groceries,Coffee,1,260.44,0.05,UPI,247.42
+O00220,2025-11-26,C0043,23.0,Female,Bengaluru,Electronics,Headphones,5,1987.7,0.0,Card,9938.5
+O00221,2025-02-16,C0349,33.0,Female,Mangaluru,Clothing,Jacket,1,903.34,0.1,Card,813.01
+O00222,2025-06-16,C0331,28.0,Male,Hubballi,Electronics,Speaker,5,4153.42,0.0,UPI,20767.1
+O00223,2025-09-14,C0391,57.0,Female,Mysuru,Electronics,Speaker,3,3919.67,0.15,Net Banking,9995.16
+O00224,2025-03-15,C0185,61.0,Female,Bengaluru,Beauty,Face Wash,2,865.11,0.0,UPI,1730.22
+O00225,2025-09-21,C0249,35.0,Male,Mangaluru,Clothing,Jeans,1,605.81,0.1,Card,545.23
+O00226,2025-04-22,C0354,22.0,Female,Mandya,Groceries,Coffee,4,655.88,0.0,UPI,2623.52
+O00227,2025-10-23,C0053,22.0,Female,Mangaluru,Groceries,Rice,4,557.88,0.0,Card,2231.52
+O00228,2025-07-31,C0123,33.0,Female,Mandya,Clothing,Dress,3,728.64,0.05,Cash,2076.62
+O00229,2025-07-19,C0189,40.0,Male,Mysuru,Groceries,Rice,5,536.07,0.1,UPI,2412.32
+O00230,2025-03-06,C0252,43.0,Female,Mandya,Electronics,Keyboard,2,2675.8,0.2,UPI,4281.28
+O00231,2025-06-19,C0272,32.0,Male,Mandya,Beauty,Sunscreen,3,583.29,0.0,UPI,1749.87
+O00232,2025-11-09,C0370,35.0,Female,Hubballi,Home & Kitchen,Bedsheet,2,469.55,0.0,UPI,939.1
+O00233,2025-01-08,C0196,31.0,Female,Mysuru,Home & Kitchen,Storage Box,3,1627.17,0.05,Net Banking,4637.43
+O00234,2025-10-04,C0069,42.0,Female,Mysuru,Groceries,Coffee,1,124.95,0.05,Card,118.7
+O00235,2025-06-29,C0076,51.0,Male,Mysuru,Electronics,Speaker,3,1239.14,0.15,Card,3159.81
+O00236,2025-09-20,C0321,20.0,Female,Mandya,Beauty,Shampoo,3,245.8,0.15,Net Banking,626.79
+O00237,2025-08-31,C0185,40.0,Male,Hubballi,Clothing,T-Shirt,3,2399.04,0.15,Cash,6117.55
+O00238,2025-06-07,C0253,49.0,Female,Mangaluru,Electronics,Mouse,3,1781.89,0.0,Cash,5345.67
+O00239,2025-04-23,C0226,50.0,Female,Hubballi,Clothing,Jeans,4,1081.45,0.05,UPI,4109.51
+O00240,2025-08-17,C0326,45.0,Female,Hubballi,Home & Kitchen,Bedsheet,3,1067.93,0.1,UPI,2883.41
+O00241,2025-02-21,C0088,43.0,Male,Mangaluru,Groceries,Coffee,2,723.69,0.0,UPI,1447.38
+O00242,2025-08-02,C0069,50.0,Female,Mangaluru,Home & Kitchen,Cookware,2,1754.45,0.1,UPI,3158.01
+O00243,2025-02-04,C0294,36.0,Male,Bengaluru,Home & Kitchen,Cookware,4,2769.61,0.0,UPI,11078.44
+O00244,2025-08-26,C0174,45.0,Male,Hubballi,Electronics,Mouse,5,1849.66,0.0,UPI,9248.3
+O00245,2025-08-18,C0327,33.0,Male,Mangaluru,Beauty,Moisturizer,4,226.32,0.15,UPI,769.49
+O00246,2025-01-31,C0052,39.0,Male,Hubballi,Clothing,Jeans,4,1523.68,0.0,UPI,6094.72
+O00247,2025-10-04,C0109,23.0,Male,Hubballi,Groceries,Snacks,5,309.15,0.2,UPI,1236.6
+O00248,2025-06-01,C0385,34.0,Male,Bengaluru,Electronics,Mouse,5,4108.58,0.0,UPI,20542.9
+O00249,2025-10-15,C0338,24.0,Female,Mysuru,Beauty,Sunscreen,3,1067.37,0.0,UPI,3202.11
+O00250,2025-01-16,C0026,28.0,Male,Hubballi,Clothing,Jeans,1,1339.66,0.0,Card,1339.66
+O00251,2025-03-07,C0327,38.0,Male,Mandya,Electronics,Headphones,4,4871.12,0.0,Card,19484.48
+O00252,2025-06-30,C0027,42.0,Female,Hubballi,Clothing,T-Shirt,4,1516.63,0.05,Card,5763.19
+O00253,2025-03-10,C0049,63.0,Male,Mangaluru,Electronics,Speaker,2,1719.14,0.0,UPI,3438.28
+O00254,2025-05-01,C0360,19.0,Male,Bengaluru,Electronics,Speaker,5,2700.39,0.1,UPI,12151.76
+O00255,2025-08-30,C0051,61.0,Female,Bengaluru,Groceries,Rice,5,77.98,0.15,UPI,331.42
+O00256,2025-02-22,C0121,33.0,Male,Mangaluru,Clothing,Jacket,2,2068.8,0.05,UPI,3930.72
+O00257,2025-09-05,C0055,52.0,Female,Bengaluru,Beauty,Moisturizer,3,211.58,0.0,UPI,634.74
+O00258,2025-02-07,C0239,50.0,Female,Bengaluru,Clothing,T-Shirt,1,979.25,0.05,Net Banking,930.29
+O00259,2025-03-05,C0023,64.0,Female,Bengaluru,Home & Kitchen,Cookware,1,1761.15,0.1,UPI,1585.04
+O00260,2025-08-03,C0115,23.0,Male,Mangaluru,Groceries,Cooking Oil,2,82.23,0.1,UPI,148.01
+O00261,2025-10-17,C0131,64.0,Female,Mysuru,Groceries,Snacks,2,109.49,0.0,Card,218.98
+O00262,2025-03-04,C0260,,Male,Mysuru,Groceries,Snacks,2,572.09,0.05,Card,1086.97
+O00263,2025-04-20,C0199,60.0,Female,Mysuru,Groceries,Rice,1,103.83,0.05,UPI,98.64
+O00264,2025-12-04,C0077,49.0,Female,Mangaluru,Beauty,Face Wash,3,624.79,0.0,UPI,1874.37
+O00265,2025-12-28,C0186,41.0,Male,Mysuru,Clothing,Jeans,4,1045.13,0.0,Net Banking,4180.52
+O00266,2025-08-01,C0184,37.0,Female,Mandya,Electronics,Headphones,2,1526.36,0.2,UPI,2442.18
+O00267,2025-06-13,C0142,22.0,Male,Mysuru,Groceries,Cooking Oil,3,191.58,0.0,Card,574.74
+O00268,2025-05-07,C0214,56.0,Female,Mandya,Home & Kitchen,Bottle,2,2325.72,0.0,Cash,4651.44
+O00269,2025-08-12,C0131,52.0,Other,Mysuru,Electronics,Headphones,4,4781.94,0.0,UPI,19127.76
+O00270,2025-08-04,C0134,62.0,Male,Mysuru,Clothing,T-Shirt,4,608.4,0.1,Card,2190.24
+O00271,2025-04-18,C0314,53.0,Female,Mandya,Beauty,Shampoo,5,1155.65,0.05,UPI,5489.34
+O00272,2025-01-09,C0101,63.0,Female,Mangaluru,Home & Kitchen,Storage Box,1,1845.07,0.0,UPI,1845.07
+O00273,2025-02-25,C0132,60.0,Female,Mysuru,Beauty,Face Wash,5,805.83,0.05,UPI,3827.69
+O00274,2025-12-16,C0057,38.0,Male,Mandya,Groceries,Snacks,2,582.44,0.1,Net Banking,1048.39
+O00275,2025-06-02,C0280,51.0,Male,Hubballi,Groceries,Coffee,1,578.09,0.0,UPI,578.09
+O00276,2025-06-26,C0283,30.0,Female,Mangaluru,Clothing,T-Shirt,4,2103.58,0.15,UPI,7152.17
+O00277,2025-06-20,C0272,56.0,Female,Mangaluru,Beauty,Shampoo,1,631.82,0.0,Net Banking,631.82
+O00278,2025-10-13,C0068,47.0,Male,Bengaluru,Clothing,Jacket,1,1473.39,0.0,UPI,1473.39
+O00279,2025-01-24,C0181,39.0,Female,Hubballi,Home & Kitchen,Bottle,5,1072.91,0.2,Cash,4291.64
+O00280,2025-01-31,C0117,48.0,Male,Mysuru,Clothing,T-Shirt,2,531.57,0.15,Card,903.67
+O00281,2025-04-11,C0306,31.0,Male,Mangaluru,Groceries,Snacks,3,548.48,0.0,Card,1645.44
+O00282,2025-06-27,C0135,47.0,Female,Mandya,Home & Kitchen,Bedsheet,2,245.79,0.15,Cash,417.84
+O00283,2025-09-02,C0167,40.0,Male,Mysuru,Groceries,Coffee,1,256.73,0.05,Card,243.89
+O00284,2025-06-29,C0182,33.0,Female,Hubballi,Beauty,Sunscreen,1,203.65,0.0,UPI,203.65
+O00285,2025-06-11,C0305,64.0,Female,Mangaluru,Clothing,Dress,1,719.6,0.15,Net Banking,611.66
+O00286,2025-12-09,C0282,21.0,Male,Bengaluru,Groceries,Coffee,3,529.05,0.1,Net Banking,1428.44
+O00287,2025-02-28,C0328,54.0,Male,Mysuru,Clothing,Jacket,3,1682.65,0.0,Cash,5047.95
+O00288,2025-07-28,C0172,28.0,Male,Mangaluru,Clothing,T-Shirt,1,1226.32,0.1,Card,1103.69
+O00289,2025-07-17,C0328,28.0,Male,Mandya,Clothing,Jeans,2,498.38,0.05,Card,946.92
+O00290,2025-06-22,C0349,25.0,Female,Mysuru,Electronics,Keyboard,2,2450.18,0.0,Card,4900.36
+O00291,2025-10-22,C0210,22.0,Male,Hubballi,Electronics,Headphones,3,2087.35,0.2,UPI,5009.64
+O00292,2025-04-08,C0272,23.0,Male,Mangaluru,Groceries,Snacks,5,590.34,0.05,Card,2804.12
+O00293,2025-12-15,C0364,57.0,Female,Mandya,Groceries,Snacks,4,484.27,0.1,Card,1743.37
+O00294,2025-05-02,C0336,62.0,Female,Bengaluru,Groceries,Coffee,5,418.67,0.1,Card,1884.02
+O00295,2025-07-18,C0111,46.0,Male,Bengaluru,Electronics,Mouse,1,2691.42,0.1,UPI,2422.28
+O00296,2025-07-10,C0287,18.0,Male,Mandya,Clothing,T-Shirt,2,2425.85,0.0,Card,4851.7
+O00297,2025-11-07,C0179,59.0,Female,Mysuru,Electronics,Keyboard,4,3903.32,0.2,Card,12490.62
+O00298,2025-06-10,C0060,46.0,Male,Bengaluru,Home & Kitchen,Bottle,2,1566.39,0.1,UPI,2819.5
+O00299,2025-04-14,C0149,43.0,Female,Bengaluru,Home & Kitchen,Cookware,5,1515.78,0.1,Net Banking,6821.01
+O00300,2025-01-08,C0392,63.0,Female,Mysuru,Clothing,Jacket,3,358.25,0.05,Card,1021.01
+O00301,2025-05-13,C0384,37.0,Female,Mysuru,Groceries,Cooking Oil,2,756.88,0.0,UPI,1513.76
+O00302,2025-10-29,C0315,35.0,Male,Bengaluru,Electronics,Keyboard,5,1936.28,0.0,UPI,9681.4
+O00303,2025-01-04,C0397,55.0,Female,Bengaluru,Clothing,T-Shirt,3,863.07,0.05,Card,2459.75
+O00304,2025-11-24,C0230,43.0,Female,Bengaluru,Electronics,Speaker,5,4997.34,0.0,UPI,24986.7
+O00305,2025-07-18,C0304,52.0,Female,Mangaluru,Clothing,Jacket,3,1881.12,0.1,Cash,5079.02
+O00306,2025-02-21,C0067,51.0,Male,Mandya,Groceries,Snacks,1,85.52,0.15,UPI,72.69
+O00307,2025-04-21,C0120,58.0,Male,Mysuru,Beauty,Shampoo,4,168.07,0.0,UPI,672.28
+O00308,2025-07-22,C0070,33.0,Female,Hubballi,Electronics,Speaker,1,614.76,0.0,UPI,614.76
+O00309,2025-04-26,C0376,21.0,Male,Mangaluru,Groceries,Coffee,4,499.71,0.1,Cash,1798.96
+O00310,2025-02-09,C0246,40.0,Female,Mandya,Groceries,Snacks,3,103.67,0.0,Net Banking,311.01
+O00311,2025-09-01,C0374,49.0,Female,Mysuru,Beauty,Face Wash,4,1126.73,0.15,Cash,3830.88
+O00312,2025-09-03,C0167,57.0,Male,Hubballi,Groceries,Rice,5,752.68,0.05,Card,3575.23
+O00313,2025-02-13,C0162,30.0,Male,Mangaluru,Clothing,Jacket,3,1501.32,0.0,Cash,4503.96
+O00314,2025-04-13,C0271,53.0,Female,Mandya,Groceries,Cooking Oil,5,512.48,0.0,UPI,2562.4
+O00315,2025-03-31,C0228,57.0,Male,Mysuru,Clothing,Jacket,1,942.17,0.15,Card,800.84
+O00316,2025-08-29,C0149,56.0,Female,Mysuru,Beauty,Shampoo,1,170.37,0.0,Net Banking,170.37
+O00317,2025-09-24,C0128,56.0,Male,Bengaluru,Clothing,Dress,5,1922.41,0.1,UPI,8650.85
+O00318,2025-09-23,C0206,65.0,Male,Bengaluru,Groceries,Coffee,3,126.34,0.0,Net Banking,379.02
+O00319,2025-12-09,C0031,49.0,Other,Bengaluru,Electronics,Keyboard,3,885.01,0.0,UPI,2655.03
+O00320,2025-10-08,C0076,35.0,Female,Mandya,Clothing,Dress,1,984.69,0.15,UPI,836.99
+O00321,2025-04-28,C0018,38.0,Male,Mysuru,Beauty,Moisturizer,2,113.71,0.0,Card,227.42
+O00322,2025-02-09,C0063,53.0,Male,Bengaluru,Groceries,Cooking Oil,4,375.53,0.0,Cash,1502.12
+O00323,2025-08-13,C0080,29.0,Female,Hubballi,Clothing,Dress,5,1856.9,0.05,UPI,8820.28
+O00324,2025-12-01,C0031,46.0,Female,Hubballi,Beauty,Sunscreen,5,981.48,0.15,Cash,4171.29
+O00325,2025-12-22,C0023,45.0,Other,Mysuru,Home & Kitchen,Cookware,3,1872.28,0.0,UPI,5616.84
+O00326,2025-03-26,C0328,49.0,Female,Mangaluru,Clothing,Jeans,3,2163.12,0.0,Cash,6489.36
+O00327,2025-03-28,C0074,38.0,Male,Hubballi,Groceries,Rice,1,354.88,0.2,,283.9
+O00328,2025-01-14,C0223,53.0,Female,Mandya,Groceries,Cooking Oil,1,686.58,0.1,UPI,617.92
+O00329,2025-02-21,C0040,21.0,Male,Bengaluru,Groceries,Snacks,3,429.85,0.15,Card,1096.12
+O00330,2025-07-22,C0379,53.0,Female,Mandya,Clothing,Jeans,3,790.68,0.1,Card,2134.84
+O00331,2025-07-19,C0096,56.0,Male,Bengaluru,Clothing,Jeans,1,2377.12,0.1,Card,2139.41
+O00332,2025-05-16,C0300,60.0,Male,Bengaluru,Beauty,Face Wash,3,402.47,0.05,UPI,1147.04
+O00333,2025-04-24,C0257,62.0,Female,Hubballi,Beauty,Shampoo,4,128.82,0.0,UPI,515.28
+O00334,2025-10-30,C0308,34.0,Male,Mangaluru,Home & Kitchen,Bottle,5,841.62,0.1,Net Banking,3787.29
+O00335,2025-06-17,C0252,20.0,Male,Mandya,Beauty,Sunscreen,5,503.36,0.1,Card,2265.12
+O00336,2025-10-23,C0204,49.0,Female,Mysuru,Home & Kitchen,Bedsheet,2,1151.35,0.2,Cash,1842.16
+O00337,2025-12-18,C0309,22.0,Female,Hubballi,Home & Kitchen,Bottle,2,1645.3,0.1,Card,2961.54
+O00338,2025-04-26,C0327,31.0,Male,Mysuru,Home & Kitchen,Bottle,5,2666.91,0.0,Cash,13334.55
+O00339,2025-03-15,C0152,51.0,Male,Mangaluru,Groceries,Snacks,4,269.25,0.05,UPI,1023.15
+O00340,2025-12-14,C0377,46.0,Female,Bengaluru,Clothing,Dress,2,1445.7,0.1,Card,2602.26
+O00341,2025-08-20,C0395,47.0,Male,Bengaluru,Clothing,Dress,4,1048.31,0.05,Card,3983.58
+O00342,2025-04-17,C0289,54.0,Female,Mysuru,Groceries,Rice,1,666.33,0.1,UPI,599.7
+O00343,2025-08-15,C0372,25.0,Female,Bengaluru,Clothing,T-Shirt,3,646.72,0.1,UPI,1746.14
+O00344,2025-07-07,C0043,55.0,Male,Mangaluru,Clothing,T-Shirt,2,527.72,0.0,Card,1055.44
+O00345,2025-11-27,C0217,46.0,Female,Mandya,Groceries,Snacks,5,427.25,0.1,Cash,1922.62
+O00346,2025-04-04,C0261,38.0,Female,Mysuru,Clothing,Dress,1,1778.15,0.1,Card,1600.34
+O00347,2025-12-28,C0372,40.0,Male,Bengaluru,Electronics,Speaker,5,4079.86,0.15,UPI,17339.4
+O00348,2025-12-08,C0049,42.0,Female,Mysuru,Home & Kitchen,Bottle,2,1830.43,0.05,Net Banking,3477.82
+O00349,2025-03-07,C0323,44.0,Female,Mandya,Home & Kitchen,Bottle,1,2355.47,0.1,UPI,2119.92
+O00350,2025-03-02,C0031,34.0,Male,Hubballi,Electronics,Speaker,4,2267.2,0.05,UPI,8615.36
+O00351,2025-07-14,C0144,28.0,Male,Hubballi,Electronics,Speaker,4,647.9,0.05,Net Banking,2462.02
+O00352,2025-01-17,C0278,26.0,Male,Hubballi,Clothing,Jacket,1,555.42,0.0,Cash,555.42
+O00353,2025-04-20,C0117,34.0,Male,Mysuru,Home & Kitchen,Bottle,1,260.36,0.15,Net Banking,221.31
+O00354,2025-06-08,C0334,30.0,Female,Mandya,Home & Kitchen,Bottle,1,1087.49,0.15,Cash,924.37
+O00355,2025-12-20,C0373,42.0,Female,Mysuru,Electronics,Headphones,3,2729.71,0.05,Card,7779.67
+O00356,2025-12-29,C0064,61.0,Male,Mandya,Home & Kitchen,Bedsheet,1,1165.5,0.1,UPI,1048.95
+O00357,2025-02-25,C0104,23.0,Female,Mandya,Electronics,Speaker,4,3022.7,0.0,UPI,12090.8
+O00358,2025-11-22,C0030,32.0,Female,Mangaluru,Clothing,Jacket,1,1357.34,0.1,Net Banking,1221.61
+O00359,2025-02-03,C0285,20.0,Male,Bengaluru,Beauty,Shampoo,4,845.74,0.05,Cash,3213.81
+O00360,2025-10-01,C0355,64.0,Male,Mysuru,Electronics,Speaker,5,3501.33,0.1,UPI,15755.99
+O00361,2025-11-05,C0241,51.0,Male,Mandya,Electronics,Headphones,4,1931.29,0.0,UPI,7725.16
+O00362,2025-11-22,C0053,29.0,Female,Mandya,Clothing,Dress,5,1061.67,0.1,UPI,4777.52
+O00363,2025-03-23,C0070,37.0,Female,Mangaluru,Groceries,Snacks,5,488.86,0.0,UPI,2444.3
+O00364,2025-11-23,C0015,52.0,Male,Mysuru,Beauty,Moisturizer,1,756.08,0.1,Cash,680.47
+O00365,2025-02-12,C0196,63.0,Male,Mangaluru,Beauty,Sunscreen,2,446.17,0.1,UPI,803.11
+O00366,2025-07-09,C0289,45.0,Female,Mandya,Electronics,Keyboard,4,1986.43,0.0,UPI,7945.72
+O00367,2025-06-21,C0061,31.0,Female,Mangaluru,Electronics,Mouse,2,3623.2,0.05,Net Banking,6884.08
+O00368,2025-04-26,C0340,51.0,Female,Hubballi,Home & Kitchen,Cookware,4,1995.12,0.15,Card,6783.41
+O00369,2025-01-09,C0102,50.0,Male,Bengaluru,Clothing,Dress,4,597.11,0.1,Card,2149.6
+O00370,2025-10-09,C0206,48.0,Male,Mangaluru,Beauty,Moisturizer,5,585.15,0.0,UPI,2925.75
+O00371,2025-05-03,C0268,20.0,Female,Mysuru,Groceries,Rice,2,719.53,0.05,UPI,1367.11
+O00372,2025-08-30,C0216,51.0,Female,Hubballi,Electronics,Speaker,2,663.38,0.0,UPI,1326.76
+O00373,2025-05-30,C0192,18.0,Female,Mandya,Home & Kitchen,Bottle,1,2587.22,0.1,UPI,2328.5
+O00374,2025-05-17,C0135,61.0,Female,Mangaluru,Electronics,Keyboard,2,1234.3,0.1,UPI,2221.74
+O00375,2025-11-20,C0173,60.0,Male,Mangaluru,Clothing,T-Shirt,2,1415.95,0.0,UPI,2831.9
+O00376,2025-02-04,C0096,45.0,Female,Mangaluru,Groceries,Cooking Oil,3,368.25,0.1,UPI,994.28
+O00377,2025-09-26,C0118,49.0,Male,Bengaluru,Groceries,Coffee,3,57.6,0.1,UPI,155.52
+O00378,2025-09-30,C0303,21.0,Male,Mangaluru,Groceries,Coffee,5,736.55,0.1,Net Banking,3314.48
+O00379,2025-05-19,C0354,59.0,Other,Mandya,Groceries,Cooking Oil,4,391.19,0.0,UPI,1564.76
+O00380,2025-04-06,C0340,30.0,Male,Mangaluru,Beauty,Sunscreen,4,1149.7,0.0,UPI,4598.8
+O00381,2025-01-02,C0133,30.0,Female,Mangaluru,Beauty,Shampoo,1,415.42,0.05,Cash,394.65
+O00382,2025-12-08,C0129,51.0,Female,Mandya,Groceries,Snacks,3,699.71,0.0,UPI,2099.13
+O00383,2025-12-12,C0024,,Female,Mysuru,Electronics,Mouse,4,4650.75,0.05,Card,17672.85
+O00384,2025-03-29,C0110,41.0,Male,Bengaluru,Home & Kitchen,Bottle,2,1736.97,0.0,Cash,3473.94
+O00385,2025-01-12,C0235,42.0,Female,Hubballi,Beauty,Face Wash,3,322.95,0.0,Card,968.85
+O00386,2025-02-14,C0108,44.0,Female,Mandya,Clothing,T-Shirt,4,1807.54,0.1,UPI,6507.14
+O00387,2025-01-25,C0294,31.0,Female,Mangaluru,Groceries,Cooking Oil,4,461.73,0.0,Cash,1846.92
+O00388,2025-10-31,C0021,46.0,Female,Bengaluru,Clothing,Jacket,5,2377.97,0.1,Card,10700.86
+O00389,2025-11-22,C0165,64.0,Male,Mangaluru,Electronics,Mouse,3,2476.72,0.0,UPI,7430.16
+O00390,2025-02-25,C0113,36.0,Male,Mandya,Groceries,Coffee,2,251.39,0.1,UPI,452.5
+O00391,2025-09-30,C0198,55.0,Male,Bengaluru,Clothing,Dress,2,604.23,0.05,UPI,1148.04
+O00392,2025-03-07,C0011,55.0,Male,Mysuru,Home & Kitchen,Bedsheet,4,2141.11,0.1,Cash,7708.0
+O00393,2025-05-15,C0168,58.0,Female,Bengaluru,Home & Kitchen,Bottle,3,2926.21,0.1,UPI,7900.77
+O00394,2025-08-07,C0316,52.0,Female,Mandya,Home & Kitchen,Bottle,3,230.78,0.05,UPI,657.72
+O00395,2025-09-20,C0343,62.0,Female,Bengaluru,Clothing,Jeans,1,1928.98,0.1,Card,1736.08
+O00396,2025-11-16,C0103,52.0,Male,Bengaluru,Clothing,Jeans,3,2339.25,0.0,Net Banking,7017.75
+O00397,2025-01-17,C0172,64.0,Male,Bengaluru,Home & Kitchen,Storage Box,2,363.13,0.1,UPI,653.63
+O00398,2025-03-13,C0277,52.0,Female,Bengaluru,Home & Kitchen,Bedsheet,3,463.98,0.0,UPI,1391.94
+O00399,2025-04-13,C0186,58.0,Male,Mangaluru,Groceries,Snacks,5,568.97,0.05,UPI,2702.61
+O00400,2025-04-24,C0218,60.0,Female,Mandya,Beauty,Moisturizer,4,812.76,0.0,Card,3251.04
+O00401,2025-12-31,C0137,65.0,Female,Mandya,Electronics,Mouse,3,809.72,0.15,Card,2064.79
+O00402,2025-10-11,C0335,46.0,Male,Mysuru,Beauty,Moisturizer,5,1017.87,0.05,Cash,4834.88
+O00403,2025-04-27,C0253,52.0,Male,Mandya,Electronics,Keyboard,5,2855.41,0.1,UPI,12849.34
+O00404,2025-12-21,C0385,64.0,Male,Hubballi,Electronics,Keyboard,3,4582.39,0.05,UPI,13059.81
+O00405,2025-07-02,C0312,36.0,Male,Mangaluru,Groceries,Rice,4,708.49,0.0,UPI,2833.96
+O00406,2025-07-02,C0147,23.0,Female,Mandya,Electronics,Keyboard,2,4156.28,0.0,UPI,8312.56
+O00407,2025-06-08,C0132,60.0,Male,Bengaluru,Electronics,Mouse,5,2821.55,0.15,Card,11991.59
+O00408,2025-02-22,C0036,48.0,Male,Bengaluru,Electronics,Speaker,2,1632.7,0.1,Cash,2938.86
+O00409,2025-12-08,C0249,38.0,Male,Mysuru,Clothing,Dress,2,1413.15,0.0,UPI,2826.3
+O00410,2025-01-06,C0300,52.0,Female,Mysuru,Home & Kitchen,Bedsheet,1,437.31,0.1,Cash,393.58
+O00411,2025-03-05,C0142,19.0,Other,Mangaluru,Electronics,Speaker,5,3464.81,0.05,UPI,16457.85
+O00412,2025-03-25,C0009,40.0,Female,Hubballi,Groceries,Cooking Oil,2,150.48,0.0,Card,300.96
+O00413,2025-04-12,C0331,30.0,Female,Hubballi,Home & Kitchen,Bottle,5,1606.84,0.05,UPI,7632.49
+O00414,2025-02-18,C0090,,Male,Mangaluru,Electronics,Keyboard,1,744.72,0.0,Card,744.72
+O00415,2025-01-07,C0233,64.0,Male,Hubballi,Electronics,Speaker,3,1847.81,0.0,UPI,5543.43
+O00416,2025-09-05,C0022,44.0,Other,Mandya,Home & Kitchen,Bottle,3,811.43,0.1,Net Banking,2190.86
+O00417,2025-12-20,C0026,24.0,Male,Bengaluru,Home & Kitchen,Bottle,3,1917.09,0.0,Cash,5751.27
+O00418,2025-02-14,C0360,35.0,Female,Bengaluru,Groceries,Coffee,1,640.09,0.15,Cash,544.08
+O00419,2025-04-19,C0269,29.0,Male,Bengaluru,Home & Kitchen,Storage Box,1,313.31,0.1,Cash,281.98
+O00420,2025-07-04,C0003,61.0,Female,Mangaluru,Electronics,Keyboard,2,4326.28,0.15,UPI,7354.68
+O00421,2025-12-05,C0041,31.0,Male,Mysuru,Clothing,Dress,3,2193.69,0.1,Card,5922.96
+O00422,2025-09-11,C0198,35.0,Female,Hubballi,Home & Kitchen,Storage Box,4,1125.47,0.15,UPI,3826.6
+O00423,2025-10-07,C0273,34.0,Male,Mangaluru,Clothing,Jacket,3,1749.81,0.05,Cash,4986.96
+O00424,2025-08-01,C0170,26.0,Male,Bengaluru,Home & Kitchen,Bedsheet,2,1297.45,0.05,UPI,2465.15
+O00425,2025-06-02,C0350,55.0,Male,Mangaluru,Groceries,Coffee,2,165.64,0.05,UPI,314.72
+O00426,2025-03-14,C0262,45.0,Female,Mysuru,Home & Kitchen,Bottle,4,1656.69,0.15,Card,5632.75
+O00427,2025-11-12,C0246,38.0,Female,Mandya,Groceries,Coffee,3,114.77,0.0,UPI,344.31
+O00428,2025-10-21,C0116,37.0,Female,Mysuru,Clothing,Jacket,5,2232.64,0.1,Cash,10046.88
+O00429,2025-01-10,C0273,50.0,Female,Mysuru,Electronics,Headphones,3,4659.3,0.1,UPI,12580.11
+O00430,2025-09-19,C0350,22.0,Male,Mysuru,Electronics,Headphones,3,4197.26,0.05,Card,11962.19
+O00431,2025-01-31,C0020,62.0,Female,Mangaluru,Home & Kitchen,Bottle,1,1753.21,0.15,Cash,1490.23
+O00432,2025-09-27,C0294,45.0,Male,Mangaluru,Electronics,Keyboard,1,3009.19,0.05,Card,2858.73
+O00433,2025-10-29,C0352,28.0,Female,Hubballi,Electronics,Speaker,5,4930.73,0.0,UPI,24653.65
+O00434,2025-02-17,C0173,43.0,Female,Hubballi,Electronics,Speaker,2,1615.56,0.1,UPI,2908.01
+O00435,2025-06-08,C0307,58.0,Male,Hubballi,Electronics,Mouse,3,841.77,0.05,UPI,2399.04
+O00436,2025-02-15,C0144,26.0,Female,Hubballi,Home & Kitchen,Bedsheet,3,1751.53,0.0,UPI,5254.59
+O00437,2025-07-27,C0078,43.0,Female,Mysuru,Clothing,Dress,1,1023.33,0.0,Card,1023.33
+O00438,2025-12-05,C0327,46.0,Female,Mangaluru,Beauty,Moisturizer,3,454.57,0.0,UPI,1363.71
+O00439,2025-01-30,C0125,56.0,Female,Mangaluru,Electronics,Mouse,2,531.88,0.1,UPI,957.38
+O00440,2025-05-26,C0303,45.0,Male,Mysuru,Groceries,Coffee,1,497.18,0.15,UPI,422.6
+O00441,2025-12-22,C0127,53.0,Female,Mysuru,Clothing,Jacket,3,880.87,0.05,Net Banking,2510.48
+O00442,2025-04-20,C0160,55.0,Female,Hubballi,Clothing,Jeans,3,713.29,0.0,UPI,2139.87
+O00443,2025-02-18,C0275,60.0,Male,Hubballi,Beauty,Sunscreen,1,144.48,0.05,UPI,137.26
+O00444,2025-06-28,C0137,35.0,Male,Bengaluru,Beauty,Sunscreen,3,500.8,0.15,Card,1277.04
+O00445,2025-07-05,C0324,51.0,Male,Mysuru,Beauty,Face Wash,4,1066.87,0.1,UPI,3840.73
+O00446,2025-08-30,C0016,29.0,Female,Bengaluru,Electronics,Keyboard,2,2015.02,0.0,Net Banking,4030.04
+O00447,2025-04-25,C0005,58.0,Male,Mysuru,Clothing,Jeans,5,1793.96,0.0,UPI,8969.8
+O00448,2025-12-15,C0033,63.0,Female,Mangaluru,Groceries,Cooking Oil,4,617.41,0.15,Card,2099.19
+O00449,2025-07-10,C0103,32.0,Female,Bengaluru,Clothing,Jeans,4,1021.82,0.15,Card,3474.19
+O00450,2025-04-15,C0022,44.0,Male,Mysuru,Home & Kitchen,Cookware,1,2491.68,0.0,Cash,2491.68
+O00451,2025-12-17,C0153,57.0,Male,Hubballi,Groceries,Coffee,4,568.91,0.15,Card,1934.29
+O00452,2025-12-04,C0010,19.0,Male,Hubballi,Groceries,Rice,2,469.43,0.0,Cash,938.86
+O00453,2025-07-02,C0303,51.0,Male,Hubballi,Home & Kitchen,Storage Box,4,152.83,0.0,UPI,611.32
+O00454,2025-01-10,C0062,57.0,Female,Hubballi,Home & Kitchen,Bottle,5,250.01,0.1,Card,1125.04
+O00455,2025-08-06,C0389,59.0,Male,Mysuru,Electronics,Mouse,2,4958.9,0.05,Card,9421.91
+O00456,2025-07-22,C0343,27.0,Male,Mangaluru,Electronics,Headphones,2,4020.28,0.05,Card,7638.53
+O00457,2025-02-24,C0278,54.0,Female,Mangaluru,Groceries,Rice,1,753.17,0.15,Card,640.19
+O00458,2025-08-20,C0320,55.0,Female,Mangaluru,Groceries,Coffee,4,726.73,0.15,UPI,2470.88
+O00459,2025-11-03,C0310,18.0,Female,Bengaluru,Clothing,Dress,4,344.97,0.0,UPI,1379.88
+O00460,2025-02-08,C0339,51.0,Male,Bengaluru,Clothing,Dress,3,2042.06,0.1,UPI,5513.56
+O00461,2025-09-22,C0223,48.0,Female,Hubballi,Home & Kitchen,Cookware,1,1435.77,0.1,UPI,1292.19
+O00462,2025-02-21,C0250,64.0,Female,Mysuru,Home & Kitchen,Bedsheet,2,2400.24,0.1,UPI,4320.43
+O00463,2025-10-01,C0188,20.0,Male,Mangaluru,Groceries,Snacks,3,55.04,0.2,UPI,132.1
+O00464,2025-06-02,C0250,64.0,Male,Mangaluru,Clothing,T-Shirt,5,934.04,0.1,Card,4203.18
+O00465,2025-01-03,C0153,45.0,Female,Mangaluru,Clothing,Dress,1,1952.91,0.0,Card,1952.91
+O00466,2025-12-19,C0050,31.0,Male,Mandya,Groceries,Rice,2,644.77,0.0,Card,1289.54
+O00467,2025-03-02,C0373,36.0,Male,Mangaluru,Clothing,T-Shirt,4,1663.37,0.15,Card,5655.46
+O00468,2025-08-06,C0280,54.0,Male,Hubballi,Groceries,Coffee,2,275.94,0.2,UPI,441.5
+O00469,2025-03-08,C0282,65.0,Female,Mangaluru,Groceries,Rice,5,282.77,0.0,UPI,1413.85
+O00470,2025-12-07,C0113,33.0,Female,Mysuru,Electronics,Speaker,5,4850.44,0.0,Card,24252.2
+O00471,2025-09-27,C0309,65.0,Male,Bengaluru,Electronics,Speaker,2,2476.45,0.1,Cash,4457.61
+O00472,2025-10-21,C0208,48.0,Female,Bengaluru,Electronics,Mouse,4,2512.06,0.0,Card,10048.24
+O00473,2025-06-07,C0031,27.0,Male,Bengaluru,Beauty,Sunscreen,4,707.57,0.0,Card,2830.28
+O00474,2025-06-20,C0382,46.0,Female,Bengaluru,Groceries,Snacks,4,357.13,0.15,Card,1214.24
+O00475,2025-08-20,C0397,56.0,Male,Bengaluru,Electronics,Speaker,1,2987.02,0.15,Cash,2538.97
+O00476,2025-10-14,C0349,20.0,Male,,Beauty,Sunscreen,1,575.57,0.15,Card,489.23
+O00477,2025-11-06,C0190,21.0,Male,Mysuru,Groceries,Cooking Oil,2,670.04,0.1,Cash,1206.07
+O00478,2025-01-07,C0094,18.0,Male,Mangaluru,Groceries,Rice,1,731.79,0.0,UPI,731.79
+O00479,2025-08-31,C0005,45.0,Male,Mangaluru,Beauty,Sunscreen,2,1125.32,0.15,UPI,1913.04
+O00480,2025-02-09,C0295,20.0,Female,Hubballi,Electronics,Keyboard,4,3039.33,0.0,UPI,12157.32
+O00481,2025-04-16,C0357,62.0,Female,Mysuru,Electronics,Speaker,3,2489.67,0.0,Card,7469.01
+O00482,2025-10-30,C0042,24.0,Male,Bengaluru,Groceries,Snacks,2,578.93,0.15,Cash,984.18
+O00483,2025-04-02,C0274,21.0,Male,Hubballi,Electronics,Headphones,1,4272.46,0.1,UPI,3845.21
+O00484,2025-10-18,C0011,30.0,Other,Mandya,Groceries,Coffee,2,472.24,0.15,UPI,802.81
+O00485,2025-06-18,C0311,54.0,Male,Mandya,Electronics,Headphones,3,3649.91,0.0,Cash,10949.73
+O00486,2025-03-26,C0012,61.0,Female,Mysuru,Electronics,Headphones,4,3873.78,0.2,UPI,12396.1
+O00487,2025-05-02,C0391,30.0,Male,Mangaluru,Electronics,Speaker,2,3543.77,0.1,Cash,6378.79
+O00488,2025-07-13,C0069,42.0,Male,Bengaluru,Clothing,Dress,2,1941.49,0.1,UPI,3494.68
+O00489,2025-10-07,C0161,55.0,Male,Hubballi,Electronics,Speaker,3,1438.9,0.15,UPI,3669.2
+O00490,2025-08-10,C0278,56.0,Male,Bengaluru,Electronics,Speaker,1,2742.69,0.05,UPI,2605.56
+O00491,2025-12-07,C0339,25.0,Male,Mysuru,Home & Kitchen,Bedsheet,2,1826.57,0.1,UPI,3287.83
+O00492,2025-11-13,C0146,58.0,Male,Mandya,Clothing,Jacket,1,305.45,0.1,UPI,274.9
+O00493,2025-10-02,C0393,59.0,Female,Mandya,Clothing,Dress,3,2183.12,0.1,UPI,5894.42
+O00494,2025-08-09,C0007,53.0,Male,Mandya,Electronics,Keyboard,3,3245.11,0.15,UPI,8275.03
+O00495,2025-04-16,C0189,43.0,Female,Hubballi,Clothing,Jacket,3,584.1,0.1,UPI,1577.07
+O00496,2025-05-31,C0396,36.0,Female,Bengaluru,Clothing,T-Shirt,4,2095.99,0.0,Cash,8383.96
+O00497,2025-02-13,C0110,60.0,Female,Bengaluru,Groceries,Cooking Oil,2,587.79,0.0,UPI,1175.58
+O00498,2025-05-17,C0214,59.0,Female,Mangaluru,Electronics,Speaker,5,3912.35,0.2,UPI,15649.4
+O00499,2025-12-05,C0178,42.0,Female,Mysuru,Beauty,Moisturizer,5,531.25,0.2,UPI,2125.0
+O00500,2025-06-05,C0158,53.0,Male,Hubballi,Beauty,Shampoo,1,1039.62,0.2,Net Banking,831.7
+O00501,2025-02-11,C0308,37.0,Male,Bengaluru,Electronics,Headphones,5,2363.12,0.0,Cash,11815.6
+O00502,2025-08-26,C0208,53.0,Male,Bengaluru,Electronics,Headphones,1,3067.29,0.05,Net Banking,2913.93
+O00503,2025-12-18,C0286,22.0,Female,Mysuru,Electronics,Keyboard,2,502.89,0.1,Net Banking,905.2
+O00504,2025-11-13,C0208,61.0,Female,Bengaluru,Groceries,Cooking Oil,3,533.65,0.1,UPI,1440.85
+O00505,2025-04-11,C0399,42.0,Male,Mandya,Electronics,Speaker,1,3731.79,0.0,Card,3731.79
+O00506,2025-06-15,C0189,46.0,Male,Mangaluru,Home & Kitchen,Storage Box,2,1766.26,0.1,UPI,3179.27
+O00507,2025-07-13,C0319,27.0,Male,Hubballi,Home & Kitchen,Cookware,1,1565.19,0.0,Cash,1565.19
+O00508,2025-04-01,C0246,43.0,Male,Mangaluru,Home & Kitchen,Storage Box,3,2458.32,0.05,UPI,7006.21
+O00509,2025-04-09,C0321,18.0,Male,Bengaluru,Groceries,Cooking Oil,5,561.03,0.0,UPI,2805.15
+O00510,2025-03-28,C0355,60.0,Male,Hubballi,Beauty,Shampoo,5,405.88,0.0,Net Banking,2029.4
+O00511,2025-12-30,C0091,53.0,Male,Mysuru,Electronics,Speaker,2,4815.83,0.0,Cash,9631.66
+O00512,2025-09-30,C0121,39.0,Male,Bengaluru,Clothing,T-Shirt,3,1855.99,0.15,Net Banking,4732.77
+O00513,2025-11-03,C0121,58.0,Male,Bengaluru,Clothing,Jacket,3,2473.47,0.1,UPI,6678.37
+O00514,2025-10-26,C0195,56.0,Female,Mandya,Beauty,Sunscreen,3,1168.39,0.15,UPI,2979.39
+O00515,2025-12-17,C0197,23.0,Female,Bengaluru,Groceries,Cooking Oil,4,739.18,0.05,UPI,2808.88
+O00516,2025-02-08,C0002,20.0,Female,Hubballi,Home & Kitchen,Storage Box,5,2302.81,0.05,UPI,10938.35
+O00517,2025-11-18,C0359,30.0,Male,Bengaluru,Electronics,Headphones,3,3242.43,0.05,Card,9240.93
+O00518,2025-01-25,C0344,18.0,Male,Bengaluru,Beauty,Moisturizer,1,289.39,0.1,,260.45
+O00519,2025-06-23,C0241,45.0,Female,Mangaluru,Groceries,Snacks,5,457.51,0.05,Cash,2173.17
+O00520,2025-08-05,C0123,43.0,Male,Mandya,Groceries,Cooking Oil,5,624.03,0.1,UPI,2808.14
+O00521,2025-05-11,C0331,43.0,Female,Mandya,Beauty,Sunscreen,2,672.94,0.15,Card,1144.0
+O00522,2025-02-23,C0109,21.0,Female,Hubballi,Clothing,Jeans,3,2210.13,0.15,Cash,5635.83
+O00523,2025-03-12,C0123,62.0,Male,Mandya,Clothing,Jacket,5,541.24,0.0,Card,2706.2
+O00524,2025-10-29,C0400,64.0,Female,Mysuru,Groceries,Coffee,3,335.71,0.05,UPI,956.77
+O00525,2025-04-27,C0370,46.0,Female,Mangaluru,Electronics,Speaker,3,2776.84,0.0,UPI,8330.52
+O00526,2025-04-24,C0234,18.0,Female,Mangaluru,Clothing,T-Shirt,5,1251.12,0.0,UPI,6255.6
+O00527,2025-12-04,C0068,37.0,Female,Bengaluru,Electronics,Mouse,5,988.64,0.1,Cash,4448.88
+O00528,2025-02-22,C0050,,Male,Hubballi,Electronics,Headphones,3,1190.88,0.05,Card,3394.01
+O00529,2025-12-01,C0386,53.0,Male,Bengaluru,Home & Kitchen,Bedsheet,1,2537.21,0.1,UPI,2283.49
+O00530,2025-12-03,C0107,29.0,Male,Mysuru,Groceries,Rice,3,413.29,0.0,Net Banking,1239.87
+O00531,2025-08-07,C0273,57.0,Male,Mysuru,Clothing,Jeans,4,407.19,0.2,Card,1303.01
+O00532,2025-03-02,C0142,64.0,Female,Mangaluru,Clothing,Dress,2,336.28,0.2,Cash,538.05
+O00533,2025-02-26,C0199,42.0,Male,Bengaluru,Clothing,Jeans,3,1341.65,0.05,UPI,3823.7
+O00534,2025-04-14,C0395,36.0,Female,Mandya,Groceries,Rice,4,173.28,0.15,Net Banking,589.15
+O00535,2025-07-30,C0238,43.0,Female,Mangaluru,Beauty,Face Wash,1,875.64,0.0,UPI,875.64
+O00536,2025-02-26,C0173,19.0,Male,Hubballi,Beauty,Face Wash,3,974.86,0.1,UPI,2632.12
+O00537,2025-06-16,C0167,43.0,Female,Mandya,Clothing,Dress,4,802.25,0.15,Cash,2727.65
+O00538,2025-02-12,C0093,19.0,Male,Hubballi,Clothing,Jacket,2,1602.79,0.15,Cash,2724.74
+O00539,2025-07-17,C0223,19.0,Female,Bengaluru,Clothing,Dress,3,639.78,0.15,Card,1631.44
+O00540,2025-01-08,C0228,44.0,Male,Hubballi,Groceries,Rice,4,277.69,0.05,UPI,1055.22
+O00541,2025-09-16,C0039,42.0,Female,Bengaluru,Groceries,Coffee,1,716.6,0.15,UPI,609.11
+O00542,2025-01-21,C0162,65.0,Female,Mysuru,Groceries,Rice,4,458.07,0.1,Cash,1649.05
+O00543,2025-03-13,C0258,42.0,Male,Mangaluru,Groceries,Coffee,2,714.42,0.0,Cash,1428.84
+O00544,2025-03-05,C0022,65.0,Female,Mangaluru,Clothing,Jacket,2,795.55,0.0,UPI,1591.1
+O00545,2025-10-31,C0391,56.0,Male,Hubballi,Clothing,Dress,4,1026.05,0.1,UPI,3693.78
+O00546,2025-01-20,C0345,34.0,Female,Hubballi,Clothing,Jeans,1,1336.09,0.1,Card,1202.48
+O00547,2025-06-06,C0255,62.0,Male,Mysuru,Electronics,Speaker,1,2660.36,0.05,Cash,2527.34
+O00548,2025-08-04,C0007,41.0,Other,Mangaluru,Electronics,Keyboard,3,4989.42,0.15,UPI,12723.02
+O00549,2025-07-08,C0208,46.0,Male,Mangaluru,Home & Kitchen,Cookware,5,476.17,0.1,Card,2142.76
+O00550,2025-09-06,C0360,22.0,Male,Mangaluru,Clothing,Dress,1,2174.32,0.05,Net Banking,2065.6
+O00551,2025-10-21,C0010,28.0,Female,Mysuru,Electronics,Mouse,4,4386.57,0.05,UPI,16668.97
+O00552,2025-05-24,C0317,43.0,Male,Mysuru,Groceries,Rice,1,464.9,0.1,Card,418.41
+O00553,2025-10-30,C0336,31.0,Male,Mangaluru,Home & Kitchen,Storage Box,3,1130.51,0.1,Card,3052.38
+O00554,2025-04-27,C0031,46.0,Male,Hubballi,Clothing,Dress,3,1442.3,0.1,Card,3894.21
+O00555,2025-12-26,C0093,21.0,Male,Mysuru,Home & Kitchen,Bottle,3,983.53,0.05,Cash,2803.06
+O00556,2025-07-04,C0290,30.0,Male,Mysuru,Beauty,Sunscreen,1,979.02,0.1,Card,881.12
+O00557,2025-09-26,C0365,49.0,Male,Mandya,Groceries,Snacks,4,423.71,0.1,Card,1525.36
+O00558,2025-11-16,C0309,47.0,Female,Bengaluru,Groceries,Snacks,2,744.38,0.15,UPI,1265.45
+O00559,2025-10-17,C0211,65.0,Male,Hubballi,Electronics,Mouse,4,3302.11,0.0,Card,13208.44
+O00560,2025-11-07,C0241,61.0,Male,Hubballi,Beauty,Moisturizer,4,665.75,0.1,UPI,2396.7
+O00561,2025-07-15,C0210,56.0,Male,Mandya,Clothing,Jacket,3,1864.35,0.05,UPI,5313.4
+O00562,2025-01-16,C0232,18.0,Female,Hubballi,Beauty,Moisturizer,2,654.33,0.0,Card,1308.66
+O00563,2025-06-29,C0309,46.0,Male,Bengaluru,Groceries,Cooking Oil,4,728.38,0.1,Card,2622.17
+O00564,2025-03-08,C0020,28.0,Male,Hubballi,Electronics,Keyboard,5,1330.01,0.1,Net Banking,5985.04
+O00565,2025-11-21,C0084,30.0,Male,Mandya,Electronics,Keyboard,5,4880.07,0.05,Card,23180.33
+O00566,2025-03-28,C0024,28.0,Female,Mandya,Groceries,Cooking Oil,5,659.14,0.1,Cash,2966.13
+O00567,2025-03-25,C0319,39.0,Female,Mysuru,Groceries,Cooking Oil,2,695.55,0.0,UPI,1391.1
+O00568,2025-04-02,C0291,23.0,Female,Mysuru,Electronics,Headphones,3,2673.09,0.0,Card,8019.27
+O00569,2025-08-23,C0022,43.0,Female,Mysuru,Home & Kitchen,Bottle,2,2536.02,0.05,Net Banking,4818.44
+O00570,2025-07-28,C0043,25.0,Other,Mandya,Home & Kitchen,Storage Box,5,1024.31,0.05,UPI,4865.47
+O00571,2025-12-13,C0106,42.0,Female,Mysuru,Groceries,Snacks,5,621.46,0.1,Cash,2796.57
+O00572,2025-06-01,C0097,48.0,Male,Mysuru,Groceries,Cooking Oil,5,155.34,0.15,Card,660.2
+O00573,2025-04-14,C0208,26.0,Female,Mangaluru,Electronics,Headphones,1,1881.73,0.1,UPI,1693.56
+O00574,2025-01-18,C0200,22.0,Female,Hubballi,Home & Kitchen,Storage Box,2,1420.34,0.0,Card,2840.68
+O00575,2025-01-03,C0144,56.0,Other,Mysuru,Clothing,T-Shirt,4,1009.1,0.05,UPI,3834.58
+O00576,2025-05-17,C0066,53.0,Female,Mandya,Beauty,Shampoo,4,525.72,0.0,UPI,2102.88
+O00577,2025-12-04,C0260,30.0,Female,Hubballi,Clothing,Jeans,2,2104.23,0.1,UPI,3787.61
+O00578,2025-07-11,C0316,60.0,Female,Mandya,Groceries,Rice,1,242.51,0.0,UPI,242.51
+O00579,2025-11-23,C0257,28.0,Other,Mysuru,Clothing,Dress,1,1939.62,0.05,UPI,1842.64
+O00580,2025-02-07,C0323,62.0,Other,Mysuru,Electronics,Keyboard,4,831.7,0.1,Cash,2994.12
+O00581,2025-02-04,C0366,23.0,Female,Hubballi,Home & Kitchen,Cookware,3,2332.36,0.1,UPI,6297.37
+O00582,2025-11-01,C0337,49.0,Male,Mandya,Groceries,Cooking Oil,3,644.02,0.0,Cash,1932.06
+O00583,2025-02-08,C0261,18.0,Female,Mysuru,Groceries,Rice,5,351.27,0.0,Card,1756.35
+O00584,2025-01-19,C0020,27.0,Male,Hubballi,Beauty,Shampoo,1,894.73,0.1,UPI,805.26
+O00585,2025-05-28,C0134,37.0,Female,,Beauty,Moisturizer,4,1106.65,0.05,UPI,4205.27
+O00586,2025-12-04,C0172,22.0,Male,Mangaluru,Home & Kitchen,Cookware,2,2432.03,0.0,Net Banking,4864.06
+O00587,2025-09-09,C0286,39.0,Male,Mysuru,Electronics,Speaker,5,2257.01,0.15,Card,9592.29
+O00588,2025-02-06,C0339,29.0,Female,Mysuru,Groceries,Rice,5,413.16,0.05,Net Banking,1962.51
+O00589,2025-11-02,C0257,22.0,Female,Bengaluru,Beauty,Face Wash,3,957.29,0.05,UPI,2728.28
+O00590,2025-11-04,C0146,64.0,Female,Mysuru,Clothing,Jacket,2,943.71,0.0,Card,1887.42
+O00591,2025-10-20,C0316,65.0,Female,Mandya,Electronics,Speaker,2,4117.47,0.05,Cash,7823.19
+O00592,2025-11-26,C0279,64.0,Female,Bengaluru,Home & Kitchen,Cookware,1,1085.0,0.0,Net Banking,1085.0
+O00593,2025-03-29,C0320,25.0,Female,Mangaluru,Groceries,Rice,5,654.49,0.0,UPI,3272.45
+O00594,2025-12-24,C0236,36.0,Other,Mysuru,Groceries,Snacks,1,115.1,0.1,Net Banking,103.59
+O00595,2025-04-28,C0259,33.0,Female,Mangaluru,Beauty,Shampoo,3,148.84,0.05,UPI,424.19
+O00596,2025-10-20,C0139,33.0,Male,Hubballi,Groceries,Rice,3,798.26,0.15,Cash,2035.56
+O00597,2025-07-31,C0160,37.0,Female,Mysuru,Clothing,Jacket,4,2212.81,0.15,Card,7523.55
+O00598,2025-10-12,C0111,42.0,Male,Mangaluru,Clothing,Jeans,5,2242.26,0.0,Card,11211.3
+O00599,2025-08-18,C0103,41.0,Female,Mandya,Clothing,Dress,3,2392.82,0.0,UPI,7178.46
+O00600,2025-08-23,C0262,32.0,Male,Mysuru,Electronics,Mouse,4,2472.42,0.1,Cash,8900.71
+O00601,2025-08-13,C0154,65.0,Female,Bengaluru,Home & Kitchen,Bedsheet,3,967.48,0.2,UPI,2321.95
+O00602,2025-10-12,C0054,65.0,Female,Mangaluru,Home & Kitchen,Bedsheet,3,520.57,0.15,Card,1327.45
+O00603,2025-09-27,C0015,33.0,Male,Hubballi,Clothing,T-Shirt,1,1402.66,0.0,Card,1402.66
+O00604,2025-02-19,C0345,28.0,Male,Bengaluru,Clothing,Jeans,2,784.11,0.0,Cash,1568.22
+O00605,2025-10-29,C0175,43.0,Male,Mysuru,Beauty,Face Wash,3,1129.11,0.0,Card,3387.33
+O00606,2025-07-15,C0231,35.0,Female,Bengaluru,Electronics,Keyboard,1,518.01,0.15,Card,440.31
+O00607,2025-04-28,C0362,65.0,Female,Hubballi,Groceries,Snacks,2,157.4,0.1,Card,283.32
+O00608,2025-07-07,C0045,38.0,Male,Mandya,Groceries,Snacks,3,234.86,0.05,Card,669.35
+O00609,2025-12-19,C0375,19.0,Male,Mandya,Groceries,Coffee,3,199.22,0.1,Card,537.89
+O00610,2025-11-10,C0282,24.0,Male,Mysuru,Electronics,Mouse,5,1516.0,0.0,Card,7580.0
+O00611,2025-11-01,C0257,21.0,Female,Mangaluru,Groceries,Cooking Oil,5,542.04,0.1,Cash,2439.18
+O00612,2025-06-18,C0173,36.0,Female,Mandya,Clothing,Jacket,4,1020.53,0.0,Card,4082.12
+O00613,2025-10-14,C0283,33.0,Male,Mandya,Groceries,Snacks,1,511.27,0.1,UPI,460.14
+O00614,2025-05-21,C0082,59.0,Male,Hubballi,Electronics,Headphones,3,4506.16,0.1,Card,12166.63
+O00615,2025-09-08,C0121,60.0,Female,Mandya,Groceries,Rice,4,501.92,0.1,UPI,1806.91
+O00616,2025-08-22,C0385,24.0,Male,Hubballi,Groceries,Coffee,3,570.9,0.0,UPI,1712.7
+O00617,2025-04-02,C0111,63.0,Male,Mandya,Electronics,Mouse,3,2144.76,0.15,Cash,5469.14
+O00618,2025-04-08,C0288,46.0,Female,Bengaluru,Electronics,Mouse,3,1218.82,0.1,UPI,3290.81
+O00619,2025-01-23,C0373,32.0,Female,Hubballi,Electronics,Speaker,3,1942.63,0.0,Card,5827.89
+O00620,2025-02-21,C0238,37.0,Male,Mangaluru,Clothing,T-Shirt,3,2421.42,0.0,Net Banking,7264.26
+O00621,2025-06-08,C0120,,Female,Mangaluru,Electronics,Speaker,1,3298.15,0.1,UPI,2968.34
+O00622,2025-06-24,C0340,26.0,Male,Bengaluru,Beauty,Moisturizer,3,405.26,0.0,UPI,1215.78
+O00623,2025-03-02,C0331,59.0,Male,Mangaluru,Clothing,Jacket,2,1292.01,0.0,UPI,2584.02
+O00624,2025-06-02,C0218,18.0,Female,Mandya,Home & Kitchen,Bedsheet,4,2531.21,0.0,UPI,10124.84
+O00625,2025-08-09,C0046,21.0,Male,Mysuru,Beauty,Face Wash,5,835.29,0.0,Card,4176.45
+O00626,2025-03-26,C0177,31.0,Female,Bengaluru,Electronics,Keyboard,3,3022.94,0.05,Cash,8615.38
+O00627,2025-05-04,C0173,24.0,Female,Hubballi,Groceries,Rice,2,713.87,0.1,Card,1284.97
+O00628,2025-05-15,C0076,20.0,Male,Mandya,Beauty,Moisturizer,5,839.68,0.0,UPI,4198.4
+O00629,2025-07-04,C0161,36.0,Male,Mangaluru,Groceries,Cooking Oil,4,532.05,0.1,Card,1915.38
+O00630,2025-05-14,C0062,36.0,Female,Mysuru,Clothing,Jacket,3,717.49,0.0,UPI,2152.47
+O00631,2025-09-26,C0278,24.0,Male,Bengaluru,Clothing,Jeans,1,534.06,0.0,Card,534.06
+O00632,2025-04-30,C0173,56.0,Male,Hubballi,Electronics,Mouse,1,4843.14,0.0,Card,4843.14
+O00633,2025-06-08,C0293,60.0,Male,Mandya,Groceries,Coffee,2,499.14,0.1,UPI,898.45
+O00634,2025-05-19,C0183,52.0,Male,Hubballi,Beauty,Face Wash,2,557.25,0.2,Cash,891.6
+O00635,2025-03-08,C0286,43.0,Female,Hubballi,Beauty,Moisturizer,4,747.92,0.05,Cash,2842.1
+O00636,2025-09-08,C0294,63.0,Female,Bengaluru,Electronics,Headphones,3,778.15,0.0,UPI,2334.45
+O00637,2025-03-27,C0065,34.0,Male,Hubballi,Groceries,Coffee,5,666.6,0.0,Card,3333.0
+O00638,2025-04-19,C0177,38.0,Female,Mangaluru,Clothing,Jacket,3,776.62,0.0,Card,2329.86
+O00639,2025-10-17,C0300,18.0,Male,Mysuru,Beauty,Face Wash,5,985.0,0.15,UPI,4186.25
+O00640,2025-12-13,C0238,51.0,Female,Mysuru,Electronics,Speaker,3,2904.7,0.0,UPI,8714.1
+O00641,2025-09-02,C0089,22.0,Female,Mysuru,Beauty,Shampoo,2,404.23,0.2,Card,646.77
+O00642,2025-12-01,C0334,49.0,Female,Mangaluru,Home & Kitchen,Bottle,4,236.1,0.1,Net Banking,849.96
+O00643,2025-11-08,C0080,55.0,Female,Mysuru,Electronics,Keyboard,3,4171.25,0.05,Card,11888.06
+O00644,2025-06-25,C0398,28.0,Female,Bengaluru,Electronics,Keyboard,2,1294.07,0.15,Card,2199.92
+O00645,2025-10-09,C0283,47.0,Male,Mandya,Home & Kitchen,Bedsheet,3,297.64,0.0,Card,892.92
+O00646,2025-04-30,C0130,32.0,Male,Mysuru,Electronics,Speaker,4,3901.45,0.1,UPI,14045.22
+O00647,2025-06-18,C0078,37.0,Female,Bengaluru,Groceries,Coffee,2,312.53,0.0,UPI,625.06
+O00648,2025-07-15,C0361,43.0,Female,Mangaluru,Beauty,Sunscreen,4,528.27,0.15,UPI,1796.12
+O00649,2025-12-17,C0210,29.0,Male,Hubballi,Groceries,Coffee,5,235.3,0.05,Cash,1117.68
+O00650,2025-11-06,C0323,56.0,Female,Mandya,Clothing,Jacket,3,2190.19,0.0,Cash,6570.57
+O00651,2025-06-28,C0333,36.0,Male,Mangaluru,Clothing,T-Shirt,2,954.12,0.15,Net Banking,1622.0
+O00652,2025-08-27,C0028,40.0,Male,Mandya,Electronics,Keyboard,3,1445.87,0.0,UPI,4337.61
+O00653,2025-03-15,C0274,57.0,Male,Mandya,Beauty,Shampoo,5,440.17,0.0,Card,2200.85
+O00654,2025-10-21,C0134,28.0,Male,Mandya,Clothing,Jacket,1,746.93,0.1,Card,672.24
+O00655,2025-07-21,C0364,39.0,Male,Hubballi,Electronics,Speaker,5,1929.45,0.05,UPI,9164.89
+O00656,2025-07-14,C0088,65.0,Other,Mysuru,Clothing,Dress,3,482.46,0.15,UPI,1230.27
+O00657,2025-10-07,C0014,37.0,Male,Mandya,Beauty,Sunscreen,5,274.38,0.1,Cash,1234.71
+O00658,2025-08-20,C0266,23.0,Female,Mysuru,Electronics,Headphones,4,2376.74,0.1,Card,8556.26
+O00659,2025-01-27,C0221,31.0,Female,Hubballi,Home & Kitchen,Bottle,4,2656.48,0.0,Card,10625.92
+O00660,2025-04-16,C0223,63.0,Female,Mangaluru,Groceries,Snacks,5,92.97,0.0,UPI,464.85
+O00661,2025-03-06,C0106,54.0,Female,Mysuru,Home & Kitchen,Cookware,1,756.12,0.2,Card,604.9
+O00662,2025-09-26,C0198,56.0,Male,Mangaluru,Beauty,Face Wash,3,1099.18,0.0,UPI,3297.54
+O00663,2025-01-13,C0386,30.0,Female,Mandya,Home & Kitchen,Cookware,1,2686.54,0.05,UPI,2552.21
+O00664,2025-03-15,C0306,58.0,Female,Mysuru,Beauty,Sunscreen,2,847.4,0.0,Card,1694.8
+O00665,2025-08-07,C0394,36.0,Female,Hubballi,Electronics,Mouse,1,1582.13,0.0,UPI,1582.13
+O00666,2025-09-11,C0134,56.0,Male,Bengaluru,Home & Kitchen,Bottle,4,1346.46,0.1,Net Banking,4847.26
+O00667,2025-07-03,C0349,60.0,Male,Mysuru,Groceries,Cooking Oil,4,208.42,0.1,Card,750.31
+O00668,2025-11-11,C0154,27.0,Other,Mangaluru,Groceries,Rice,4,146.44,0.1,UPI,527.18
+O00669,2025-12-02,C0375,63.0,Female,Bengaluru,Beauty,Shampoo,1,518.0,0.15,UPI,440.3
+O00670,2025-02-18,C0347,48.0,Female,Mangaluru,Beauty,Face Wash,2,733.4,0.0,Card,1466.8
+O00671,2025-12-14,C0066,53.0,Male,Mysuru,Groceries,Cooking Oil,4,319.95,0.05,UPI,1215.81
+O00672,2025-08-13,C0389,54.0,Male,Hubballi,Groceries,Coffee,5,508.12,0.0,UPI,2540.6
+O00673,2025-08-21,C0243,26.0,Male,Mandya,Clothing,Dress,5,951.76,0.1,UPI,4282.92
+O00674,2025-02-04,C0311,53.0,Male,Mandya,Clothing,Jeans,1,1060.87,0.0,UPI,1060.87
+O00675,2025-08-15,C0232,28.0,Female,Hubballi,Clothing,T-Shirt,3,2039.48,0.1,Card,5506.6
+O00676,2025-09-22,C0087,31.0,Male,,Clothing,T-Shirt,1,2232.29,0.0,Card,2232.29
+O00677,2025-07-31,C0394,23.0,Male,Mysuru,Electronics,Headphones,5,1949.15,0.15,UPI,8283.89
+O00678,2025-01-31,C0046,26.0,Male,Mandya,Electronics,Mouse,1,3071.82,0.15,Cash,2611.05
+O00679,2025-07-10,C0324,64.0,Male,Mangaluru,Home & Kitchen,Bottle,5,942.76,0.15,UPI,4006.73
+O00680,2025-12-08,C0084,33.0,Female,Bengaluru,Clothing,Jeans,1,417.34,0.0,Card,417.34
+O00681,2025-09-22,C0315,36.0,Female,Mysuru,Beauty,Sunscreen,1,911.64,0.2,UPI,729.31
+O00682,2025-02-20,C0170,41.0,Male,Mysuru,Groceries,Snacks,5,178.25,0.0,Card,891.25
+O00683,2025-12-17,C0095,52.0,Male,Hubballi,Electronics,Keyboard,3,2415.71,0.0,UPI,7247.13
+O00684,2025-12-16,C0095,45.0,Female,Mysuru,Electronics,Speaker,3,2691.7,0.0,Card,8075.1
+O00685,2025-03-03,C0128,43.0,Female,Mandya,Electronics,Speaker,4,1330.12,0.0,UPI,5320.48
+O00686,2025-10-20,C0361,58.0,Male,Hubballi,Beauty,Moisturizer,2,204.01,0.1,Net Banking,367.22
+O00687,2025-05-29,C0308,41.0,Female,Bengaluru,Electronics,Speaker,4,2066.06,0.0,UPI,8264.24
+O00688,2025-08-05,C0269,54.0,Female,Bengaluru,Groceries,Rice,3,764.21,0.05,Net Banking,2178.0
+O00689,2025-06-12,C0252,61.0,Male,Mangaluru,Beauty,Sunscreen,2,776.65,0.1,Net Banking,1397.97
+O00690,2025-10-13,C0167,50.0,Male,Mangaluru,Beauty,Shampoo,2,519.55,0.15,UPI,883.23
+O00691,2025-12-30,C0361,19.0,Male,Mysuru,Clothing,Jacket,1,385.6,0.1,UPI,347.04
+O00692,2025-10-18,C0110,30.0,Male,Mandya,Electronics,Speaker,2,3201.23,0.1,UPI,5762.21
+O00693,2025-12-06,C0378,47.0,Female,Mysuru,Electronics,Mouse,3,915.16,0.0,Net Banking,2745.48
+O00694,2025-12-12,C0153,40.0,Male,Bengaluru,Electronics,Headphones,1,2941.45,0.15,Card,2500.23
+O00695,2025-02-02,C0137,31.0,Male,Bengaluru,Electronics,Mouse,1,3883.78,0.0,Card,3883.78
+O00696,2025-04-03,C0191,34.0,Male,Hubballi,Groceries,Coffee,4,367.69,0.0,UPI,1470.76
+O00697,2025-09-21,C0300,21.0,Male,Hubballi,Beauty,Sunscreen,3,429.35,0.0,Cash,1288.05
+O00698,2025-08-04,C0286,29.0,Female,Mangaluru,Groceries,Snacks,1,85.54,0.1,UPI,76.99
+O00699,2025-01-19,C0307,55.0,Female,Mangaluru,Groceries,Cooking Oil,4,68.58,0.05,UPI,260.6
+O00700,2025-02-04,C0036,18.0,Female,Mysuru,Electronics,Speaker,4,2435.12,0.1,UPI,8766.43
+O00701,2025-07-09,C0065,58.0,Female,Mysuru,Home & Kitchen,Cookware,1,2667.53,0.0,Card,2667.53
+O00702,2025-08-13,C0340,34.0,Other,Mangaluru,Groceries,Coffee,2,233.05,0.05,Cash,442.8
+O00703,2025-03-03,C0393,56.0,Female,Mandya,Home & Kitchen,Storage Box,2,1786.06,0.05,Cash,3393.51
+O00704,2025-03-04,C0052,30.0,Male,Mandya,Beauty,Moisturizer,4,852.74,0.0,UPI,3410.96
+O00705,2025-02-17,C0362,57.0,Female,Mangaluru,Clothing,Jacket,1,433.83,0.05,UPI,412.14
+O00706,2025-07-26,C0105,45.0,Female,Bengaluru,Electronics,Mouse,5,1188.95,0.1,Cash,5350.28
+O00707,2025-01-03,C0392,58.0,Female,Mangaluru,Clothing,Jacket,2,1028.81,0.05,Card,1954.74
+O00708,2025-07-28,C0398,20.0,Female,Mangaluru,Clothing,Dress,1,1774.2,0.0,UPI,1774.2
+O00709,2025-06-23,C0255,56.0,Male,Bengaluru,Beauty,Shampoo,5,582.94,0.1,UPI,2623.23
+O00710,2025-06-20,C0077,30.0,Male,Mangaluru,Clothing,T-Shirt,1,1915.23,0.0,Card,1915.23
+O00711,2025-09-05,C0316,35.0,Female,Mysuru,Home & Kitchen,Bottle,1,2622.65,0.0,Net Banking,2622.65
+O00712,2025-07-10,C0041,20.0,Other,Bengaluru,Groceries,Rice,5,618.78,0.0,Card,3093.9
+O00713,2025-09-23,C0134,63.0,Male,Mangaluru,Electronics,Mouse,3,4965.11,0.05,UPI,14150.56
+O00714,2025-10-06,C0256,48.0,Male,Hubballi,Clothing,Jacket,3,1959.59,0.0,Card,5878.77
+O00715,2025-12-02,C0028,65.0,Female,Mysuru,Groceries,Snacks,4,689.13,0.1,,2480.87
+O00716,2025-10-19,C0158,45.0,Female,Mangaluru,Groceries,Rice,4,674.27,0.0,Cash,2697.08
+O00717,2025-07-08,C0319,25.0,Male,Mandya,Clothing,Dress,4,1906.58,0.1,UPI,6863.69
+O00718,2025-06-29,C0037,34.0,Male,Mangaluru,Clothing,Jacket,1,2063.96,0.0,UPI,2063.96
+O00719,2025-03-28,C0147,39.0,Female,Mangaluru,Home & Kitchen,Bottle,3,2813.85,0.1,Card,7597.4
+O00720,2025-08-07,C0002,25.0,Male,Mysuru,Electronics,Mouse,2,2638.43,0.1,UPI,4749.17
+O00721,2025-02-20,C0264,62.0,Female,Mangaluru,Beauty,Shampoo,5,802.12,0.05,UPI,3810.07
+O00722,2025-12-06,C0032,63.0,Male,Bengaluru,Electronics,Speaker,3,2817.23,0.0,Card,8451.69
+O00723,2025-11-05,C0113,45.0,Female,Mysuru,Electronics,Speaker,1,4329.67,0.05,Cash,4113.19
+O00724,2025-02-13,C0210,46.0,Male,Mandya,Groceries,Snacks,5,373.52,0.2,Cash,1494.08
+O00725,2025-10-14,C0086,,Female,Mysuru,Groceries,Cooking Oil,2,664.8,0.2,UPI,1063.68
+O00726,2025-02-12,C0093,50.0,Female,Mangaluru,Groceries,Coffee,2,649.52,0.0,UPI,1299.04
+O00727,2025-09-21,C0334,21.0,Male,Mandya,Clothing,Jeans,5,2416.15,0.1,Card,10872.68
+O00728,2025-02-02,C0312,43.0,Female,Mandya,Beauty,Sunscreen,4,373.81,0.0,UPI,1495.24
+O00729,2025-06-28,C0033,55.0,Male,Mysuru,Groceries,Rice,5,582.21,0.0,UPI,2911.05
+O00730,2025-08-29,C0344,56.0,Male,Mangaluru,Groceries,Coffee,4,617.69,0.1,Cash,2223.68
+O00731,2025-09-24,C0188,46.0,Female,Mysuru,Clothing,T-Shirt,5,2359.81,0.05,Net Banking,11209.1
+O00732,2025-06-02,C0058,61.0,Female,Bengaluru,Electronics,Mouse,1,4581.06,0.05,UPI,4352.01
+O00733,2025-12-03,C0363,46.0,Male,Bengaluru,Groceries,Coffee,3,480.14,0.15,Cash,1224.36
+O00734,2025-10-10,C0135,36.0,Male,Mangaluru,Clothing,T-Shirt,2,1574.14,0.0,Card,3148.28
+O00735,2025-03-18,C0131,39.0,Male,Mandya,Groceries,Coffee,2,175.47,0.1,UPI,315.85
+O00736,2025-09-02,C0059,51.0,Female,Hubballi,Electronics,Speaker,2,4887.33,0.05,Card,9285.93
+O00737,2025-09-24,C0355,60.0,Male,Hubballi,Beauty,Moisturizer,2,380.52,0.0,UPI,761.04
+O00738,2025-05-02,C0115,29.0,Male,Mangaluru,Groceries,Snacks,3,593.55,0.05,UPI,1691.62
+O00739,2025-09-27,C0237,32.0,Male,Mysuru,Beauty,Sunscreen,5,975.37,0.2,Net Banking,3901.48
+O00740,2025-11-24,C0096,49.0,Female,Mangaluru,Groceries,Snacks,4,380.91,0.05,Card,1447.46
+O00741,2025-10-26,C0359,54.0,Female,Bengaluru,Electronics,Mouse,2,1450.37,0.0,UPI,2900.74
+O00742,2025-10-06,C0315,37.0,Male,Hubballi,Home & Kitchen,Storage Box,3,688.54,0.1,Card,1859.06
+O00743,2025-08-20,C0202,48.0,Other,Hubballi,Groceries,Snacks,3,692.37,0.2,Net Banking,1661.69
+O00744,2025-04-09,C0139,18.0,Female,Mysuru,Home & Kitchen,Storage Box,2,1605.66,0.15,UPI,2729.62
+O00745,2025-10-18,C0263,32.0,Male,Mysuru,Clothing,Jeans,3,498.3,0.1,Cash,1345.41
+O00746,2025-05-13,C0199,63.0,Female,Mangaluru,Groceries,Rice,4,587.76,0.05,Cash,2233.49
+O00747,2025-07-14,C0377,45.0,Female,Mysuru,Home & Kitchen,Bedsheet,2,862.99,0.1,UPI,1553.38
+O00748,2025-04-25,C0270,59.0,Female,Hubballi,Groceries,Snacks,3,707.3,0.15,Card,1803.61
+O00749,2025-04-25,C0011,28.0,Female,,Clothing,Dress,4,981.06,0.15,Card,3335.6
+O00750,2025-02-27,C0329,31.0,Female,Mandya,Groceries,Cooking Oil,3,200.2,0.15,Cash,510.51
+O00751,2025-12-17,C0078,64.0,Female,Hubballi,Groceries,Rice,2,113.64,0.05,UPI,215.92
+O00752,2025-02-23,C0121,65.0,Female,Bengaluru,Beauty,Shampoo,3,662.68,0.0,UPI,1988.04
+O00753,2025-02-01,C0175,60.0,Male,Mandya,Clothing,Jacket,4,1291.62,0.1,UPI,4649.83
+O00754,2025-12-08,C0084,33.0,Male,Hubballi,Clothing,Jacket,2,1952.89,0.0,Card,3905.78
+O00755,2025-07-22,C0377,56.0,Male,Mysuru,Home & Kitchen,Cookware,3,1474.12,0.0,Cash,4422.36
+O00756,2025-06-09,C0392,40.0,Female,Mysuru,Groceries,Coffee,4,307.86,0.05,Cash,1169.87
+O00757,2025-09-27,C0063,58.0,Male,Mysuru,Home & Kitchen,Bottle,2,895.72,0.1,Card,1612.3
+O00758,2025-05-20,C0129,58.0,Female,Bengaluru,Clothing,Jeans,2,911.92,0.15,UPI,1550.26
+O00759,2025-02-16,C0149,38.0,Male,Mysuru,Electronics,Keyboard,5,4675.32,0.1,UPI,21038.94
+O00760,2025-09-24,C0269,32.0,Male,Mysuru,Home & Kitchen,Bottle,2,620.47,0.15,Cash,1054.8
+O00761,2025-03-06,C0240,64.0,Female,Hubballi,Electronics,Speaker,3,4946.79,0.1,Card,13356.33
+O00762,2025-07-21,C0272,39.0,Female,Mandya,Electronics,Headphones,1,1971.14,0.1,Cash,1774.03
+O00763,2025-12-13,C0013,38.0,Male,Bengaluru,Groceries,Cooking Oil,5,116.29,0.0,UPI,581.45
+O00764,2025-12-08,C0206,49.0,Male,Mandya,Home & Kitchen,Cookware,3,858.77,0.1,UPI,2318.68
+O00765,2025-05-12,C0085,62.0,Male,Hubballi,Beauty,Sunscreen,4,164.26,0.0,Net Banking,657.04
+O00766,2025-10-12,C0092,24.0,Male,Mandya,Clothing,Dress,4,2038.07,0.0,UPI,8152.28
+O00767,2025-08-12,C0310,65.0,Male,Mandya,Electronics,Keyboard,2,2806.49,0.0,UPI,5612.98
+O00768,2025-06-24,C0057,38.0,Female,Hubballi,Beauty,Moisturizer,2,470.69,0.15,Card,800.17
+O00769,2025-02-21,C0013,19.0,Male,Mysuru,Electronics,Keyboard,4,3479.22,0.1,Card,12525.19
+O00770,2025-05-18,C0195,32.0,Female,Mandya,Electronics,Keyboard,5,3337.91,0.15,Net Banking,14186.12
+O00771,2025-08-26,C0295,40.0,Female,Mangaluru,Clothing,T-Shirt,1,2367.72,0.2,Cash,1894.18
+O00772,2025-12-27,C0205,,Female,Mandya,Groceries,Coffee,5,770.95,0.15,Cash,3276.54
+O00773,2025-01-02,C0065,45.0,Other,Hubballi,Beauty,Face Wash,5,848.75,0.0,UPI,4243.75
+O00774,2025-09-19,C0310,24.0,Male,Hubballi,Home & Kitchen,Cookware,1,2480.78,0.15,Card,2108.66
+O00775,2025-11-05,C0153,41.0,Female,Bengaluru,Groceries,Cooking Oil,1,644.32,0.15,Cash,547.67
+O00776,2025-12-14,C0284,29.0,Female,Hubballi,Electronics,Headphones,4,2710.87,0.15,UPI,9216.96
+O00777,2025-06-04,C0081,30.0,Female,Bengaluru,Clothing,T-Shirt,5,1849.81,0.0,Net Banking,9249.05
+O00778,2025-02-13,C0365,52.0,Male,Bengaluru,Groceries,Snacks,2,108.69,0.0,Card,217.38
+O00779,2025-04-09,C0114,56.0,Male,Hubballi,Electronics,Mouse,4,3911.09,0.15,UPI,13297.71
+O00780,2025-11-07,C0389,25.0,Female,Mysuru,Clothing,T-Shirt,5,2416.03,0.0,Card,12080.15
+O00781,2025-11-17,C0151,46.0,Female,Bengaluru,Clothing,Jacket,2,486.94,0.05,Card,925.19
+O00782,2025-08-21,C0292,38.0,Male,Mangaluru,Electronics,Keyboard,2,4262.52,0.05,UPI,8098.79
+O00783,2025-02-14,C0201,34.0,Female,Mandya,Groceries,Snacks,5,749.74,0.0,UPI,3748.7
+O00784,2025-02-14,C0031,52.0,Male,Hubballi,Groceries,Snacks,2,219.64,0.0,Card,439.28
+O00785,2025-06-24,C0040,29.0,Female,Bengaluru,Electronics,Speaker,3,2861.65,0.2,UPI,6867.96
+O00786,2025-08-03,C0163,54.0,Female,Mandya,Groceries,Cooking Oil,3,745.89,0.15,UPI,1902.02
+O00787,2025-01-12,C0078,37.0,Female,Mysuru,Home & Kitchen,Cookware,3,2886.64,0.15,Card,7360.93
+O00788,2025-09-08,C0244,22.0,Male,Bengaluru,Home & Kitchen,Storage Box,2,514.46,0.0,Cash,1028.92
+O00789,2025-07-18,C0056,56.0,Female,Mysuru,Home & Kitchen,Cookware,4,1144.66,0.0,Card,4578.64
+O00790,2025-01-05,C0237,58.0,Female,Mangaluru,Clothing,Jeans,4,1835.92,0.05,Net Banking,6976.5
+O00791,2025-02-04,C0082,45.0,Male,Bengaluru,Home & Kitchen,Storage Box,2,781.44,0.05,Net Banking,1484.74
+O00792,2025-06-15,C0073,52.0,Male,Mangaluru,Clothing,Dress,3,1014.5,0.0,Card,3043.5
+O00793,2025-09-21,C0147,25.0,Female,Bengaluru,Clothing,Jeans,1,351.24,0.1,UPI,316.12
+O00794,2025-10-29,C0234,34.0,Female,Mandya,Electronics,Keyboard,2,1190.85,0.2,Cash,1905.36
+O00795,2025-06-07,C0160,34.0,Male,Hubballi,Groceries,Snacks,5,471.75,0.05,UPI,2240.81
+O00796,2025-04-18,C0140,54.0,Female,Hubballi,Clothing,Dress,3,1736.8,0.05,Cash,4949.88
+O00797,2025-12-20,C0137,34.0,Male,Mysuru,Clothing,T-Shirt,4,1727.61,0.05,Card,6564.92
+O00798,2025-06-17,C0136,52.0,Female,Mangaluru,Home & Kitchen,Bedsheet,5,2368.33,0.0,UPI,11841.65
+O00799,2025-04-26,C0162,32.0,Female,Hubballi,Clothing,T-Shirt,4,1213.62,0.0,,4854.48
+O00800,2025-06-11,C0334,46.0,Female,Mangaluru,Clothing,Dress,4,901.68,0.05,Card,3426.38
+O00801,2025-01-05,C0232,28.0,Male,Mysuru,Electronics,Headphones,4,570.11,0.05,Net Banking,2166.42
+O00802,2025-04-21,C0169,44.0,Female,Mangaluru,Clothing,Dress,3,754.59,0.05,UPI,2150.58
+O00803,2025-07-08,C0300,21.0,Female,Mangaluru,Clothing,T-Shirt,4,987.25,0.15,Net Banking,3356.65
+O00804,2025-12-02,C0211,53.0,Female,Mangaluru,Clothing,Jeans,2,692.06,0.0,UPI,1384.12
+O00805,2025-09-27,C0380,19.0,Male,Mandya,Clothing,T-Shirt,5,344.32,0.0,Cash,1721.6
+O00806,2025-10-13,C0226,65.0,Female,Mandya,Home & Kitchen,Storage Box,1,598.73,0.0,Net Banking,598.73
+O00807,2025-07-18,C0087,58.0,Male,Mangaluru,Beauty,Shampoo,5,832.71,0.0,UPI,4163.55
+O00808,2025-02-10,C0226,45.0,Male,Mandya,Groceries,Cooking Oil,5,522.19,0.1,UPI,2349.86
+O00809,2025-05-23,C0310,61.0,Female,Mangaluru,Groceries,Rice,1,751.76,0.15,Cash,639.0
+O00810,2025-12-30,C0086,56.0,Other,Mangaluru,Home & Kitchen,Cookware,4,2424.78,0.15,Cash,8244.25
+O00811,2025-01-17,C0081,24.0,Male,Bengaluru,Beauty,Sunscreen,5,724.53,0.1,UPI,3260.38
+O00812,2025-11-17,C0240,53.0,Female,Mangaluru,Groceries,Snacks,3,153.17,0.05,Card,436.53
+O00813,2025-09-07,C0354,36.0,Female,Mangaluru,Beauty,Face Wash,2,720.48,0.0,Cash,1440.96
+O00814,2025-04-14,C0134,59.0,Female,Mandya,Beauty,Shampoo,5,167.75,0.05,UPI,796.81
+O00815,2025-10-11,C0203,59.0,Female,Mangaluru,Home & Kitchen,Cookware,3,1378.02,0.0,Card,4134.06
+O00816,2025-11-02,C0263,63.0,Male,Mysuru,Groceries,Cooking Oil,1,342.69,0.15,UPI,291.29
+O00817,2025-01-16,C0266,39.0,Male,Bengaluru,Electronics,Keyboard,2,2425.16,0.05,UPI,4607.8
+O00818,2025-02-08,C0059,27.0,Male,Mangaluru,Electronics,Headphones,4,1759.22,0.0,Cash,7036.88
+O00819,2025-08-31,C0159,24.0,Female,Hubballi,Groceries,Snacks,3,564.37,0.0,UPI,1693.11
+O00820,2025-12-31,C0398,25.0,Female,Mangaluru,Groceries,Rice,2,680.71,0.0,Net Banking,1361.42
+O00821,2025-01-09,C0356,65.0,Female,Mangaluru,Clothing,Jeans,4,1990.74,0.15,Card,6768.52
+O00822,2025-08-31,C0309,46.0,Male,Bengaluru,Groceries,Snacks,1,520.81,0.0,Card,520.81
+O00823,2025-02-19,C0010,34.0,Female,Mangaluru,Groceries,Cooking Oil,2,453.76,0.0,UPI,907.52
+O00824,2025-08-26,C0167,39.0,Male,Bengaluru,Home & Kitchen,Cookware,3,238.59,0.0,UPI,715.77
+O00825,2025-08-16,C0021,26.0,Male,Mysuru,Electronics,Speaker,1,3753.2,0.15,Cash,3190.22
+O00826,2025-02-03,C0121,45.0,Female,Bengaluru,Clothing,Jeans,2,1498.96,0.05,Card,2848.02
+O00827,2025-09-06,C0346,38.0,Male,Mangaluru,Home & Kitchen,Bedsheet,5,921.61,0.1,Cash,4147.24
+O00828,2025-11-24,C0156,56.0,Male,Hubballi,Home & Kitchen,Bottle,5,1084.35,0.05,UPI,5150.66
+O00829,2025-11-12,C0068,19.0,Male,Mandya,Beauty,Face Wash,5,1129.17,0.0,UPI,5645.85
+O00830,2025-01-11,C0289,62.0,Female,Hubballi,Beauty,Shampoo,2,786.8,0.15,UPI,1337.56
+O00831,2025-03-31,C0304,20.0,Female,Mangaluru,Beauty,Moisturizer,1,623.5,0.0,Cash,623.5
+O00832,2025-03-29,C0263,38.0,Male,Mandya,Clothing,Dress,5,1666.03,0.0,UPI,8330.15
+O00833,2025-06-15,C0324,34.0,Female,Hubballi,Clothing,Jeans,2,1210.23,0.1,Card,2178.41
+O00834,2025-02-22,C0281,52.0,Male,Mandya,Clothing,Dress,4,1334.4,0.0,Card,5337.6
+O00835,2025-11-08,C0254,49.0,Female,Mandya,Groceries,Cooking Oil,1,267.73,0.0,UPI,267.73
+O00836,2025-10-11,C0356,27.0,Male,Mangaluru,Beauty,Face Wash,4,583.84,0.15,Card,1985.06
+O00837,2025-10-23,C0130,41.0,Male,Mangaluru,Clothing,Jacket,3,1808.3,0.05,Card,5153.66
+O00838,2025-03-14,C0183,43.0,Female,Mandya,Groceries,Cooking Oil,5,79.96,0.0,Net Banking,399.8
+O00839,2025-01-06,C0226,40.0,Female,Mandya,Clothing,Jeans,1,2049.06,0.0,UPI,2049.06
+O00840,2025-11-29,C0268,19.0,Male,Hubballi,Electronics,Mouse,3,1773.41,0.1,Card,4788.21
+O00841,2025-04-16,C0191,26.0,Female,Mysuru,Electronics,Mouse,5,3571.52,0.0,UPI,17857.6
+O00842,2025-08-28,C0177,42.0,Male,Mysuru,Electronics,Keyboard,2,3392.26,0.0,Cash,6784.52
+O00843,2025-11-28,C0067,30.0,Male,Mandya,Beauty,Moisturizer,4,817.89,0.1,,2944.4
+O00844,2025-01-14,C0256,44.0,Female,,Clothing,Jeans,1,1637.88,0.1,UPI,1474.09
+O00845,2025-01-02,C0050,25.0,Male,Bengaluru,Home & Kitchen,Cookware,4,2883.44,0.2,Cash,9227.01
+O00846,2025-01-02,C0190,53.0,Male,Mandya,Groceries,Coffee,2,431.26,0.05,Card,819.39
+O00847,2025-02-27,C0164,27.0,Male,Mandya,Electronics,Mouse,3,3795.44,0.0,UPI,11386.32
+O00848,2025-01-19,C0311,49.0,Female,Bengaluru,Electronics,Mouse,5,3674.52,0.05,Card,17453.97
+O00849,2025-10-27,C0191,58.0,Female,Bengaluru,Home & Kitchen,Cookware,4,823.36,0.1,UPI,2964.1
+O00850,2025-08-10,C0003,35.0,Female,Mangaluru,Clothing,Jacket,3,923.27,0.0,Cash,2769.81
+O00851,2025-12-24,C0203,24.0,Male,Hubballi,Beauty,Face Wash,1,566.42,0.1,Cash,509.78
+O00852,2025-10-20,C0087,18.0,Male,Mangaluru,Electronics,Keyboard,2,1749.64,0.0,Cash,3499.28
+O00853,2025-12-18,C0153,35.0,Male,Mandya,Groceries,Rice,5,325.06,0.15,Cash,1381.5
+O00854,2025-03-29,C0119,23.0,Female,Mysuru,Home & Kitchen,Cookware,2,1264.24,0.15,Cash,2149.21
+O00855,2025-04-16,C0067,60.0,Male,Bengaluru,Clothing,Dress,4,1628.5,0.05,UPI,6188.3
+O00856,2025-11-07,C0379,64.0,Male,Mandya,Clothing,Dress,3,783.76,0.2,UPI,1881.02
+O00857,2025-03-31,C0102,65.0,Male,Bengaluru,Beauty,Moisturizer,2,984.72,0.2,UPI,1575.55
+O00858,2025-01-21,C0203,62.0,Female,Mangaluru,Clothing,Jacket,4,1262.58,0.0,Net Banking,5050.32
+O00859,2025-09-02,C0332,46.0,Male,Bengaluru,Clothing,T-Shirt,2,1853.74,0.05,Net Banking,3522.11
+O00860,2025-10-20,C0146,33.0,Female,Hubballi,Clothing,Jeans,2,479.17,0.1,Cash,862.51
+O00861,2025-12-20,C0375,39.0,Female,Bengaluru,Clothing,Jacket,3,1333.92,0.0,UPI,4001.76
+O00862,2025-12-05,C0162,30.0,Male,Mandya,Home & Kitchen,Storage Box,4,230.43,0.05,UPI,875.63
+O00863,2025-02-13,C0379,58.0,Female,Mangaluru,Home & Kitchen,Bedsheet,5,2076.34,0.0,Cash,10381.7
+O00864,2025-10-09,C0181,38.0,Female,Bengaluru,Clothing,Dress,4,1056.16,0.2,UPI,3379.71
+O00865,2025-11-05,C0006,36.0,Male,Mangaluru,Home & Kitchen,Cookware,4,2855.37,0.05,Card,10850.41
+O00866,2025-09-12,C0348,51.0,Other,Mandya,Electronics,Headphones,4,1958.56,0.1,UPI,7050.82
+O00867,2025-10-27,C0346,35.0,Female,Mangaluru,Electronics,Headphones,2,3037.13,0.05,UPI,5770.55
+O00868,2025-11-02,C0385,35.0,Male,Mandya,Groceries,Cooking Oil,2,243.04,0.0,Card,486.08
+O00869,2025-06-12,C0050,28.0,Female,Hubballi,Beauty,Moisturizer,3,782.12,0.15,Net Banking,1994.41
+O00870,2025-01-15,C0338,21.0,Female,Mangaluru,Electronics,Mouse,4,2601.69,0.0,Cash,10406.76
+O00871,2025-06-16,C0137,19.0,Female,Mysuru,Electronics,Speaker,4,2167.83,0.0,Card,8671.32
+O00872,2025-03-15,C0337,37.0,Male,Mandya,Groceries,Cooking Oil,1,202.77,0.05,UPI,192.63
+O00873,2025-02-11,C0386,65.0,Female,Hubballi,Home & Kitchen,Cookware,4,467.84,0.1,Cash,1684.22
+O00874,2025-02-15,C0080,30.0,Female,Bengaluru,Electronics,Headphones,2,1039.46,0.0,Card,2078.92
+O00875,2025-09-12,C0149,48.0,Male,Mandya,Clothing,Jacket,5,2497.89,0.0,Card,12489.45
+O00876,2025-07-04,C0108,33.0,Male,Mangaluru,Home & Kitchen,Bedsheet,4,1325.09,0.0,Card,5300.36
+O00877,2025-07-17,C0122,32.0,Male,Bengaluru,Clothing,T-Shirt,5,304.25,0.0,UPI,1521.25
+O00878,2025-09-29,C0239,25.0,Male,Mandya,Electronics,Mouse,4,4788.18,0.0,UPI,19152.72
+O00879,2025-07-20,C0165,45.0,Female,Mandya,Electronics,Mouse,3,589.91,0.05,Cash,1681.24
+O00880,2025-08-18,C0263,49.0,Female,Mysuru,Clothing,Jacket,1,1220.89,0.0,Card,1220.89
+O00881,2025-02-01,C0270,34.0,Male,Mysuru,Groceries,Rice,2,588.11,0.0,UPI,1176.22
+O00882,2025-11-07,C0082,43.0,Male,Mandya,Home & Kitchen,Storage Box,5,2756.61,0.1,UPI,12404.74
+O00883,2025-06-13,C0018,40.0,Female,Mysuru,Groceries,Coffee,2,584.66,0.1,Net Banking,1052.39
+O00884,2025-02-26,C0299,31.0,Female,Hubballi,Groceries,Coffee,1,397.72,0.0,Card,397.72
+O00885,2025-10-24,C0073,51.0,Female,Mandya,Beauty,Face Wash,2,1171.89,0.0,Card,2343.78
+O00886,2025-09-26,C0080,44.0,Female,Mangaluru,Clothing,Dress,3,386.5,0.0,UPI,1159.5
+O00887,2025-01-20,C0241,21.0,Other,Bengaluru,Clothing,T-Shirt,4,2471.16,0.2,Net Banking,7907.71
+O00888,2025-03-12,C0106,41.0,Male,Bengaluru,Beauty,Sunscreen,5,1034.33,0.0,Cash,5171.65
+O00889,2025-01-06,C0076,36.0,Female,Mandya,Clothing,Jeans,5,2343.65,0.0,Card,11718.25
+O00890,2025-04-09,C0123,56.0,Male,Mangaluru,Home & Kitchen,Storage Box,3,876.1,0.05,UPI,2496.89
+O00891,2025-02-06,C0210,32.0,Male,Bengaluru,Home & Kitchen,Bottle,3,556.01,0.0,Card,1668.03
+O00892,2025-09-17,C0339,63.0,Female,Bengaluru,Electronics,Headphones,5,3484.92,0.0,Cash,17424.6
+O00893,2025-07-10,C0396,47.0,Female,Mysuru,Groceries,Snacks,1,436.89,0.0,Cash,436.89
+O00894,2025-12-24,C0293,24.0,Male,Mandya,Electronics,Speaker,3,2854.26,0.1,Net Banking,7706.5
+O00895,2025-10-01,C0360,37.0,Female,Mangaluru,Electronics,Keyboard,3,4660.79,0.1,Card,12584.13
+O00896,2025-08-12,C0213,60.0,Male,Mandya,Groceries,Rice,4,515.06,0.1,UPI,1854.22
+O00897,2025-07-05,C0164,30.0,Male,Bengaluru,Clothing,Dress,5,984.34,0.1,Card,4429.53
+O00898,2025-01-20,C0328,51.0,Male,Bengaluru,Home & Kitchen,Cookware,4,1290.19,0.0,Cash,5160.76
+O00899,2025-01-26,C0121,55.0,Other,Bengaluru,Beauty,Sunscreen,4,246.85,0.15,UPI,839.29
+O00900,2025-08-13,C0326,51.0,Male,Bengaluru,Home & Kitchen,Storage Box,4,698.1,0.1,UPI,2513.16
+O00901,2025-01-02,C0400,22.0,Male,Bengaluru,Clothing,Dress,3,615.37,0.15,Card,1569.19
+O00902,2025-01-16,C0156,35.0,Female,Hubballi,Clothing,Jacket,2,2082.64,0.1,UPI,3748.75
+O00903,2025-03-21,C0254,34.0,Male,Bengaluru,Clothing,Jacket,2,1850.72,0.05,Cash,3516.37
+O00904,2025-11-19,C0313,34.0,Male,Bengaluru,Electronics,Keyboard,4,2886.55,0.0,UPI,11546.2
+O00905,2025-06-17,C0314,60.0,Male,Mangaluru,Beauty,Face Wash,4,511.8,0.05,UPI,1944.84
+O00906,2025-09-16,C0083,18.0,Male,Hubballi,Clothing,Jeans,2,1770.69,0.0,UPI,3541.38
+O00907,2025-05-31,C0386,43.0,Female,Mandya,Clothing,Jacket,5,2088.39,0.05,Card,9919.85
+O00908,2025-03-05,C0202,65.0,Male,Mangaluru,Home & Kitchen,Storage Box,5,2661.51,0.0,Cash,13307.55
+O00909,2025-05-16,C0017,60.0,Male,Mysuru,Clothing,Jacket,4,1503.44,0.0,Card,6013.76
+O00910,2025-02-03,C0048,47.0,Male,Mandya,Electronics,Keyboard,2,4189.48,0.15,Card,7122.12
+O00911,2025-10-09,C0292,65.0,Male,Mysuru,Electronics,Headphones,5,2800.88,0.1,UPI,12603.96
+O00912,2025-03-08,C0171,37.0,Male,Mysuru,Groceries,Coffee,2,405.9,0.1,Card,730.62
+O00913,2025-05-18,C0044,47.0,Male,Mandya,Home & Kitchen,Bedsheet,3,2616.48,0.0,Net Banking,7849.44
+O00914,2025-12-24,C0209,44.0,Female,Bengaluru,Electronics,Speaker,5,2238.68,0.1,Cash,10074.06
+O00915,2025-08-05,C0240,20.0,Female,Mysuru,Beauty,Shampoo,3,535.5,0.15,UPI,1365.52
+O00916,2025-06-17,C0032,,Male,Mysuru,Home & Kitchen,Bottle,2,1019.0,0.1,Card,1834.2
+O00917,2025-07-18,C0141,61.0,Male,Mangaluru,Home & Kitchen,Cookware,1,1628.3,0.1,,1465.47
+O00918,2025-10-14,C0186,26.0,Male,Mandya,Clothing,T-Shirt,2,1498.67,0.05,UPI,2847.47
+O00919,2025-04-03,C0313,35.0,Female,Bengaluru,Electronics,Keyboard,4,3472.08,0.0,UPI,13888.32
+O00920,2025-08-21,C0261,47.0,Female,Hubballi,Home & Kitchen,Bedsheet,4,1376.93,0.1,UPI,4956.95
+O00921,2025-11-15,C0035,45.0,Female,Bengaluru,Clothing,Dress,2,779.24,0.2,UPI,1246.78
+O00922,2025-07-28,C0246,42.0,Male,Hubballi,Groceries,Snacks,1,700.13,0.05,Cash,665.12
+O00923,2025-06-12,C0362,65.0,Male,Bengaluru,Home & Kitchen,Bottle,4,1136.1,0.05,UPI,4317.18
+O00924,2025-02-22,C0022,55.0,Male,Mysuru,Electronics,Headphones,1,4653.25,0.05,Cash,4420.59
+O00925,2025-04-01,C0395,63.0,Female,Mysuru,Home & Kitchen,Cookware,1,740.96,0.05,Net Banking,703.91
+O00926,2025-12-12,C0039,49.0,Male,Bengaluru,Beauty,Face Wash,3,716.06,0.2,Card,1718.54
+O00927,2025-07-17,C0250,64.0,Male,Mysuru,Home & Kitchen,Storage Box,3,1679.35,0.1,Card,4534.24
+O00928,2025-04-20,C0141,46.0,Female,Mysuru,Clothing,T-Shirt,2,2123.03,0.05,Cash,4033.76
+O00929,2025-06-02,C0293,44.0,Male,Bengaluru,Beauty,Face Wash,2,252.74,0.05,UPI,480.21
+O00930,2025-07-30,C0338,57.0,Male,Hubballi,Groceries,Snacks,2,732.45,0.05,UPI,1391.66
+O00931,2025-07-16,C0341,59.0,Female,Bengaluru,Home & Kitchen,Storage Box,2,1664.57,0.0,Card,3329.14
+O00932,2025-09-13,C0348,21.0,Female,Bengaluru,Home & Kitchen,Bottle,1,1820.41,0.05,Cash,1729.39
+O00933,2025-04-04,C0327,61.0,Male,Hubballi,Home & Kitchen,Cookware,1,1603.97,0.15,Cash,1363.37
+O00934,2025-08-25,C0124,51.0,Male,Bengaluru,Clothing,Jacket,2,379.25,0.1,Cash,682.65
+O00935,2025-06-11,C0187,61.0,Male,Hubballi,Electronics,Keyboard,1,2736.91,0.0,Card,2736.91
+O00936,2025-12-10,C0288,52.0,Male,Mangaluru,Clothing,Dress,2,879.81,0.1,Card,1583.66
+O00937,2025-02-27,C0068,62.0,Female,Hubballi,Groceries,Coffee,3,307.02,0.1,Cash,828.95
+O00938,2025-02-24,C0231,31.0,Male,Mandya,Groceries,Rice,1,536.83,0.0,Cash,536.83
+O00939,2025-06-18,C0213,27.0,Male,Mandya,Groceries,Coffee,4,423.27,0.1,Card,1523.77
+O00940,2025-07-05,C0394,27.0,Female,Bengaluru,Clothing,Jacket,4,505.08,0.1,Net Banking,1818.29
+O00941,2025-09-10,C0020,30.0,Male,Mandya,Home & Kitchen,Bedsheet,3,358.17,0.15,Cash,913.33
+O00942,2025-05-28,C0038,28.0,Female,Mangaluru,Beauty,Moisturizer,4,304.22,0.0,Card,1216.88
+O00943,2025-11-30,C0013,39.0,Female,Hubballi,Clothing,Dress,5,719.95,0.0,UPI,3599.75
+O00944,2025-06-23,C0220,27.0,Female,Mysuru,Home & Kitchen,Storage Box,1,1883.66,0.05,UPI,1789.48
+O00945,2025-02-17,C0221,25.0,Male,Mysuru,Groceries,Coffee,1,183.36,0.0,Cash,183.36
+O00946,2025-02-13,C0238,43.0,Female,Mysuru,Groceries,Coffee,2,711.29,0.05,UPI,1351.45
+O00947,2025-12-22,C0097,56.0,Female,Mangaluru,Electronics,Keyboard,4,1443.92,0.1,Card,5198.11
+O00948,2025-02-18,C0124,24.0,Male,Mysuru,Home & Kitchen,Cookware,5,409.72,0.0,Card,2048.6
+O00949,2025-12-12,C0167,42.0,Female,Hubballi,Beauty,Shampoo,5,1063.32,0.05,Cash,5050.77
+O00950,2025-04-12,C0019,49.0,Male,Bengaluru,Home & Kitchen,Bottle,3,991.68,0.2,Cash,2380.03
+O00951,2025-02-04,C0301,51.0,Male,Bengaluru,Beauty,Shampoo,3,567.96,0.05,Cash,1618.69
+O00952,2025-04-22,C0021,23.0,Female,Hubballi,Beauty,Moisturizer,3,1154.93,0.05,UPI,3291.55
+O00953,2025-08-13,C0267,53.0,Female,Mangaluru,Clothing,Dress,1,2377.61,0.1,UPI,2139.85
+O00954,2025-06-06,C0182,19.0,Other,Mandya,Groceries,Snacks,3,586.19,0.0,Card,1758.57
+O00955,2025-10-14,C0400,29.0,Female,Hubballi,Groceries,Coffee,3,101.7,0.0,UPI,305.1
+O00956,2025-08-12,C0277,33.0,Female,Mangaluru,Beauty,Face Wash,2,752.67,0.1,Card,1354.81
+O00957,2025-05-27,C0191,58.0,Male,Mangaluru,Electronics,Headphones,4,4950.85,0.05,Net Banking,18813.23
+O00958,2025-08-20,C0281,27.0,Male,Bengaluru,Clothing,Jeans,5,2383.22,0.0,Card,11916.1
+O00959,2025-12-21,C0047,55.0,Male,Hubballi,Beauty,Moisturizer,2,216.6,0.0,Card,433.2
+O00960,2025-05-31,C0073,65.0,Male,Mangaluru,Clothing,Dress,5,1171.13,0.15,Card,4977.3
+O00961,2025-02-26,C0200,64.0,Male,Hubballi,Home & Kitchen,Storage Box,1,1049.28,0.0,Cash,1049.28
+O00962,2025-05-30,C0344,32.0,Male,Hubballi,Clothing,T-Shirt,5,585.4,0.1,UPI,2634.3
+O00963,2025-11-03,C0329,22.0,Male,Mandya,Beauty,Moisturizer,4,864.28,0.05,Card,3284.26
+O00964,2025-03-21,C0151,28.0,Male,Bengaluru,Beauty,Shampoo,2,401.23,0.1,UPI,722.21
+O00965,2025-12-13,C0114,54.0,Male,Hubballi,Clothing,T-Shirt,4,1058.7,0.0,Card,4234.8
+O00966,2025-08-03,C0386,27.0,Male,Hubballi,Home & Kitchen,Bedsheet,2,407.52,0.0,UPI,815.04
+O00967,2025-08-08,C0227,48.0,Female,Mysuru,Clothing,T-Shirt,4,1395.53,0.05,Card,5303.01
+O00968,2025-04-26,C0048,35.0,Male,Mangaluru,Groceries,Coffee,1,168.63,0.1,Cash,151.77
+O00969,2025-12-02,C0090,54.0,Male,Mangaluru,Groceries,Cooking Oil,2,374.07,0.0,UPI,748.14
+O00970,2025-01-14,C0335,47.0,Female,Mangaluru,Home & Kitchen,Cookware,2,558.53,0.05,Card,1061.21
+O00971,2025-04-20,C0360,46.0,Female,Hubballi,Electronics,Keyboard,1,4792.32,0.05,UPI,4552.7
+O00972,2025-06-02,C0364,55.0,Male,Bengaluru,Clothing,Jeans,2,618.96,0.0,UPI,1237.92
+O00973,2025-06-24,C0003,63.0,Female,Hubballi,Home & Kitchen,Storage Box,4,1637.38,0.1,UPI,5894.57
+O00974,2025-06-23,C0330,35.0,Female,Mangaluru,Groceries,Rice,4,197.73,0.0,UPI,790.92
+O00975,2025-02-23,C0045,43.0,Female,Mysuru,Groceries,Rice,3,107.27,0.05,Net Banking,305.72
+O00976,2025-03-24,C0324,48.0,Female,Mandya,Electronics,Keyboard,1,1410.39,0.0,Net Banking,1410.39
+O00977,2025-02-04,C0353,57.0,Male,Mysuru,Clothing,Jeans,2,420.5,0.05,Card,798.95
+O00978,2025-07-28,C0145,41.0,Female,Hubballi,Home & Kitchen,Bedsheet,5,547.28,0.0,Card,2736.4
+O00979,2025-05-09,C0078,35.0,Female,Mangaluru,Electronics,Headphones,2,2720.68,0.05,Cash,5169.29
+O00980,2025-07-26,C0286,58.0,Male,Hubballi,Clothing,Jacket,1,1733.99,0.05,,1647.29
+O00981,2025-08-04,C0028,63.0,Female,Mangaluru,Beauty,Sunscreen,3,196.07,0.15,Card,499.98
+O00982,2025-09-14,C0232,45.0,Female,Bengaluru,Electronics,Headphones,1,2484.58,0.05,UPI,2360.35
+O00983,2025-07-19,C0133,22.0,Male,Mandya,Home & Kitchen,Cookware,2,1806.55,0.15,Card,3071.14
+O00984,2025-08-25,C0170,31.0,Male,Hubballi,Clothing,Dress,5,815.3,0.0,Net Banking,4076.5
+O00985,2025-08-03,C0331,40.0,Male,Mysuru,Home & Kitchen,Bedsheet,2,1210.42,0.05,UPI,2299.8
+O00986,2025-08-27,C0398,51.0,Male,Hubballi,Home & Kitchen,Bottle,4,354.73,0.0,Card,1418.92
+O00987,2025-08-14,C0161,50.0,Male,Mandya,Beauty,Face Wash,3,342.14,0.05,UPI,975.1
+O00988,2025-04-26,C0117,57.0,Female,Mandya,Electronics,Speaker,2,2600.39,0.1,UPI,4680.7
+O00989,2025-03-31,C0334,19.0,Male,Mangaluru,Groceries,Snacks,4,792.83,0.15,Card,2695.62
+O00990,2025-10-15,C0166,40.0,Male,Mysuru,Home & Kitchen,Cookware,3,2989.36,0.1,UPI,8071.27
+O00991,2025-05-06,C0080,51.0,Female,Mysuru,Clothing,Jeans,2,2455.17,0.1,Net Banking,4419.31
+O00992,2025-07-20,C0362,65.0,Male,Mysuru,Clothing,Dress,2,1230.79,0.0,Cash,2461.58
+O00993,2025-03-13,C0397,24.0,Female,Mangaluru,Electronics,Headphones,5,863.06,0.0,UPI,4315.3
+O00994,2025-06-07,C0116,60.0,Male,Mysuru,Beauty,Face Wash,1,455.93,0.1,,410.34
+O00995,2025-07-13,C0064,18.0,Male,Mangaluru,Home & Kitchen,Storage Box,5,827.49,0.0,Cash,4137.45
+O00996,2025-08-17,C0062,27.0,Male,Mysuru,Groceries,Rice,3,60.59,0.0,Card,181.77
+O00997,2025-07-12,C0240,58.0,Female,Mangaluru,Home & Kitchen,Storage Box,5,421.42,0.15,Card,1791.04
+O00998,2025-05-12,C0124,55.0,Male,Hubballi,Groceries,Coffee,2,389.89,0.2,Cash,623.82
+O00999,2025-12-18,C0250,64.0,Male,Mandya,Groceries,Snacks,3,304.75,0.1,UPI,822.82
+O01000,2025-07-07,C0304,46.0,Female,Bengaluru,Clothing,T-Shirt,4,696.78,0.05,UPI,2647.76
+O01001,2025-10-23,C0003,47.0,Female,Mandya,Groceries,Snacks,2,587.07,0.15,UPI,998.02
+O01002,2025-09-26,C0344,43.0,Male,Mangaluru,Electronics,Headphones,2,2107.02,0.0,UPI,4214.04
+O01003,2025-07-23,C0012,42.0,Female,Mangaluru,Beauty,Face Wash,3,1037.05,0.05,Card,2955.59
+O01004,2025-11-20,C0046,42.0,Male,Mangaluru,Home & Kitchen,Bedsheet,4,836.78,0.05,UPI,3179.76
+O01005,2025-02-16,C0290,32.0,Male,Mandya,Clothing,Jacket,2,1484.47,0.15,Card,2523.6
+O01006,2025-12-03,C0249,58.0,Female,Mangaluru,Groceries,Snacks,4,188.1,0.15,Card,639.54
+O01007,2025-11-07,C0392,35.0,Male,Bengaluru,Electronics,Headphones,4,2728.85,0.1,Cash,9823.86
+O01008,2025-07-03,C0227,47.0,Female,Bengaluru,Beauty,Face Wash,1,267.71,0.0,Card,267.71
+O01009,2025-09-25,C0167,50.0,Male,Hubballi,Beauty,Moisturizer,5,277.74,0.05,Net Banking,1319.26
+O01010,2025-07-09,C0268,43.0,Male,Mandya,Beauty,Sunscreen,1,773.45,0.0,Cash,773.45
+O01011,2025-04-09,C0305,47.0,Female,Hubballi,Clothing,Jeans,4,880.33,0.15,UPI,2993.12
+O01012,2025-10-19,C0269,20.0,Male,Mangaluru,Electronics,Speaker,3,1275.65,0.0,Card,3826.95
+O01013,2025-03-31,C0149,33.0,Male,Mandya,Electronics,Speaker,4,4683.96,0.0,UPI,18735.84
+O01014,2025-04-25,C0384,39.0,Male,Mandya,Electronics,Speaker,4,693.51,0.1,Cash,2496.64
+O01015,2025-07-09,C0121,36.0,Female,Mangaluru,Electronics,Keyboard,4,3043.17,0.05,Card,11564.05
+O01016,2025-11-02,C0139,61.0,Male,Mysuru,Electronics,Keyboard,4,2967.19,0.15,UPI,10088.45
+O01017,2025-05-21,C0112,61.0,Male,Mandya,Beauty,Moisturizer,5,375.67,0.0,UPI,1878.35
+O01018,2025-06-30,C0120,52.0,Female,Mangaluru,Electronics,Keyboard,4,2537.47,0.15,UPI,8627.4
+O01019,2025-01-16,C0086,34.0,Male,Mysuru,Electronics,Keyboard,5,894.82,0.0,Cash,4474.1
+O01020,2025-02-12,C0233,20.0,Female,Mysuru,Home & Kitchen,Bedsheet,3,2205.62,0.0,Cash,6616.86
+O01021,2025-01-21,C0292,54.0,Male,Mysuru,Groceries,Coffee,2,216.27,0.05,UPI,410.91
+O01022,2025-01-27,C0172,60.0,Female,Mandya,Home & Kitchen,Bedsheet,2,701.15,0.0,UPI,1402.3
+O01023,2025-11-14,C0370,41.0,Male,Bengaluru,Groceries,Snacks,4,286.16,0.1,UPI,1030.18
+O01024,2025-11-04,C0190,57.0,Female,Mandya,Beauty,Sunscreen,3,1092.61,0.0,Card,3277.83
+O01025,2025-10-27,C0187,62.0,Female,Mysuru,Groceries,Cooking Oil,1,647.35,0.0,UPI,647.35
+O01026,2025-01-21,C0028,44.0,Male,Bengaluru,Groceries,Rice,2,760.17,0.1,UPI,1368.31
+O01027,2025-01-29,C0362,28.0,Male,Mysuru,Home & Kitchen,Bedsheet,5,2008.09,0.0,Cash,10040.45
+O01028,2025-04-13,C0060,19.0,Male,Hubballi,Clothing,Jeans,4,1758.43,0.1,Card,6330.35
+O01029,2025-07-26,C0066,54.0,Male,Mandya,Clothing,T-Shirt,4,1356.07,0.1,Cash,4881.85
+O01030,2025-05-02,C0375,44.0,Female,Mysuru,Groceries,Rice,1,728.89,0.0,Card,728.89
+O01031,2025-06-27,C0208,25.0,Male,Mandya,Electronics,Keyboard,1,2798.95,0.1,Card,2519.05
+O01032,2025-03-05,C0028,20.0,Female,Hubballi,Home & Kitchen,Storage Box,2,1161.92,0.0,Card,2323.84
+O01033,2025-09-24,C0177,64.0,Female,Hubballi,Clothing,Jacket,5,1708.83,0.05,UPI,8116.94
+O01034,2025-04-25,C0237,33.0,Male,Hubballi,Electronics,Mouse,3,2957.63,0.0,UPI,8872.89
+O01035,2025-01-25,C0005,33.0,Male,Mandya,Clothing,T-Shirt,4,572.84,0.15,Net Banking,1947.66
+O01036,2025-09-29,C0302,48.0,Female,Bengaluru,Home & Kitchen,Bedsheet,3,1269.27,0.1,Cash,3427.03
+O01037,2025-11-26,C0268,35.0,Female,Bengaluru,Clothing,T-Shirt,3,989.32,0.05,Cash,2819.56
+O01038,2025-01-06,C0005,61.0,Male,Bengaluru,Groceries,Snacks,4,685.13,0.2,UPI,2192.42
+O01039,2025-06-09,C0248,50.0,Female,Hubballi,Home & Kitchen,Storage Box,5,1229.7,0.0,UPI,6148.5
+O01040,2025-10-29,C0090,35.0,Female,Mysuru,Electronics,Speaker,3,4197.0,0.15,UPI,10702.35
+O01041,2025-09-15,C0294,30.0,Female,Hubballi,Home & Kitchen,Cookware,3,1410.81,0.1,Net Banking,3809.19
+O01042,2025-11-09,C0151,59.0,Female,Hubballi,Clothing,T-Shirt,5,1957.7,0.15,Cash,8320.22
+O01043,2025-06-01,C0081,46.0,Female,Hubballi,Electronics,Mouse,2,1108.77,0.15,Card,1884.91
+O01044,2025-05-16,C0203,62.0,Other,Mangaluru,Groceries,Snacks,5,743.49,0.2,Net Banking,2973.96
+O01045,2025-09-16,C0178,34.0,Female,Hubballi,Beauty,Face Wash,3,628.62,0.0,UPI,1885.86
+O01046,2025-02-26,C0137,19.0,Male,Mysuru,Clothing,Dress,5,871.56,0.1,Card,3922.02
+O01047,2025-03-29,C0352,61.0,Male,Hubballi,Groceries,Rice,3,231.12,0.15,UPI,589.36
+O01048,2025-08-08,C0260,29.0,Male,Mandya,Clothing,T-Shirt,4,883.17,0.1,UPI,3179.41
+O01049,2025-09-01,C0195,58.0,Male,Hubballi,Groceries,Rice,2,325.04,0.0,Net Banking,650.08
+O01050,2025-02-13,C0091,52.0,Male,Mysuru,Groceries,Snacks,4,588.14,0.2,Cash,1882.05
+O01051,2025-07-05,C0228,29.0,Male,Hubballi,Groceries,Cooking Oil,2,762.2,0.0,UPI,1524.4
+O01052,2025-05-14,C0011,54.0,Male,Mandya,Groceries,Coffee,4,551.78,0.05,UPI,2096.76
+O01053,2025-07-03,C0354,21.0,Male,Mysuru,Electronics,Keyboard,4,2962.25,0.05,Card,11256.55
+O01054,2025-12-16,C0001,36.0,Male,Mandya,Groceries,Cooking Oil,3,386.45,0.0,UPI,1159.35
+O01055,2025-01-28,C0280,35.0,Male,Mysuru,Groceries,Cooking Oil,3,671.15,0.1,Card,1812.1
+O01056,2025-12-30,C0139,49.0,Female,Mysuru,Groceries,Cooking Oil,2,687.24,0.0,Card,1374.48
+O01057,2025-06-14,C0288,43.0,Male,Mandya,Electronics,Headphones,4,1818.67,0.1,UPI,6547.21
+O01058,2025-10-09,C0145,47.0,Male,Hubballi,Clothing,Jeans,3,2397.52,0.15,UPI,6113.68
+O01059,2025-06-04,C0011,40.0,Female,Mysuru,Clothing,Jacket,3,1169.25,0.0,UPI,3507.75
+O01060,2025-04-24,C0380,53.0,Male,Bengaluru,Electronics,Headphones,1,4100.35,0.1,Net Banking,3690.32
+O01061,2025-10-09,C0307,25.0,Female,Bengaluru,Clothing,Jeans,1,2427.0,0.0,UPI,2427.0
+O01062,2025-09-08,C0018,52.0,Female,Mandya,Clothing,T-Shirt,1,1848.05,0.15,Card,1570.84
+O01063,2025-02-22,C0014,20.0,Male,Mysuru,Home & Kitchen,Storage Box,5,610.42,0.2,UPI,2441.68
+O01064,2025-09-15,C0213,22.0,Female,Mangaluru,Clothing,T-Shirt,5,1589.5,0.0,Card,7947.5
+O01065,2025-10-02,C0383,52.0,Female,Mandya,Home & Kitchen,Bottle,1,488.51,0.1,UPI,439.66
+O01066,2025-05-22,C0232,25.0,Female,Hubballi,Groceries,Cooking Oil,1,641.86,0.05,UPI,609.77
+O01067,2025-12-04,C0005,54.0,Male,Bengaluru,Home & Kitchen,Bottle,4,951.75,0.05,Cash,3616.65
+O01068,2025-08-22,C0280,24.0,Female,Mandya,Groceries,Coffee,3,571.41,0.1,Card,1542.81
+O01069,2025-05-02,C0172,25.0,Male,Mysuru,Groceries,Coffee,2,732.57,0.05,UPI,1391.88
+O01070,2025-01-04,C0256,62.0,Male,Hubballi,Groceries,Rice,4,185.76,0.1,UPI,668.74
+O01071,2025-09-04,C0141,26.0,Male,Hubballi,Beauty,Sunscreen,2,532.14,0.0,Net Banking,1064.28
+O01072,2025-03-18,C0004,61.0,Male,Bengaluru,Groceries,Cooking Oil,1,535.34,0.05,UPI,508.57
+O01073,2025-10-04,C0008,34.0,Male,Mandya,Groceries,Rice,2,364.74,0.15,UPI,620.06
+O01074,2025-07-11,C0253,56.0,Female,Hubballi,Groceries,Cooking Oil,5,181.11,0.0,UPI,905.55
+O01075,2025-06-20,C0255,63.0,Male,Bengaluru,Home & Kitchen,Bedsheet,4,232.85,0.1,UPI,838.26
+O01076,2025-03-01,C0129,23.0,Male,Bengaluru,Electronics,Keyboard,1,2329.69,0.0,Card,2329.69
+O01077,2025-09-17,C0033,33.0,Female,Bengaluru,Groceries,Cooking Oil,3,536.91,0.15,Card,1369.12
+O01078,2025-03-02,C0310,45.0,Female,Mangaluru,Groceries,Snacks,5,480.49,0.1,Card,2162.2
+O01079,2025-06-02,C0061,59.0,Male,Bengaluru,Beauty,Shampoo,5,271.87,0.05,Card,1291.38
+O01080,2025-11-02,C0076,26.0,Female,Mysuru,Groceries,Coffee,4,388.02,0.0,UPI,1552.08
+O01081,2025-12-02,C0181,26.0,Male,Mysuru,Groceries,Cooking Oil,1,327.1,0.05,Cash,310.74
+O01082,2025-12-28,C0287,35.0,Female,Hubballi,Beauty,Sunscreen,2,401.62,0.2,UPI,642.59
+O01083,2025-12-16,C0399,27.0,Male,Hubballi,Clothing,Jacket,2,1904.4,0.05,UPI,3618.36
+O01084,2025-07-22,C0251,30.0,Female,Hubballi,Electronics,Headphones,1,1893.43,0.05,Card,1798.76
+O01085,2025-03-15,C0385,24.0,Male,Bengaluru,Electronics,Mouse,1,2930.64,0.1,UPI,2637.58
+O01086,2025-11-03,C0261,57.0,Female,Mandya,Electronics,Keyboard,2,4654.51,0.05,UPI,8843.57
+O01087,2025-10-20,C0340,56.0,Female,Mandya,Electronics,Headphones,3,2926.74,0.05,UPI,8341.21
+O01088,2025-12-28,C0071,24.0,Female,Mandya,Clothing,Dress,2,1657.45,0.0,Card,3314.9
+O01089,2025-08-26,C0023,43.0,Female,Mysuru,Home & Kitchen,Storage Box,3,358.75,0.0,UPI,1076.25
+O01090,2025-02-21,C0268,49.0,Male,Mandya,Home & Kitchen,Storage Box,2,657.68,0.1,Card,1183.82
+O01091,2025-07-03,C0391,48.0,Male,Mysuru,Electronics,Headphones,1,954.28,0.15,Cash,811.14
+O01092,2025-06-13,C0295,65.0,Female,Bengaluru,Groceries,Cooking Oil,5,623.61,0.15,Card,2650.34
+O01093,2025-11-04,C0138,48.0,Male,Bengaluru,Electronics,Keyboard,3,4261.64,0.15,UPI,10867.18
+O01094,2025-05-24,C0196,50.0,Female,Mangaluru,Beauty,Moisturizer,2,305.1,0.05,Cash,579.69
+O01095,2025-04-30,C0045,19.0,Female,Hubballi,Electronics,Speaker,5,1486.72,0.0,UPI,7433.6
+O01096,2025-01-30,C0137,21.0,Male,Mangaluru,Groceries,Coffee,5,292.41,0.1,Cash,1315.85
+O01097,2025-11-01,C0274,47.0,Male,Mandya,Clothing,Jacket,5,1600.37,0.2,Card,6401.48
+O01098,2025-10-03,C0067,61.0,Male,Mandya,Groceries,Cooking Oil,1,516.35,0.1,UPI,464.72
+O01099,2025-01-16,C0193,37.0,Female,Mandya,Clothing,Dress,4,1810.86,0.05,Cash,6881.27
+O01100,2025-06-08,C0116,48.0,Female,Mysuru,Home & Kitchen,Storage Box,5,2729.8,0.1,Card,12284.1
+O01101,2025-06-25,C0197,28.0,Male,Hubballi,Clothing,Jeans,5,949.09,0.1,Card,4270.9
+O01102,2025-06-21,C0306,39.0,Female,Hubballi,Beauty,Sunscreen,2,824.63,0.15,UPI,1401.87
+O01103,2025-12-02,C0354,54.0,Female,Bengaluru,Groceries,Rice,5,469.79,0.1,Card,2114.06
+O01104,2025-02-24,C0164,49.0,Other,Mysuru,Home & Kitchen,Cookware,3,1021.64,0.05,Card,2911.67
+O01105,2025-04-22,C0331,23.0,Male,Mysuru,Home & Kitchen,Bedsheet,3,2736.13,0.0,Cash,8208.39
+O01106,2025-03-08,C0282,60.0,Female,Mangaluru,Beauty,Face Wash,3,205.03,0.05,UPI,584.34
+O01107,2025-03-31,C0369,62.0,Female,Mysuru,Clothing,Jeans,4,1866.4,0.0,Card,7465.6
+O01108,2025-11-28,C0297,40.0,Male,Mysuru,Clothing,Jacket,1,1901.32,0.15,Card,1616.12
+O01109,2025-12-10,C0221,34.0,Female,Mangaluru,Clothing,Jacket,3,2313.72,0.05,Card,6594.1
+O01110,2025-01-17,C0270,43.0,Female,Mysuru,Clothing,T-Shirt,5,1440.88,0.05,Card,6844.18
+O01111,2025-08-19,C0128,56.0,Female,Mysuru,Groceries,Coffee,3,291.22,0.0,UPI,873.66
+O01112,2025-03-26,C0270,39.0,Male,Mysuru,Beauty,Face Wash,2,1010.51,0.1,Cash,1818.92
+O01113,2025-03-12,C0284,19.0,Male,Mangaluru,Beauty,Moisturizer,1,947.89,0.05,UPI,900.5
+O01114,2025-04-17,C0245,21.0,Female,Bengaluru,Groceries,Coffee,3,425.24,0.0,UPI,1275.72
+O01115,2025-03-12,C0042,56.0,Female,Bengaluru,Groceries,Cooking Oil,4,625.89,0.15,Card,2128.03
+O01116,2025-06-28,C0208,55.0,Male,Mangaluru,Home & Kitchen,Bedsheet,3,913.45,0.05,UPI,2603.33
+O01117,2025-12-30,C0285,55.0,Male,Mysuru,Beauty,Sunscreen,5,748.46,0.05,UPI,3555.18
+O01118,2025-08-03,C0080,24.0,Male,Mandya,Electronics,Headphones,4,4393.33,0.0,,17573.32
+O01119,2025-09-21,C0315,26.0,Female,,Groceries,Snacks,3,288.49,0.1,Card,778.92
+O01120,2025-06-30,C0338,36.0,Male,Mangaluru,Home & Kitchen,Bottle,1,1528.12,0.1,Net Banking,1375.31
+O01121,2025-01-06,C0216,29.0,Male,Mangaluru,Clothing,T-Shirt,3,2392.3,0.15,Card,6100.37
+O01122,2025-01-31,C0386,36.0,Male,Mangaluru,Clothing,T-Shirt,1,2056.07,0.0,UPI,2056.07
+O01123,2025-04-09,C0344,44.0,Female,Bengaluru,Beauty,Face Wash,4,1075.74,0.2,Cash,3442.37
+O01124,2025-03-30,C0187,31.0,Male,Mysuru,Beauty,Sunscreen,1,523.77,0.1,UPI,471.39
+O01125,2025-11-03,C0354,23.0,Female,Mandya,Beauty,Face Wash,5,1196.16,0.0,Net Banking,5980.8
+O01126,2025-11-04,C0374,37.0,Female,Mysuru,Home & Kitchen,Bedsheet,2,584.81,0.0,Card,1169.62
+O01127,2025-11-08,C0044,52.0,Female,Mandya,Clothing,Jeans,3,1441.3,0.0,UPI,4323.9
+O01128,2025-08-21,C0400,47.0,Male,Mangaluru,Clothing,T-Shirt,1,1354.4,0.15,Card,1151.24
+O01129,2025-07-23,C0002,33.0,Female,Hubballi,Groceries,Coffee,2,648.82,0.0,UPI,1297.64
+O01130,2025-08-25,C0195,32.0,Male,Mangaluru,Groceries,Rice,5,731.46,0.05,Cash,3474.44
+O01131,2025-05-29,C0376,46.0,Male,Hubballi,Groceries,Coffee,2,598.35,0.1,UPI,1077.03
+O01132,2025-09-02,C0290,26.0,Male,Mandya,Groceries,Cooking Oil,3,520.11,0.15,Cash,1326.28
+O01133,2025-10-17,C0107,58.0,Female,Mandya,Clothing,Jacket,5,1240.34,0.1,Cash,5581.53
+O01134,2025-10-06,C0258,59.0,Male,Bengaluru,Home & Kitchen,Cookware,4,1604.43,0.1,Cash,5775.95
+O01135,2025-08-13,C0086,19.0,Female,Mangaluru,Clothing,Dress,1,1420.46,0.0,Cash,1420.46
+O01136,2025-01-22,C0095,64.0,Female,Hubballi,Clothing,Jacket,2,344.81,0.15,UPI,586.18
+O01137,2025-09-22,C0365,19.0,Female,Bengaluru,Electronics,Mouse,2,2763.71,0.0,Card,5527.42
+O01138,2025-05-14,C0019,40.0,Female,Mysuru,Electronics,Mouse,2,4351.87,0.0,Cash,8703.74
+O01139,2025-09-29,C0385,50.0,Male,Mysuru,Home & Kitchen,Bottle,2,2171.43,0.2,UPI,3474.29
+O01140,2025-07-16,C0182,33.0,Female,Mangaluru,Clothing,Dress,3,2050.56,0.0,UPI,6151.68
+O01141,2025-11-18,C0026,27.0,Female,Mangaluru,Clothing,Dress,2,1159.07,0.0,UPI,2318.14
+O01142,2025-05-04,C0315,20.0,Other,Mysuru,Home & Kitchen,Cookware,2,1657.57,0.1,UPI,2983.63
+O01143,2025-12-06,C0020,52.0,Female,Mysuru,Groceries,Cooking Oil,3,75.11,0.0,Cash,225.33
+O01144,2025-11-05,C0131,19.0,Female,Mangaluru,Electronics,Keyboard,2,2223.49,0.0,Card,4446.98
+O01145,2025-05-01,C0097,41.0,Female,Bengaluru,Clothing,Jacket,2,1343.72,0.1,Card,2418.7
+O01146,2025-06-26,C0314,36.0,Female,Mandya,Electronics,Headphones,3,1648.44,0.1,Net Banking,4450.79
+O01147,2025-07-13,C0159,64.0,Male,Bengaluru,Groceries,Snacks,5,73.43,0.1,UPI,330.44
+O01148,2025-10-08,C0262,62.0,Female,Mangaluru,Clothing,Dress,3,1818.9,0.0,Cash,5456.7
+O01149,2025-09-09,C0029,57.0,Female,Mangaluru,Electronics,Speaker,3,2457.89,0.1,UPI,6636.3
+O01150,2025-11-07,C0279,53.0,Male,Mysuru,Electronics,Speaker,5,2370.55,0.15,UPI,10074.84
+O01151,2025-05-16,C0285,44.0,Female,Mysuru,Groceries,Snacks,4,237.49,0.0,UPI,949.96
+O01152,2025-07-04,C0115,34.0,Male,Mandya,Electronics,Keyboard,2,2920.24,0.0,UPI,5840.48
+O01153,2025-06-07,C0353,25.0,Other,Mangaluru,Home & Kitchen,Bottle,2,1398.38,0.0,UPI,2796.76
+O01154,2025-11-28,C0189,64.0,Female,Mysuru,Electronics,Mouse,3,2632.93,0.05,Card,7503.85
+O01155,2025-04-22,C0267,36.0,Female,Mysuru,Groceries,Rice,3,485.65,0.0,UPI,1456.95
+O01156,2025-08-03,C0073,38.0,Female,Mangaluru,Clothing,T-Shirt,1,313.91,0.1,UPI,282.52
+O01157,2025-02-13,C0374,24.0,Female,Mandya,Clothing,Dress,1,2296.93,0.2,Card,1837.54
+O01158,2025-11-07,C0099,31.0,Male,Mysuru,Electronics,Speaker,2,819.89,0.0,UPI,1639.78
+O01159,2025-05-21,C0251,48.0,Male,Mangaluru,Home & Kitchen,Bedsheet,5,1435.14,0.1,Cash,6458.13
+O01160,2025-05-05,C0036,38.0,Female,Mysuru,Beauty,Moisturizer,4,328.11,0.0,Net Banking,1312.44
+O01161,2025-08-01,C0018,46.0,Female,Bengaluru,Electronics,Headphones,5,2857.02,0.0,Card,14285.1
+O01162,2025-07-02,C0051,28.0,Female,Mangaluru,Electronics,Headphones,1,1761.04,0.1,Card,1584.94
+O01163,2025-11-06,C0378,21.0,Other,Bengaluru,Beauty,Sunscreen,3,1046.01,0.05,Card,2981.13
+O01164,2025-07-13,C0085,60.0,Male,Mysuru,Groceries,Coffee,3,347.27,0.15,Card,885.54
+O01165,2025-07-08,C0352,38.0,Female,Hubballi,Electronics,Keyboard,3,3374.4,0.05,Net Banking,9617.04
+O01166,2025-02-08,C0233,35.0,Male,Bengaluru,Electronics,Mouse,3,1619.96,0.0,Net Banking,4859.88
+O01167,2025-01-09,C0036,31.0,Female,Mandya,Groceries,Rice,2,64.55,0.05,UPI,122.64
+O01168,2025-05-26,C0177,49.0,Male,Hubballi,Home & Kitchen,Storage Box,1,1301.84,0.0,Card,1301.84
+O01169,2025-12-31,C0192,45.0,Male,Hubballi,Groceries,Snacks,5,452.36,0.15,Cash,1922.53
+O01170,2025-12-01,C0107,36.0,Male,Hubballi,Beauty,Moisturizer,5,605.5,0.1,UPI,2724.75
+O01171,2025-08-18,C0242,62.0,Female,Bengaluru,Groceries,Coffee,1,771.51,0.0,Card,771.51
+O01172,2025-08-19,C0345,61.0,Female,Hubballi,Clothing,Jacket,3,1855.05,0.05,Card,5286.89
+O01173,2025-05-23,C0354,27.0,Other,Mysuru,Groceries,Snacks,3,796.75,0.1,Card,2151.22
+O01174,2025-03-06,C0211,48.0,Female,Bengaluru,Clothing,Jacket,4,949.13,0.1,UPI,3416.87
+O01175,2025-01-04,C0358,64.0,Female,Mysuru,Clothing,Jeans,5,2035.92,0.0,UPI,10179.6
+O01176,2025-05-04,C0370,41.0,Male,Mandya,Electronics,Mouse,3,3000.01,0.0,UPI,9000.03
+O01177,2025-04-26,C0036,19.0,Male,Hubballi,Clothing,Jacket,4,1645.87,0.0,Card,6583.48
+O01178,2025-03-11,C0254,24.0,Male,Mangaluru,Home & Kitchen,Cookware,5,2959.68,0.05,Net Banking,14058.48
+O01179,2025-04-05,C0310,50.0,Male,Hubballi,Electronics,Keyboard,5,3442.94,0.05,Cash,16353.96
+O01180,2025-01-10,C0007,61.0,Male,Mysuru,Clothing,T-Shirt,2,2277.4,0.0,UPI,4554.8
+O01181,2025-08-10,C0242,24.0,Female,Mangaluru,Groceries,Rice,5,594.31,0.05,,2822.97
+O01182,2025-12-05,C0366,44.0,Male,Mangaluru,Groceries,Snacks,3,145.54,0.05,Cash,414.79
+O01183,2025-09-10,C0108,41.0,Male,Mandya,Home & Kitchen,Cookware,1,2143.36,0.0,Card,2143.36
+O01184,2025-06-13,C0343,31.0,Male,Mysuru,Home & Kitchen,Cookware,4,1530.3,0.15,Card,5203.02
+O01185,2025-06-03,C0374,48.0,Female,Mysuru,Home & Kitchen,Bedsheet,5,2768.57,0.1,UPI,12458.56
+O01186,2025-04-23,C0255,60.0,Female,Hubballi,Electronics,Mouse,2,4130.76,0.05,UPI,7848.44
+O01187,2025-02-21,C0252,29.0,Male,Bengaluru,Groceries,Snacks,3,128.1,0.05,Cash,365.08
+O01188,2025-08-07,C0214,20.0,Female,Mangaluru,Groceries,Rice,2,150.44,0.0,Card,300.88
+O01189,2025-07-26,C0164,35.0,Female,Hubballi,Clothing,Dress,1,453.14,0.15,UPI,385.17
+O01190,2025-01-03,C0182,33.0,Male,Mandya,Electronics,Headphones,5,2719.6,0.1,Net Banking,12238.2
+O01191,2025-06-01,C0209,52.0,Male,Bengaluru,Clothing,Jeans,1,477.7,0.05,Card,453.81
+O01192,2025-04-12,C0193,43.0,Female,Mandya,Clothing,Jacket,3,1892.09,0.15,Net Banking,4824.83
+O01193,2025-03-04,C0331,18.0,Female,Bengaluru,Clothing,Dress,1,1515.19,0.15,Card,1287.91
+O01194,2025-09-14,C0308,34.0,Female,Mysuru,Electronics,Headphones,4,4261.48,0.15,Card,14489.03
+O01195,2025-07-11,C0140,53.0,Male,Hubballi,Home & Kitchen,Bedsheet,5,947.42,0.0,Net Banking,4737.1
+O01196,2025-08-20,C0206,40.0,Female,Bengaluru,Beauty,Face Wash,4,671.05,0.0,Net Banking,2684.2
+O01197,2025-09-18,C0087,45.0,Female,Mangaluru,Electronics,Headphones,4,1028.66,0.1,Net Banking,3703.18
+O01198,2025-12-25,C0071,30.0,Female,Mangaluru,Beauty,Sunscreen,5,1073.07,0.05,Cash,5097.08
+O01199,2025-10-21,C0148,33.0,Female,Mandya,Electronics,Keyboard,5,1287.52,0.1,Card,5793.84
+O01200,2025-08-15,C0024,24.0,Female,Mandya,Beauty,Shampoo,5,212.6,0.1,UPI,956.7
+O01201,2025-11-17,C0342,21.0,Female,Mysuru,Beauty,Moisturizer,2,325.56,0.0,UPI,651.12
+O01202,2025-06-24,C0051,19.0,Male,Mandya,Electronics,Mouse,3,4128.04,0.0,Net Banking,12384.12
+O01203,2025-12-26,C0131,47.0,Female,Mangaluru,Home & Kitchen,Cookware,5,451.57,0.05,UPI,2144.96
+O01204,2025-10-05,C0101,25.0,Female,Mysuru,Beauty,Shampoo,2,775.87,0.0,Cash,1551.74
+O01205,2025-08-26,C0083,45.0,Female,Bengaluru,Beauty,Shampoo,4,920.8,0.1,Net Banking,3314.88
+O01206,2025-11-26,C0148,63.0,Female,Mangaluru,Beauty,Sunscreen,1,926.19,0.1,Net Banking,833.57
+O01207,2025-07-08,C0288,51.0,Female,Hubballi,Groceries,Coffee,5,192.55,0.05,Net Banking,914.61
+O01208,2025-09-21,C0357,45.0,Female,Bengaluru,Electronics,Mouse,4,777.31,0.1,Card,2798.32
+O01209,2025-04-14,C0076,23.0,Female,Hubballi,Home & Kitchen,Bedsheet,4,1429.1,0.05,Card,5430.58
+O01210,2025-12-18,C0096,41.0,Female,Mysuru,Groceries,Snacks,5,201.86,0.1,Net Banking,908.37
+O01211,2025-08-16,C0188,60.0,Male,Mandya,Groceries,Coffee,2,574.45,0.0,UPI,1148.9
+O01212,2025-10-13,C0128,36.0,Female,Hubballi,Clothing,Dress,3,1084.72,0.1,UPI,2928.74
+O01213,2025-06-18,C0320,57.0,Male,Mandya,Groceries,Coffee,5,387.02,0.1,Net Banking,1741.59
+O01214,2025-11-13,C0090,52.0,Male,Mandya,Electronics,Keyboard,1,1010.68,0.0,Card,1010.68
+O01215,2025-01-28,C0161,30.0,Female,Mysuru,Home & Kitchen,Storage Box,5,1767.52,0.1,Card,7953.84
+O01216,2025-02-11,C0219,24.0,Female,Mandya,Electronics,Mouse,2,1334.86,0.15,UPI,2269.26
+O01217,2025-07-05,C0153,18.0,Female,Mandya,Home & Kitchen,Bottle,3,2085.11,0.0,Card,6255.33
+O01218,2025-09-25,C0247,31.0,Female,Hubballi,Home & Kitchen,Bedsheet,3,352.83,0.1,Net Banking,952.64
+O01219,2025-10-23,C0320,33.0,Male,Bengaluru,Groceries,Rice,4,781.92,0.2,Card,2502.14
+O01220,2025-06-10,C0213,49.0,Female,Bengaluru,Groceries,Coffee,5,563.4,0.15,UPI,2394.45
+O01221,2025-08-26,C0183,45.0,Male,Mangaluru,Clothing,Dress,2,699.81,0.05,Card,1329.64
+O01222,2025-07-21,C0381,40.0,Male,Hubballi,Beauty,Shampoo,1,115.5,0.1,Cash,103.95
+O01223,2025-12-17,C0393,52.0,Male,Bengaluru,Home & Kitchen,Bedsheet,3,1103.22,0.2,Net Banking,2647.73
+O01224,2025-08-27,C0399,54.0,Male,Mangaluru,Clothing,Jacket,4,636.19,0.1,UPI,2290.28
+O01225,2025-06-02,C0007,52.0,Male,Hubballi,Electronics,Headphones,4,1482.85,0.0,Card,5931.4
+O01226,2025-12-20,C0335,61.0,Male,Mangaluru,Electronics,Mouse,4,4427.38,0.0,UPI,17709.52
+O01227,2025-02-09,C0360,35.0,Other,Mandya,Groceries,Cooking Oil,2,502.4,0.1,Card,904.32
+O01228,2025-12-26,C0323,57.0,Female,Bengaluru,Beauty,Face Wash,5,294.1,0.05,UPI,1396.98
+O01229,2025-02-26,C0300,38.0,Female,Bengaluru,Home & Kitchen,Cookware,1,1736.48,0.0,Card,1736.48
+O01230,2025-04-16,C0147,26.0,Female,Mysuru,Electronics,Mouse,1,1651.01,0.0,Card,1651.01
+O01231,2025-10-27,C0291,24.0,Female,Mysuru,Home & Kitchen,Storage Box,1,2932.17,0.1,UPI,2638.95
+O01232,2025-09-25,C0232,22.0,Male,Mandya,Clothing,T-Shirt,5,372.07,0.05,UPI,1767.33
+O01233,2025-12-21,C0333,63.0,Female,Mysuru,Home & Kitchen,Storage Box,1,2237.11,0.15,UPI,1901.54
+O01234,2025-10-01,C0141,26.0,Female,Mysuru,Clothing,Jeans,4,2000.59,0.1,UPI,7202.12
+O01235,2025-08-21,C0298,58.0,Male,Mangaluru,Groceries,Cooking Oil,5,100.37,0.2,Card,401.48
+O01236,2025-05-07,C0314,55.0,Female,Mysuru,Beauty,Moisturizer,4,289.06,0.15,UPI,982.8
+O01237,2025-01-02,C0334,39.0,Male,Mysuru,Clothing,Jeans,5,1145.47,0.0,UPI,5727.35
+O01238,2025-02-15,C0069,61.0,Female,Mandya,Groceries,Snacks,1,701.12,0.1,Net Banking,631.01
+O01239,2025-04-19,C0346,61.0,Male,Hubballi,Beauty,Face Wash,3,690.7,0.0,UPI,2072.1
+O01240,2025-01-15,C0087,62.0,Male,Mangaluru,Electronics,Headphones,3,3448.88,0.2,Cash,8277.31
+O01241,2025-07-05,C0375,41.0,Female,Mysuru,Electronics,Speaker,4,4023.56,0.0,Card,16094.24
+O01242,2025-10-11,C0016,32.0,Male,Mysuru,Groceries,Cooking Oil,4,671.09,0.1,Card,2415.92
+O01243,2025-12-18,C0090,20.0,Female,Mangaluru,Clothing,Dress,3,1347.83,0.15,Card,3436.97
+O01244,2025-06-28,C0244,58.0,Male,Mangaluru,Electronics,Mouse,2,2789.57,0.0,UPI,5579.14
+O01245,2025-11-16,C0218,59.0,Male,Bengaluru,Groceries,Rice,1,588.5,0.15,Cash,500.22
+O01246,2025-12-26,C0276,43.0,Female,Hubballi,Home & Kitchen,Bottle,3,900.53,0.0,Cash,2701.59
+O01247,2025-11-10,C0162,21.0,Male,Hubballi,Clothing,Jeans,2,2179.88,0.05,UPI,4141.77
+O01248,2025-06-19,C0002,57.0,Male,Mangaluru,Clothing,T-Shirt,3,345.73,0.05,Cash,985.33
+O01249,2025-04-29,C0248,32.0,Male,Mangaluru,Home & Kitchen,Storage Box,4,707.95,0.05,Card,2690.21
+O01250,2025-12-23,C0205,44.0,Male,Mangaluru,Groceries,Rice,3,650.15,0.1,Cash,1755.4
+O01251,2025-03-30,C0204,49.0,Male,Mysuru,Home & Kitchen,Storage Box,3,1119.74,0.15,Cash,2855.34
+O01252,2025-05-31,C0151,25.0,Female,Mangaluru,Clothing,T-Shirt,1,629.63,0.0,UPI,629.63
+O01253,2025-01-28,C0357,21.0,Male,Hubballi,Beauty,Face Wash,4,305.43,0.1,Cash,1099.55
+O01254,2025-10-17,C0317,21.0,Male,Bengaluru,Groceries,Coffee,3,448.07,0.15,Net Banking,1142.58
+O01255,2025-08-26,C0073,64.0,Female,Mysuru,Electronics,Headphones,1,4307.82,0.1,Cash,3877.04
+O01256,2025-01-31,C0016,63.0,Female,Bengaluru,Beauty,Shampoo,2,177.72,0.0,UPI,355.44
+O01257,2025-03-23,C0073,38.0,Female,Bengaluru,Groceries,Coffee,4,72.86,0.15,Cash,247.72
+O01258,2025-07-22,C0020,38.0,Female,Hubballi,Electronics,Keyboard,5,2593.26,0.0,Card,12966.3
+O01259,2025-07-17,C0284,37.0,Female,Mandya,Electronics,Keyboard,3,4802.84,0.1,UPI,12967.67
+O01260,2025-10-20,C0249,34.0,Female,Mangaluru,Groceries,Rice,5,259.26,0.1,Cash,1166.67
+O01261,2025-04-08,C0186,44.0,Male,Hubballi,Electronics,Headphones,1,4816.27,0.1,Card,4334.64
+O01262,2025-12-04,C0237,35.0,Female,Mangaluru,Clothing,T-Shirt,2,2252.9,0.0,Cash,4505.8
+O01263,2025-06-12,C0324,47.0,Female,Mangaluru,Electronics,Headphones,5,1774.11,0.0,Card,8870.55
+O01264,2025-10-28,C0333,36.0,Male,Hubballi,Clothing,T-Shirt,1,2097.29,0.1,UPI,1887.56
+O01265,2025-03-29,C0174,48.0,Female,Mangaluru,Clothing,Jeans,4,1808.91,0.0,Net Banking,7235.64
+O01266,2025-01-14,C0237,63.0,Female,Bengaluru,Groceries,Cooking Oil,2,433.87,0.05,Card,824.35
+O01267,2025-01-21,C0231,27.0,Male,Mangaluru,Clothing,Jeans,2,1230.42,0.1,Card,2214.76
+O01268,2025-05-17,C0380,21.0,Other,Bengaluru,Electronics,Mouse,3,4169.76,0.1,UPI,11258.35
+O01269,2025-12-14,C0305,43.0,Male,Bengaluru,Groceries,Coffee,2,644.81,0.0,UPI,1289.62
+O01270,2025-01-18,C0126,23.0,Female,Mangaluru,Clothing,Jacket,5,1965.26,0.0,Card,9826.3
+O01271,2025-05-15,C0355,29.0,Female,Bengaluru,Groceries,Coffee,5,798.69,0.2,UPI,3194.76
+O01272,2025-02-09,C0160,55.0,Male,Mysuru,Electronics,Headphones,3,2653.31,0.05,Net Banking,7561.93
+O01273,2025-12-07,C0304,38.0,Male,Hubballi,Electronics,Mouse,3,4131.15,0.0,Net Banking,12393.45
+O01274,2025-09-04,C0392,44.0,Male,Mandya,Clothing,T-Shirt,1,2197.45,0.0,Cash,2197.45
+O01275,2025-10-06,C0324,55.0,Male,Mangaluru,Clothing,Jeans,2,765.53,0.0,UPI,1531.06
+O01276,2025-09-18,C0044,24.0,Female,Hubballi,Clothing,Dress,1,392.55,0.2,Card,314.04
+O01277,2025-08-28,C0083,40.0,Female,Mangaluru,Home & Kitchen,Cookware,5,1303.53,0.0,UPI,6517.65
+O01278,2025-10-10,C0319,19.0,Male,Mangaluru,Clothing,T-Shirt,2,2184.82,0.0,Cash,4369.64
+O01279,2025-01-03,C0050,41.0,Male,Mangaluru,Groceries,Cooking Oil,2,266.83,0.05,Card,506.98
+O01280,2025-11-12,C0005,28.0,Female,Bengaluru,Groceries,Rice,5,575.01,0.0,Net Banking,2875.05
+O01281,2025-09-28,C0104,61.0,Male,Hubballi,Electronics,Headphones,4,533.07,0.0,UPI,2132.28
+O01282,2025-09-27,C0195,30.0,Female,Mangaluru,Groceries,Rice,4,316.52,0.2,UPI,1012.86
+O01283,2025-05-24,C0052,27.0,Male,Mysuru,Clothing,Dress,1,1654.14,0.1,Net Banking,1488.73
+O01284,2025-10-20,C0062,18.0,Female,Mysuru,Clothing,Dress,3,585.47,0.0,Card,1756.41
+O01285,2025-05-20,C0136,24.0,Male,Hubballi,Electronics,Keyboard,3,4534.73,0.05,Cash,12923.98
+O01286,2025-01-18,C0240,28.0,Female,Hubballi,Home & Kitchen,Bedsheet,2,595.38,0.0,Net Banking,1190.76
+O01287,2025-11-28,C0218,28.0,Male,Hubballi,Beauty,Moisturizer,4,1100.77,0.0,Card,4403.08
+O01288,2025-03-27,C0320,53.0,Male,Mysuru,Electronics,Keyboard,5,1473.75,0.1,Card,6631.88
+O01289,2025-02-07,C0393,60.0,Female,Hubballi,Groceries,Cooking Oil,2,795.71,0.05,Card,1511.85
+O01290,2025-08-15,C0014,59.0,Male,Hubballi,Home & Kitchen,Storage Box,2,1873.53,0.1,Cash,3372.35
+O01291,2025-03-27,C0276,63.0,Male,Mangaluru,Clothing,Jacket,2,485.56,0.15,Net Banking,825.45
+O01292,2025-11-10,C0066,61.0,Male,Mandya,Home & Kitchen,Bottle,5,336.04,0.0,UPI,1680.2
+O01293,2025-06-11,C0145,39.0,Female,Mandya,Groceries,Coffee,1,106.19,0.15,Cash,90.26
+O01294,2025-01-02,C0138,36.0,Male,Mandya,Beauty,Sunscreen,5,748.88,0.05,UPI,3557.18
+O01295,2025-12-14,C0281,49.0,Male,Mysuru,Beauty,Shampoo,4,990.54,0.0,Card,3962.16
+O01296,2025-07-07,C0103,33.0,Male,Mandya,Electronics,Headphones,3,2313.33,0.15,Cash,5898.99
+O01297,2025-04-06,C0358,46.0,Female,Bengaluru,Clothing,Dress,3,1278.64,0.0,Cash,3835.92
+O01298,2025-09-05,C0154,65.0,Male,Bengaluru,Groceries,Cooking Oil,5,491.97,0.1,UPI,2213.87
+O01299,2025-07-13,C0327,27.0,Female,Mysuru,Electronics,Keyboard,4,2898.68,0.1,UPI,10435.25
+O01300,2025-01-11,C0381,54.0,Female,Mandya,Clothing,Jeans,2,1813.74,0.0,UPI,3627.48
+O01301,2025-10-05,C0205,62.0,Female,Mysuru,Beauty,Face Wash,1,618.96,0.15,UPI,526.12
+O01302,2025-05-27,C0041,43.0,Female,Hubballi,Electronics,Mouse,4,3712.37,0.0,UPI,14849.48
+O01303,2025-09-13,C0281,35.0,Female,Hubballi,Clothing,Jeans,1,2494.08,0.15,Cash,2119.97
+O01304,2025-11-23,C0170,30.0,Female,Hubballi,Home & Kitchen,Storage Box,1,1148.35,0.0,UPI,1148.35
+O01305,2025-08-11,C0136,26.0,Male,Bengaluru,Clothing,Jeans,5,326.87,0.0,UPI,1634.35
+O01306,2025-09-03,C0183,33.0,Male,Mysuru,Groceries,Rice,3,144.22,0.05,Cash,411.03
+O01307,2025-04-03,C0120,53.0,Female,Mandya,Beauty,Shampoo,4,708.87,0.15,UPI,2410.16
+O01308,2025-03-28,C0113,42.0,Male,Mangaluru,Groceries,Snacks,2,308.19,0.0,UPI,616.38
+O01309,2025-06-01,C0396,28.0,Male,Mysuru,Electronics,Mouse,1,4729.92,0.15,Net Banking,4020.43
+O01310,2025-11-08,C0112,44.0,Male,Hubballi,Electronics,Mouse,1,3323.51,0.0,UPI,3323.51
+O01311,2025-07-11,C0184,56.0,Male,Mandya,Beauty,Moisturizer,2,672.39,0.05,UPI,1277.54
+O01312,2025-05-08,C0286,18.0,Other,Hubballi,Clothing,Jacket,1,2055.69,0.05,Card,1952.91
+O01313,2025-10-12,C0089,18.0,Male,Mysuru,Groceries,Coffee,3,243.94,0.0,UPI,731.82
+O01314,2025-11-08,C0248,64.0,Male,Mandya,Electronics,Speaker,2,4188.82,0.15,UPI,7120.99
+O01315,2025-11-26,C0359,53.0,Male,Mandya,Clothing,Jacket,3,306.73,0.05,UPI,874.18
+O01316,2025-04-20,C0326,45.0,Female,Mysuru,Beauty,Face Wash,3,781.65,0.1,UPI,2110.46
+O01317,2025-09-17,C0012,61.0,Male,Mangaluru,Groceries,Coffee,2,751.07,0.1,Cash,1351.93
+O01318,2025-08-04,C0163,46.0,Male,Hubballi,Beauty,Sunscreen,3,966.65,0.05,UPI,2754.95
+O01319,2025-06-13,C0001,42.0,Male,Mandya,Clothing,Jeans,1,2178.0,0.1,UPI,1960.2
+O01320,2025-05-25,C0243,28.0,Male,Bengaluru,Groceries,Cooking Oil,2,347.72,0.15,UPI,591.12
+O01321,2025-02-11,C0131,56.0,Female,Mangaluru,Home & Kitchen,Bedsheet,5,2499.08,0.1,Net Banking,11245.86
+O01322,2025-04-11,C0358,54.0,Female,Bengaluru,Clothing,Jacket,5,1511.83,0.05,UPI,7181.19
+O01323,2025-07-20,C0071,32.0,Male,Bengaluru,Clothing,Dress,3,1660.79,0.1,Cash,4484.13
+O01324,2025-11-20,C0341,53.0,Male,Mangaluru,Home & Kitchen,Bottle,5,317.91,0.1,UPI,1430.6
+O01325,2025-11-13,C0137,52.0,Male,Mandya,Clothing,Jacket,3,743.41,0.05,Net Banking,2118.72
+O01326,2025-03-10,C0369,22.0,Male,Bengaluru,Groceries,Cooking Oil,1,463.22,0.1,UPI,416.9
+O01327,2025-09-05,C0080,25.0,Male,Mandya,Beauty,Face Wash,5,164.68,0.05,UPI,782.23
+O01328,2025-01-31,C0108,46.0,Male,Hubballi,Electronics,Keyboard,3,3836.51,0.1,Card,10358.58
+O01329,2025-09-04,C0141,47.0,Female,Mandya,Clothing,T-Shirt,4,2148.13,0.2,UPI,6874.02
+O01330,2025-05-05,C0395,,Male,Mysuru,Electronics,Mouse,4,4641.63,0.2,Cash,14853.22
+O01331,2025-06-14,C0294,35.0,Female,Hubballi,Clothing,Jeans,2,523.89,0.15,Card,890.61
+O01332,2025-09-19,C0327,58.0,Male,Mangaluru,Electronics,Headphones,4,4728.74,0.1,Card,17023.46
+O01333,2025-06-05,C0222,39.0,Female,,Groceries,Snacks,3,100.72,0.1,UPI,271.94
+O01334,2025-10-22,C0318,27.0,Male,Hubballi,Electronics,Headphones,2,2633.25,0.0,Card,5266.5
+O01335,2025-07-14,C0251,23.0,Female,Hubballi,Groceries,Coffee,2,680.19,0.05,UPI,1292.36
+O01336,2025-12-31,C0268,60.0,Female,Hubballi,Clothing,Dress,4,454.68,0.0,Net Banking,1818.72
+O01337,2025-08-21,C0335,51.0,Male,Bengaluru,Clothing,Dress,2,340.11,0.0,Cash,680.22
+O01338,2025-04-19,C0394,40.0,Male,Hubballi,Clothing,T-Shirt,1,354.88,0.2,Card,283.9
+O01339,2025-10-10,C0231,28.0,Female,Hubballi,Home & Kitchen,Cookware,5,1607.12,0.15,Cash,6830.26
+O01340,2025-05-29,C0177,22.0,Male,Hubballi,Groceries,Cooking Oil,2,658.7,0.05,Card,1251.53
+O01341,2025-07-14,C0262,25.0,Female,Mandya,Clothing,Dress,4,580.34,0.0,Card,2321.36
+O01342,2025-02-19,C0297,23.0,Female,Bengaluru,Home & Kitchen,Storage Box,4,505.14,0.1,UPI,1818.5
+O01343,2025-02-13,C0395,43.0,Female,Bengaluru,Groceries,Cooking Oil,5,476.41,0.05,Card,2262.95
+O01344,2025-07-29,C0280,27.0,Male,Hubballi,Electronics,Headphones,4,1554.33,0.15,UPI,5284.72
+O01345,2025-03-10,C0382,24.0,Male,Mandya,Beauty,Sunscreen,4,903.24,0.2,UPI,2890.37
+O01346,2025-12-31,C0293,31.0,Male,Hubballi,Clothing,T-Shirt,5,2389.2,0.0,Cash,11946.0
+O01347,2025-11-09,C0381,51.0,Male,Mandya,Electronics,Headphones,5,3947.15,0.0,UPI,19735.75
+O01348,2025-09-13,C0301,41.0,Male,Mandya,Groceries,Cooking Oil,1,707.88,0.0,Card,707.88
+O01349,2025-09-26,C0354,25.0,Male,Mysuru,Electronics,Keyboard,4,2838.14,0.0,UPI,11352.56
+O01350,2025-08-06,C0077,53.0,Other,Mandya,Clothing,T-Shirt,1,2131.1,0.05,UPI,2024.54
+O01351,2025-01-23,C0398,41.0,Female,Mandya,Home & Kitchen,Bottle,5,671.27,0.0,Cash,3356.35
+O01352,2025-05-24,C0140,26.0,Female,Mysuru,Electronics,Keyboard,1,807.57,0.0,UPI,807.57
+O01353,2025-06-30,C0320,51.0,Female,Mysuru,Home & Kitchen,Cookware,2,2019.47,0.0,,4038.94
+O01354,2025-12-01,C0157,65.0,Male,Mandya,Beauty,Moisturizer,1,157.15,0.0,Card,157.15
+O01355,2025-03-22,C0184,43.0,Male,Bengaluru,Groceries,Coffee,4,719.36,0.1,Cash,2589.7
+O01356,2025-07-01,C0300,25.0,Female,Mangaluru,Home & Kitchen,Bedsheet,1,2120.93,0.0,UPI,2120.93
+O01357,2025-05-06,C0217,32.0,Male,Mandya,Home & Kitchen,Cookware,1,2863.77,0.15,Cash,2434.2
+O01358,2025-02-19,C0287,46.0,Male,Mandya,Beauty,Shampoo,3,445.28,0.0,Card,1335.84
+O01359,2025-02-07,C0032,65.0,Female,Mysuru,Clothing,Jeans,5,1369.55,0.0,UPI,6847.75
+O01360,2025-05-14,C0334,62.0,Female,Mandya,Electronics,Keyboard,3,3837.61,0.0,UPI,11512.83
+O01361,2025-01-31,C0164,62.0,Female,Mandya,Groceries,Cooking Oil,3,232.08,0.1,UPI,626.62
+O01362,2025-01-25,C0316,57.0,Female,Mandya,Groceries,Cooking Oil,4,456.39,0.0,Card,1825.56
+O01363,2025-05-09,C0115,45.0,Male,Bengaluru,Electronics,Keyboard,3,3467.6,0.05,UPI,9882.66
+O01364,2025-03-15,C0239,49.0,Male,Mysuru,Groceries,Rice,2,784.11,0.0,UPI,1568.22
+O01365,2025-07-22,C0236,53.0,Female,Hubballi,Electronics,Speaker,3,3851.16,0.2,Card,9242.78
+O01366,2025-01-07,C0056,52.0,Female,Hubballi,Beauty,Moisturizer,1,229.94,0.0,Card,229.94
+O01367,2025-04-21,C0190,48.0,Female,Hubballi,Clothing,Jacket,2,1345.73,0.05,UPI,2556.89
+O01368,2025-06-15,C0255,24.0,Female,Bengaluru,Electronics,Speaker,4,3149.47,0.15,UPI,10708.2
+O01369,2025-12-18,C0335,60.0,Female,Mangaluru,Electronics,Speaker,2,1159.8,0.0,UPI,2319.6
+O01370,2025-08-20,C0355,18.0,Male,Mysuru,Clothing,Jacket,1,1250.33,0.0,Card,1250.33
+O01371,2025-11-18,C0154,38.0,Male,Hubballi,Clothing,Dress,1,924.81,0.15,Cash,786.09
+O01372,2025-05-06,C0258,,Male,Mysuru,Electronics,Mouse,5,1034.72,0.0,Card,5173.6
+O01373,2025-06-14,C0070,65.0,Female,Mandya,Clothing,Jacket,2,1426.49,0.0,Card,2852.98
+O01374,2025-06-03,C0359,22.0,Male,Hubballi,Electronics,Mouse,1,1245.35,0.05,UPI,1183.08
+O01375,2025-11-20,C0348,40.0,Female,Mangaluru,Clothing,Jacket,4,1599.18,0.0,Net Banking,6396.72
+O01376,2025-12-17,C0400,35.0,Female,Hubballi,Clothing,T-Shirt,3,673.33,0.15,UPI,1716.99
+O01377,2025-12-18,C0195,22.0,Male,Mandya,Clothing,Dress,3,1891.91,0.1,UPI,5108.16
+O01378,2025-10-02,C0144,28.0,Male,Mysuru,Clothing,T-Shirt,5,729.53,0.1,UPI,3282.88
+O01379,2025-07-03,C0304,38.0,Female,Mysuru,Electronics,Keyboard,2,4533.28,0.0,UPI,9066.56
+O01380,2025-07-17,C0290,61.0,Male,Mysuru,Electronics,Headphones,3,617.94,0.1,Cash,1668.44
+O01381,2025-12-24,C0085,36.0,Male,Mysuru,Electronics,Headphones,4,2848.99,0.1,UPI,10256.36
+O01382,2025-04-14,C0216,60.0,Male,Mandya,Home & Kitchen,Storage Box,4,1062.3,0.0,UPI,4249.2
+O01383,2025-05-07,C0258,53.0,Male,Mysuru,Beauty,Sunscreen,2,347.58,0.15,UPI,590.89
+O01384,2025-11-24,C0182,57.0,Female,Mysuru,Beauty,Face Wash,4,618.76,0.1,Net Banking,2227.54
+O01385,2025-05-22,C0149,58.0,Male,Mandya,Groceries,Rice,4,681.51,0.1,Cash,2453.44
+O01386,2025-03-27,C0096,52.0,Female,Mangaluru,Groceries,Snacks,1,736.46,0.0,Net Banking,736.46
+O01387,2025-07-24,C0165,53.0,Female,Mangaluru,Clothing,Dress,1,967.15,0.0,Cash,967.15
+O01388,2025-04-29,C0099,25.0,Male,Mysuru,Home & Kitchen,Bottle,4,589.59,0.1,Cash,2122.52
+O01389,2025-11-22,C0121,52.0,Male,Hubballi,Home & Kitchen,Bedsheet,1,2202.4,0.1,Card,1982.16
+O01390,2025-11-28,C0074,20.0,Female,Mandya,Home & Kitchen,Cookware,5,1808.7,0.05,UPI,8591.32
+O01391,2025-04-22,C0151,53.0,Male,Bengaluru,Beauty,Moisturizer,1,321.12,0.0,UPI,321.12
+O01392,2025-07-13,C0253,49.0,Male,Bengaluru,Clothing,Jeans,5,1972.65,0.15,UPI,8383.76
+O01393,2025-12-26,C0152,54.0,Male,Hubballi,Home & Kitchen,Bottle,4,1628.95,0.0,Card,6515.8
+O01394,2025-09-28,C0057,48.0,Female,Mandya,Home & Kitchen,Cookware,3,2012.18,0.0,UPI,6036.54
+O01395,2025-03-20,C0321,35.0,Female,Bengaluru,Clothing,Jacket,2,1090.55,0.1,UPI,1962.99
+O01396,2025-08-04,C0173,35.0,Female,Mandya,Beauty,Sunscreen,2,583.01,0.0,Card,1166.02
+O01397,2025-08-15,C0234,46.0,Female,Mysuru,Electronics,Headphones,4,1311.54,0.0,UPI,5246.16
+O01398,2025-08-27,C0210,40.0,Female,Mysuru,Beauty,Sunscreen,4,932.17,0.0,UPI,3728.68
+O01399,2025-01-10,C0203,34.0,Female,Bengaluru,Home & Kitchen,Bedsheet,2,597.48,0.15,UPI,1015.72
+O01400,2025-04-20,C0176,41.0,Female,Bengaluru,Electronics,Speaker,3,4002.36,0.0,Card,12007.08
+O01401,2025-11-08,C0303,43.0,Female,Bengaluru,Groceries,Snacks,5,648.51,0.1,UPI,2918.3
+O01402,2025-03-30,C0342,29.0,Male,Mysuru,Electronics,Headphones,2,3859.7,0.2,UPI,6175.52
+O01403,2025-04-20,C0362,48.0,Male,Mangaluru,Home & Kitchen,Bottle,4,205.35,0.1,UPI,739.26
+O01404,2025-04-28,C0178,33.0,Female,Mysuru,Home & Kitchen,Storage Box,1,928.43,0.05,Cash,882.01
+O01405,2025-03-06,C0137,30.0,Male,Bengaluru,Groceries,Rice,5,401.25,0.05,UPI,1905.94
+O01406,2025-02-26,C0034,38.0,Female,Hubballi,Home & Kitchen,Bottle,1,1847.3,0.05,UPI,1754.94
+O01407,2025-05-07,C0178,22.0,Female,Mysuru,Electronics,Mouse,2,4636.5,0.1,Cash,8345.7
+O01408,2025-11-16,C0397,46.0,Male,Bengaluru,Clothing,Dress,3,1126.33,0.2,Cash,2703.19
+O01409,2025-01-01,C0105,53.0,Female,Mandya,Clothing,Dress,2,2225.05,0.1,UPI,4005.09
+O01410,2025-04-14,C0338,63.0,Female,Bengaluru,Electronics,Keyboard,1,1235.43,0.05,UPI,1173.66
+O01411,2025-01-23,C0303,31.0,Female,Bengaluru,Clothing,T-Shirt,4,1116.82,0.0,UPI,4467.28
+O01412,2025-07-24,C0265,43.0,Male,Mysuru,Clothing,Jeans,1,415.02,0.15,Card,352.77
+O01413,2025-04-02,C0227,42.0,Male,Mandya,Clothing,Jacket,5,1933.48,0.0,UPI,9667.4
+O01414,2025-10-17,C0303,53.0,Female,Mangaluru,Clothing,T-Shirt,1,631.44,0.15,Net Banking,536.72
+O01415,2025-08-02,C0040,47.0,Female,Mandya,Beauty,Moisturizer,2,382.72,0.0,Cash,765.44
+O01416,2025-10-14,C0052,56.0,Female,Hubballi,Clothing,T-Shirt,5,2005.51,0.1,Card,9024.8
+O01417,2025-08-20,C0079,58.0,Male,Mangaluru,Beauty,Shampoo,1,688.19,0.15,UPI,584.96
+O01418,2025-06-10,C0307,23.0,Female,Mangaluru,Clothing,T-Shirt,1,330.74,0.05,Cash,314.2
+O01419,2025-11-11,C0173,35.0,Male,Mandya,Clothing,Jacket,4,304.92,0.0,Card,1219.68
+O01420,2025-06-23,C0084,49.0,Male,Mangaluru,Groceries,Snacks,1,433.0,0.15,Cash,368.05
+O01421,2025-12-13,C0018,44.0,Female,Mandya,Clothing,T-Shirt,5,970.9,0.05,UPI,4611.77
+O01422,2025-12-30,C0196,41.0,Male,Hubballi,Clothing,Dress,3,696.69,0.0,Card,2090.07
+O01423,2025-08-03,C0160,26.0,Female,Mandya,Groceries,Cooking Oil,5,510.2,0.05,Cash,2423.45
+O01424,2025-09-04,C0072,45.0,Female,Mandya,Electronics,Speaker,2,1527.96,0.05,Net Banking,2903.12
+O01425,2025-04-04,C0010,53.0,Female,Mysuru,Clothing,Dress,1,1602.86,0.1,Card,1442.57
+O01426,2025-10-25,C0302,19.0,Female,Hubballi,Groceries,Rice,5,334.45,0.0,Card,1672.25
+O01427,2025-09-03,C0312,46.0,Male,Mandya,Clothing,Jacket,4,710.84,0.05,UPI,2701.19
+O01428,2025-11-26,C0099,61.0,Male,Mangaluru,Home & Kitchen,Bedsheet,5,543.6,0.15,Card,2310.3
+O01429,2025-04-08,C0198,45.0,Female,Mangaluru,Clothing,T-Shirt,2,821.09,0.0,Net Banking,1642.18
+O01430,2025-10-15,C0102,63.0,Female,Mysuru,Beauty,Shampoo,3,132.82,0.05,Card,378.54
+O01431,2025-06-21,C0164,34.0,Male,Mangaluru,Home & Kitchen,Storage Box,3,1028.16,0.1,UPI,2776.03
+O01432,2025-03-09,C0044,18.0,Female,Mandya,Beauty,Moisturizer,3,1092.15,0.15,UPI,2784.98
+O01433,2025-03-04,C0379,50.0,Female,Bengaluru,Home & Kitchen,Cookware,2,2519.38,0.1,Card,4534.88
+O01434,2025-07-25,C0289,28.0,Male,Bengaluru,Electronics,Mouse,2,2174.02,0.15,Cash,3695.83
+O01435,2025-04-27,C0361,18.0,Male,Mangaluru,Groceries,Snacks,4,481.88,0.0,UPI,1927.52
+O01436,2025-02-07,C0119,26.0,Male,Mysuru,Electronics,Mouse,1,3053.12,0.05,UPI,2900.46
+O01437,2025-06-05,C0350,62.0,Female,Mangaluru,Home & Kitchen,Bottle,2,2511.9,0.15,Net Banking,4270.23
+O01438,2025-08-27,C0208,55.0,Female,Hubballi,Groceries,Cooking Oil,2,227.22,0.15,Card,386.27
+O01439,2025-04-27,C0080,31.0,Female,Mysuru,Clothing,Dress,1,952.05,0.1,UPI,856.84
+O01440,2025-12-15,C0133,46.0,Male,Mysuru,Beauty,Face Wash,1,431.96,0.05,UPI,410.36
+O01441,2025-10-12,C0325,34.0,Female,Mysuru,Electronics,Mouse,3,683.91,0.05,UPI,1949.14
+O01442,2025-07-07,C0310,26.0,Female,Mangaluru,Groceries,Coffee,1,286.02,0.0,UPI,286.02
+O01443,2025-12-08,C0289,65.0,Female,Hubballi,Home & Kitchen,Bottle,2,2652.05,0.15,Card,4508.49
+O01444,2025-06-08,C0091,57.0,Male,Hubballi,Electronics,Keyboard,3,4603.94,0.15,Card,11740.05
+O01445,2025-02-20,C0260,35.0,Male,Mysuru,Groceries,Coffee,5,132.23,0.05,Card,628.09
+O01446,2025-01-14,C0377,34.0,Male,Mandya,Home & Kitchen,Bottle,1,1455.47,0.0,Card,1455.47
+O01447,2025-12-09,C0020,57.0,Female,Mysuru,Electronics,Mouse,3,2216.07,0.0,UPI,6648.21
+O01448,2025-12-17,C0129,40.0,Male,Bengaluru,Groceries,Snacks,1,417.02,0.0,UPI,417.02
+O01449,2025-09-27,C0033,36.0,Female,Bengaluru,Clothing,Dress,3,1520.38,0.1,UPI,4105.03
+O01450,2025-02-07,C0042,36.0,Female,Mangaluru,Groceries,Cooking Oil,3,65.19,0.1,UPI,176.01
+O01451,2025-04-18,C0400,39.0,Female,Hubballi,Electronics,Mouse,4,4290.09,0.0,Cash,17160.36
+O01452,2025-01-15,C0097,43.0,Male,Hubballi,Beauty,Sunscreen,3,1171.03,0.1,UPI,3161.78
+O01453,2025-01-19,C0072,19.0,Female,Mysuru,Beauty,Face Wash,5,818.75,0.2,Card,3275.0
+O01454,2025-03-31,C0030,41.0,Male,Bengaluru,Electronics,Keyboard,1,3472.04,0.0,UPI,3472.04
+O01455,2025-07-28,C0393,39.0,Female,Bengaluru,Clothing,Jacket,1,1461.56,0.05,UPI,1388.48
+O01456,2025-01-24,C0188,31.0,Female,Bengaluru,Groceries,Cooking Oil,1,300.71,0.05,UPI,285.67
+O01457,2025-12-26,C0317,35.0,Male,Bengaluru,Home & Kitchen,Bottle,2,574.59,0.0,Card,1149.18
+O01458,2025-06-16,C0101,38.0,Male,Mangaluru,Clothing,Jacket,1,1584.94,0.05,Card,1505.69
+O01459,2025-04-07,C0257,35.0,Female,Mangaluru,Electronics,Keyboard,1,702.24,0.1,Cash,632.02
+O01460,2025-07-08,C0355,61.0,Male,Hubballi,Electronics,Speaker,2,4210.26,0.0,UPI,8420.52
+O01461,2025-10-16,C0269,43.0,Female,Mangaluru,Beauty,Face Wash,5,563.0,0.0,Card,2815.0
+O01462,2025-04-25,C0207,42.0,Female,Bengaluru,Clothing,Jacket,5,1212.46,0.15,Cash,5152.96
+O01463,2025-01-18,C0085,30.0,Male,Mysuru,Beauty,Sunscreen,1,459.89,0.0,UPI,459.89
+O01464,2025-01-19,C0094,61.0,Male,Bengaluru,Groceries,Coffee,5,777.02,0.1,UPI,3496.59
+O01465,2025-11-07,C0239,19.0,Female,Mangaluru,Beauty,Moisturizer,2,292.41,0.1,UPI,526.34
+O01466,2025-02-10,C0181,44.0,Female,Hubballi,Electronics,Headphones,3,1180.89,0.15,UPI,3011.27
+O01467,2025-08-20,C0019,26.0,Male,Bengaluru,Electronics,Keyboard,2,1244.89,0.1,Cash,2240.8
+O01468,2025-05-21,C0079,54.0,Female,Mysuru,Beauty,Moisturizer,3,824.38,0.15,UPI,2102.17
+O01469,2025-10-11,C0173,36.0,Male,Mysuru,Beauty,Face Wash,4,1191.08,0.1,Card,4287.89
+O01470,2025-01-23,C0072,32.0,Male,Mysuru,Clothing,T-Shirt,4,818.05,0.05,Cash,3108.59
+O01471,2025-11-24,C0222,20.0,Male,Mangaluru,Clothing,Jacket,3,2292.36,0.05,UPI,6533.23
+O01472,2025-09-12,C0121,55.0,Female,Mandya,Clothing,T-Shirt,4,912.96,0.05,Card,3469.25
+O01473,2025-06-13,C0117,37.0,Male,Mangaluru,Clothing,Jeans,4,1725.38,0.05,UPI,6556.44
+O01474,2025-03-17,C0044,30.0,Female,Mysuru,Electronics,Headphones,1,682.25,0.0,Card,682.25
+O01475,2025-12-23,C0202,58.0,Female,Mandya,Beauty,Sunscreen,2,645.22,0.05,UPI,1225.92
+O01476,2025-04-21,C0076,18.0,Female,Mysuru,Clothing,Jacket,1,1740.05,0.05,UPI,1653.05
+O01477,2025-06-29,C0253,40.0,Female,Bengaluru,Groceries,Snacks,4,452.24,0.0,UPI,1808.96
+O01478,2025-05-24,C0376,25.0,Male,Mangaluru,Electronics,Headphones,3,1570.26,0.0,Card,4710.78
+O01479,2025-03-26,C0365,24.0,Male,Bengaluru,Electronics,Headphones,4,4228.24,0.1,Card,15221.66
+O01480,2025-06-02,C0267,19.0,Male,Mangaluru,Groceries,Cooking Oil,3,777.6,0.1,Cash,2099.52
+O01481,2025-02-25,C0323,26.0,Male,Bengaluru,Clothing,Jacket,2,1310.23,0.15,UPI,2227.39
+O01482,2025-01-01,C0369,63.0,Male,Mandya,Groceries,Snacks,1,526.94,0.05,Net Banking,500.59
+O01483,2025-04-16,C0273,,Male,Mandya,Electronics,Speaker,5,4056.86,0.15,UPI,17241.66
+O01484,2025-02-10,C0103,65.0,Male,Bengaluru,Beauty,Sunscreen,2,365.64,0.1,Cash,658.15
+O01485,2025-06-01,C0201,30.0,Male,Mysuru,Home & Kitchen,Bottle,1,2613.68,0.0,Cash,2613.68
+O01486,2025-11-11,C0343,54.0,Male,Mandya,Beauty,Shampoo,2,408.22,0.2,Card,653.15
+O01487,2025-03-01,C0268,22.0,Female,Hubballi,Electronics,Speaker,5,3991.24,0.0,UPI,19956.2
+O01488,2025-01-01,C0145,23.0,Other,Mangaluru,Clothing,Jacket,2,546.62,0.1,Cash,983.92
+O01489,2025-02-10,C0068,18.0,Female,Mangaluru,Clothing,Dress,5,934.45,0.1,Cash,4205.03
+O01490,2025-07-05,C0058,61.0,Female,Hubballi,Groceries,Cooking Oil,3,450.21,0.0,UPI,1350.63
+O01491,2025-04-11,C0151,50.0,Male,Mysuru,Clothing,T-Shirt,5,1454.83,0.1,Cash,6546.74
+O01492,2025-06-28,C0322,53.0,Female,Mangaluru,Electronics,Mouse,4,4326.94,0.05,UPI,16442.37
+O01493,2025-01-11,C0222,62.0,Female,Bengaluru,Clothing,Dress,1,2491.48,0.0,Card,2491.48
+O01494,2025-05-02,C0024,33.0,Female,Mangaluru,Clothing,Jacket,3,535.86,0.0,Card,1607.58
+O01495,2025-05-30,C0368,52.0,Female,Hubballi,Clothing,T-Shirt,3,897.05,0.0,Cash,2691.15
+O01496,2025-06-07,C0162,42.0,Male,Hubballi,Electronics,Headphones,2,2109.19,0.0,Card,4218.38
+O01497,2025-07-21,C0157,44.0,Male,Mandya,Clothing,Dress,3,1353.62,0.1,UPI,3654.77
+O01498,2025-10-12,C0328,49.0,Female,,Groceries,Snacks,1,420.43,0.05,Card,399.41
+O01499,2025-06-20,C0151,40.0,Other,Mangaluru,Clothing,Dress,4,2183.63,0.05,UPI,8297.79
+O01500,2025-11-04,C0247,19.0,Male,Mysuru,Clothing,T-Shirt,5,1995.23,0.1,Card,8978.54
